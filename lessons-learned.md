@@ -1,0 +1,50 @@
+# Lessons Learned
+
+| | |
+|---|---|
+| Status | Draft v0.1 |
+| Last reviewed | 2026-12-05 |
+| Applies to | Every repository in the AdventureOutdoorsProductions GitHub org |
+
+## Purpose
+
+Write down what surprised us, so the fix outlives the bench session and the next project starts from it. This is the **Improve** step of [The AOP Way](the-aop-way.md).
+
+## Rules
+
+### 1. When to write one
+
+Write a lesson when something behaved differently from what the docs, a standard or our own assumption said, and it cost time or could have leaked something. A lesson is short; if it needs a decision, also write an ADR.
+
+### 2. Where it goes
+
+- **Applies to one repo:** that repo's `lessons-learned/` folder, listed in its `lessons-learned/README.md`.
+- **Applies to every repo** (tools, Git, VS Code, standards): the log below, plus a one-line row in each affected repo's `lessons-learned/README.md` that links here.
+
+### 3. Format
+
+Number lessons `LL-NNNN` in order. Each entry has:
+
+| Field | What it says |
+|---|---|
+| Date, where | When, and which repo, device or tool version |
+| What happened | The observed behavior, facts only |
+| Expected | What we thought would happen, and why |
+| Fix | What was done on the bench, step by step |
+| Prevention | The standard, doc, check or ADR changed so it does not happen again, with links |
+
+### 4. Close the loop
+
+A lesson is done when its prevention is merged: the doc or standard is corrected and, where possible, a check (CI or pre-commit) catches a repeat.
+
+## Log
+
+### LL-0001: `idf.saveScope` does not keep `idf.currentSetup` out of the repo
+
+| Field | |
+|---|---|
+| Date, where | 2026-12-05, greenhouse, `zigbee-devices/xiao-c5-temp-sensor/fw`. Windows, VS Code ESP-IDF extension, ESP-IDF v6.1.1. |
+| What happened | Running **ESP-IDF: Select Current ESP-IDF Version** wrote `"idf.currentSetup": "D:\\..."` into the project's committed `fw/.vscode/settings.json`, even though `"idf.saveScope": 1` (Global, user settings) was set in VS Code user settings. |
+| Expected | The greenhouse README and [Configuration and Paths](configuration-and-paths.md) v0.1 said `idf.saveScope: 1` makes the extension save its settings to user settings, so the repo file would not change. |
+| Fix | Moved the `idf.currentSetup` line to VS Code user settings (**Preferences: Open User Settings (JSON)**), then `git restore` on the project's `.vscode/settings.json`. |
+| Prevention | [Configuration and Paths](configuration-and-paths.md) v0.2: put `idf.currentSetup` in user settings by hand, do not rely on `idf.saveScope`, and rule 7 requires a settings guard. greenhouse: README Local setup corrected, `.vscode/user-settings.example.jsonc` no longer recommends `idf.saveScope`, and `tools/Test-CommittedSettings.ps1` runs in the **Settings guard** CI check and an optional pre-commit hook to block `idf.currentSetup`, drive-letter paths and COM ports in committed VS Code settings. |
