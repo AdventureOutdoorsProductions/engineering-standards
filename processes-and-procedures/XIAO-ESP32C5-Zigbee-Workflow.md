@@ -49,7 +49,7 @@ The bundled antenna is a 2.4 GHz part, which is correct for Zigbee.
 | ESP-IDF | **v6.1.1**, selected explicitly in the extension | Seeed's C5 router build compiled unchanged on v5.5.1 and v6.1.1, and joined ZHA. Arduino-ESP32's v6.1.1 library build bundles esp-zigbee-lib 2.1.0 and includes C5. |
 | Zigbee library | `espressif/esp-zigbee-lib` **2.1.0**, exact pin, **no** `esp-zboss-lib` | Espressif positions 2.x for new designs and 1.x as bug-fix-only. |
 | Control build | Seeed's unmodified 1.6.9 C5 router project | The only C5 project with a documented ZHA join. Used to separate hardware faults from code faults. |
-| Role | **Router** (mains/USB powered) | Matches the validated C5 + ZHA baseline. Avoids reported end-device parent-loss behavior on 2.0.5. |
+| Role | **End Device** for battery sensors; **Router** only for mains/USB-powered devices | A router must stay powered, so a battery device cannot be one. The 1.6.9 control build is a router; soak-test end devices because of the parent-loss report on 2.0.5 (see Section 5). |
 | Sensor model | **Temperature Measurement cluster (0x0402)** | ZHA ignores Analog Input sensors without unit/type information. |
 | Coordinator | ZBDongle-E on EmberZNet NCP, **frozen** during device bring-up | A controlled variable. Do not change it while debugging a device. |
 | Project origin | Copy the official example at the **same version** as the library | Never hand-author partitions or `CONFIG_ZB_*` options. |
@@ -313,7 +313,7 @@ Run with ZHA **Add device** open:
 | Stale network data | Old NVRAM makes the device skip steering | Erase flash before any re-pair |
 | ZHA caches the interview | Changed endpoints, clusters or strings after pairing leave ZHA with the old descriptors | Any descriptor change means remove from ZHA, erase, re-pair |
 | Analog Input for temperature | ZHA drops it without unit/type information | Use cluster 0x0402 |
-| End device + BLE on 2.0.5 | Reported to go factory-new after a lost parent poll | Router role; no ED + BLE without a long soak test |
+| End device + BLE on 2.0.5 | Reported to go factory-new after a lost parent poll | Soak-test every end device before relying on it; no ED + BLE without a long soak test |
 | Out-of-range first join | A joining device needs direct radio contact | Pair within a few meters of the dongle |
 | Dongle serial saturation | At 115200 baud without flow control, heavy OTA traffic reset the NCP for one user; a software-flow-control build fixed it | Freeze coordinator firmware; log its version; do not change it mid-bring-up |
 | XIAO C5 board facts | User LED is GPIO27. BOOT is GPIO28 **(unverified against the schematic)**. Flash is 8 MB. | Do not copy GPIO0 or 4 MB values from generic examples |
@@ -380,7 +380,7 @@ Keep one row per run in the project repo.
 
 | Date | ESP-IDF | Lib version | Target | Role | Dongle firmware | HA / ZHA | Device IEEE | Checkpoints passed | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| | | | esp32c5 | Router | | | | | |
+| | | | esp32c5 | End Device / Router | | | | | |
 
 ---
 
