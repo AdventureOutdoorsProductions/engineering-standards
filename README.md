@@ -28,11 +28,12 @@ Templates (idea brief, decision record, test plan, README, issues, PR) live in t
 - [Firmware and software](firmware-and-software.md) (draft)
 - [Version control practices](version-control-practices.md) (draft)
 - [Configuration and paths](configuration-and-paths.md) (draft)
+- [CI and repository security](ci-and-repo-security.md) (draft)
 - Knowledge preservation
 - Lessons learned
 - Project lifecycle management (summarized in [The AOP Way](the-aop-way.md) principle 1)
 
-Procedures: [XIAO ESP32-C5 Zigbee Workflow](processes-and-procedures/XIAO-ESP32C5-Zigbee-Workflow.md)
+Procedures: [XIAO ESP32-C5 Zigbee Workflow](processes-and-procedures/XIAO-ESP32C5-Zigbee-Workflow.md), [GitHub repository settings](processes-and-procedures/github-repo-settings.md) (owner-only steps)
 
 ---
 
