@@ -15,13 +15,14 @@ Every firmware project must build the same way on any machine, months later, and
 
 ### 1. Pin everything that changes behavior
 
-- **Toolchain:** name the exact ESP-IDF version in the project README and in `.vscode/settings.json` (`idf.currentSetup`).
+- **Toolchain:** name the exact ESP-IDF version in the project README. The install path (`idf.currentSetup`, `IDF_PATH`) is machine-specific and stays out of the repo; see [Configuration and Paths](configuration-and-paths.md).
 - **Libraries:** pin exact versions in `main/idf_component.yml` (`"==2.1.0"`, not `"~2.1.0"` or `"^2.0.0"`). Commit `dependencies.lock`.
 - **Target:** pin the chip in three places (VS Code `idf.customExtraVars`, `sdkconfig.defaults`, and one `idf.py set-target`), as in workflow step P1.
 - **Coordinator:** record the coordinator firmware version. Do not change it while bringing up a device.
 
 ### 2. Commit configuration intent, not generated state
 
+- Serial ports come from `ESPPORT` or `idf.py -p`, never from committed files.
 - Commit: `sdkconfig.defaults`, `partitions.csv`, `main/idf_component.yml`, `dependencies.lock`, `Kconfig.projbuild`.
 - Do not commit: `build/`, `managed_components/`, `sdkconfig`, `sdkconfig.old`.
 - Any setting you changed in `menuconfig` must be copied into `sdkconfig.defaults`, or it is lost.

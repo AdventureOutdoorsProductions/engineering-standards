@@ -44,7 +44,7 @@ Commit what a person wrote or chose. Do not commit what a tool can regenerate.
 ### 4. Secrets never enter Git
 
 - No Wi-Fi passwords, Zigbee network keys, API tokens, Home Assistant long-lived tokens or private keys in any file, including `sdkconfig`.
-- Put secrets in an ignored local file (for example `secrets.yaml`, `sdkconfig.local`) and commit an example file with placeholder values.
+- Put secrets in an ignored local file and commit a template with empty values, as in [Configuration and Paths](configuration-and-paths.md).
 - If a secret is committed: rotate it first, then clean up. Deleting the file does not remove it from history.
 
 ### 5. Commit messages
