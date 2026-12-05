@@ -1,0 +1,67 @@
+# The AOP Way
+
+*Adventure Outdoors Productions Center of Excellence: "Fabrication of the Imagination"*
+
+| | |
+|---|---|
+| Status | Draft v0.1 |
+| Last reviewed | 2026-12-05 |
+| Applies to | Every AOP project, repository and AI-agent session |
+
+Eight principles. Every other standard in this repository applies one of them.
+
+## 1. A light lifecycle, scaled to the project
+
+**Idea > Brief > Design > Build > Verify > Release > Improve**
+
+| Stage | Output | Small project (an afternoon) | Large project (a system) |
+|---|---|---|---|
+| Idea | A sentence or two from Chris | Same | Same |
+| Brief | [Idea brief][idea-brief] | A few lines in the issue | Full brief, approved by Chris |
+| Design | Design notes, wiring, decision records | A sketch or a paragraph | `docs/`, diagrams, ADRs |
+| Build | Code, hardware, docs on a branch | One PR | Several PRs, one change each |
+| Verify | Checkpoints passed, evidence saved | One or two checks | Full [test plan][test-plan] |
+| Release | Merged PR, version tag | Merge | Tag and GitHub Release |
+| Improve | Lessons learned, next idea | A line in the PR | `lessons-learned/` entry |
+
+Skip what adds nothing, but never skip **Verify**.
+
+## 2. Clear roles
+
+| Chris | Claude |
+|---|---|
+| Owns the vision and priorities | Researches options, vendors, libraries and IDEs |
+| Makes decisions and approves PRs | Writes code, docs, diagrams and test plans |
+| Does the hands-on bench work: wiring, flashing, measuring | Brings each decision with **one recommendation** and the reason |
+| Merges, tags and releases | Never merges, never pushes to `main` |
+
+Details: [Working Agreement](working-agreement.md).
+
+## 3. Proven path first, change one thing at a time
+
+Start from the vendor's official example or a known-good build. Get it working unchanged, then make one change, verify, commit, repeat. When something breaks, the last change is the suspect.
+
+## 4. Decisions are written down
+
+Any choice someone would otherwise have to rediscover (a library version, an architecture, a part) gets a short decision record in the repo's `decisions/` folder. See [Decision records](decisions/README.md).
+
+## 5. `main` always works
+
+Every change goes through a reviewed pull request. No direct commits to `main`, no force-push, no history rewrite without a written decision. See [Version Control Practices](version-control-practices.md).
+
+## 6. Acceptance checkpoints define done
+
+Each project defines numbered checkpoints (CP0, CP1, ...), and each one states what to **do**, the **expected** result, the **failure** signature and the **recovery**. Do not move past a failed checkpoint. The [XIAO ESP32-C5 Zigbee Workflow](processes-and-procedures/XIAO-ESP32C5-Zigbee-Workflow.md) is the reference example; new projects use the [test plan template][test-plan].
+
+## 7. Latest stable versions, pinned, upgraded deliberately
+
+Use the latest stable release of tools and libraries, pin the exact version, and commit the lock file. An upgrade is its own change: one commit, then a rerun of the checkpoints. See [Firmware and Software](firmware-and-software.md).
+
+## 8. Safe and private by default
+
+- **No secrets in repositories.** Keys, passwords and tokens live in gitignored local files ([Configuration and Paths](configuration-and-paths.md)).
+- **Personal and work stay separate.** AOP work never touches employer systems, accounts or repositories.
+- **Physical safety comes before progress.** Mains wiring is enclosed, fused and done powered off. LiPo cells have protection circuits and are never charged unattended. Radios are never powered without their antenna, and stay within legal power and bands.
+
+[idea-brief]: https://github.com/AdventureOutdoorsProductions/.github/blob/main/templates/idea-brief.md
+[test-plan]: https://github.com/AdventureOutdoorsProductions/.github/blob/main/templates/test-plan.md

@@ -53,7 +53,7 @@ Each physical device or firmware project uses the same subfolders. This is the `
 ```
 
 - `fw/` is a self-contained ESP-IDF project root (it can be opened alone in VS Code). See [Firmware and Software](firmware-and-software.md).
-- Device names describe the board and function: `<board>-<function>`, lowercase with hyphens, for example `xiao-c5-temp-sensor`. *(Full naming rules belong in [Repository Naming](repository-naming.md), not yet written.)*
+- Device names describe the board and function: `<board>-<function>`, lowercase with hyphens, for example `xiao-c5-temp-sensor`. Full naming rules: [Naming Conventions](naming-conventions.md).
 
 ### 4. Experiments and learning projects are separated
 

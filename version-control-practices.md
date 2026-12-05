@@ -16,7 +16,7 @@ Git history is the long-term memory of every project. These rules keep that hist
 
 - `main` always holds work that has been reviewed. Do not commit to `main` directly.
 - All work happens on a short-lived branch, merged by a pull request (PR).
-- Branch names: `<type>/<short-topic>`, lowercase with hyphens. Types: `feat`, `fix`, `docs`, `chore`, `exp` (experiment). Example: `feat/ds18b20-temp-sensor`. AI-agent branches may use the agent's own prefix (for example `claude/...`).
+- Branch names: `<type>/<short-topic>` (`feat/`, `fix/`, `docs/`, `chore/`), as in [Naming Conventions](naming-conventions.md) section 2. Example: `feat/ds18b20-temp-sensor`.
 - A PR describes **what** changed, **why**, and **how it was tested** (for firmware: which checkpoints passed; see [Firmware and Software](firmware-and-software.md)).
 - Solo work: self-review the PR diff on GitHub before merging. Reading the diff is the review step that catches committed build output and secrets.
 - Merge with **squash merge** unless the individual commits are worth keeping. *(Proposed default; change if you prefer merge commits.)*
@@ -49,7 +49,7 @@ Commit what a person wrote or chose. Do not commit what a tool can regenerate.
 
 ### 5. Commit messages
 
-- First line: imperative mood, 72 characters or less. Example: `Add DS18B20 driver with Kconfig GPIO option`.
+- First line: [Conventional Commits](naming-conventions.md#3-commits-conventional-commits) format, imperative mood, 72 characters or less. Example: `feat(temp-sensor): add DS18B20 driver with Kconfig GPIO option`.
 - Body (optional): why the change was made, and anything a future reader would otherwise have to rediscover.
 - One logical change per commit. For firmware, a library, ESP-IDF or Zigbee descriptor change is always its own commit.
 
@@ -60,7 +60,7 @@ Commit what a person wrote or chose. Do not commit what a tool can regenerate.
 
 ### 7. Releases
 
-- Tag a version when a device or system reaches a working state worth returning to: `<project>-v<MAJOR>.<MINOR>.<PATCH>`, for example `xiao-c5-temp-sensor-v0.1.0`. Repo-wide tags may drop the project prefix.
+- Tag a version when a device or system reaches a working state worth returning to: `<project>-v<MAJOR>.<MINOR>.<PATCH>`, for example `temp-sensor-v1.0.0` ([Naming Conventions](naming-conventions.md) section 4). Repo-wide tags may drop the project prefix.
 - Attach built firmware images to the GitHub Release, not to the repo tree.
 
 ## Checklist for a new repository
