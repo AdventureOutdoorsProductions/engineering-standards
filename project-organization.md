@@ -69,6 +69,7 @@ Each physical device or firmware project uses the same subfolders. This is the `
 | `docs/project-charter.md` | Vision, objectives, principles (system repos only) |
 | `docs/ai-agent-instructions.md` | Rules for AI agents, from [the template](templates/ai-agent-instructions-template.md) |
 | `.gitignore` | See [Version Control Practices](version-control-practices.md) |
+| Local setup | README section listing every local setting; see [Configuration and Paths](configuration-and-paths.md) |
 
 ### 6. Where documents live
 

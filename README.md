@@ -19,6 +19,7 @@ This repository will ultimately define standards for:
 - CAD and design files
 - [Firmware and software](firmware-and-software.md) (draft)
 - [Version control practices](version-control-practices.md) (draft)
+- [Configuration and paths](configuration-and-paths.md) (draft)
 - Knowledge preservation
 - Lessons learned
 - Project lifecycle management
