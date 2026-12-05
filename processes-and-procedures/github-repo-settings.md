@@ -16,9 +16,9 @@ Repos as of 2026-12-05:
 | engineering-standards | Public | none yet |
 | .github | Public | none yet |
 | portfolio | Public | none yet |
-| greenhouse | Private | Firmware build result, trufflehog |
-| zigbee-devices | Private | Firmware build result, trufflehog |
-| esphome-devices | Private | ESPHome validate result, trufflehog |
+| greenhouse | Private | Firmware build result, trufflehog, Settings guard |
+| zigbee-devices | Private | Firmware build result, trufflehog, Settings guard |
+| esphome-devices | Private | ESPHome validate result, trufflehog, Settings guard |
 | meshcore, ham-shack, aop-ai | Private | trufflehog |
 
 ---
@@ -91,7 +91,7 @@ Do not add yourself. Main must go through a PR for everyone, including the owner
 - **Require a pull request before merging**, with **Required approvals = 0** (you cannot approve your own PRs; the PR itself is the review). Tick **Require conversation resolution before merging**.
 
 **C5. Add required checks (repos with CI only).**
-Tick **Require status checks to pass**, click **Add checks**, and type each name from the table at the top (for example `Firmware build result`, then `trufflehog`). Pick the entries that show **GitHub Actions** as the source.
+Tick **Require status checks to pass**, click **Add checks**, and type each name from the table at the top (for example `Firmware build result`, then `trufflehog`, then `Settings guard`). Pick the entries that show **GitHub Actions** as the source.
 - Fail: the check name is not offered. Recover: the CI PR is not merged yet, or no PR has run it yet; come back after one PR has run.
 - Never add `Build zigbee-devices/...` or `Detect firmware changes`. They are skipped on PRs that do not touch firmware, and a skipped required check blocks the PR.
 

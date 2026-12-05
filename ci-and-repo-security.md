@@ -17,6 +17,7 @@
 |---|---|---|---|
 | ESP-IDF firmware (XIAO ESP32-C5) | `.github/workflows/firmware-build.yml` | **Firmware build result** | Every C5 project compiles with the pinned ESP-IDF (v6.1.1, `espressif/idf:v6.1.1` image) for `esp32c5` |
 | ESPHome device YAML (ESP32-WROOM-32) | `.github/workflows/esphome-validate.yml` | **ESPHome validate result** | Every node YAML passes `esphome config` with the pinned ESPHome version |
+| Repo with VS Code settings committed | `.github/workflows/settings-guard.yml` | **Settings guard** | No `idf.currentSetup`, drive-letter paths or COM ports in committed `.vscode` settings ([Configuration and paths](configuration-and-paths.md)) |
 | Private repo, any content | `.github/workflows/secret-scan.yml` | **trufflehog** | No credentials in the PR's commits (TruffleHog OSS) |
 | Public repo | none needed | n/a | GitHub's own secret scanning and push protection (free on public repos) |
 
