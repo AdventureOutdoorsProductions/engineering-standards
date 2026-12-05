@@ -29,7 +29,7 @@ Every firmware project must build the same way on any machine, months later, and
 
 ### 3. Use the latest stable Zigbee library, pinned
 
-- New projects use the **latest stable `espressif/esp-zigbee-lib`**, currently **2.1.0**, pinned exactly in `main/idf_component.yml`. Add any companion library only if the official example at that same version declares it. *(The workflow doc says 2.x no longer needs `esp-zboss-lib`; confirm against the example.)*
+- New projects use the **latest stable `espressif/esp-zigbee-lib`**, currently **2.1.0**, pinned exactly in `main/idf_component.yml`. 2.x needs no `esp-zboss-lib` (the official 2.1.0 example lists none); add a companion library only if the same-version official example declares it.
 - **Upgrades are deliberate, tested changes:** one commit that changes only the library version (and `dependencies.lock`), then `idf.py erase-flash`, a re-pair, and a rerun of checkpoints CP4 to CP13. Never let a version range pull in an upgrade silently.
 - Do not mix library majors (1.x and 2.x) in one project. Switching a board between them requires `idf.py erase-flash`.
 

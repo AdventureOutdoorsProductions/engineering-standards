@@ -60,8 +60,7 @@ The bundled antenna is a 2.4 GHz part, which is correct for Zigbee.
 
 - 2.x replaced the ZBOSS-based stack with Espressif's own stack
 - APIs were renamed from `esp_zb_*` to `ezb_*`
-- The `zb_storage` partition subtype changed from `fat` to `nvs`
-- `nvs_flash_init_partition("zb_storage")` is required
+- The 1.x `zb_storage` partition is gone: the 2.1.0 example keeps Zigbee network data in the regular `nvs` partition (its table has `nvs`, `otadata`, `phy_init`, `factory`, `zb_fct`)
 - `esp-zboss-lib` is no longer a dependency
 
 One library major per project. Switching a board between majors requires `idf.py erase-flash`.
@@ -175,8 +174,9 @@ Inspect `dependencies.lock` and `managed_components/`.
 
 ### CP5: Partition table
 
-- **Expect:** `zb_storage` present with `nvs` subtype (2.x); a custom partition table is in use.
-- **Fail:** `fat` subtype with 2.x, or no `zb_storage`.
+- **Expect (2.x):** the custom partition table matches the same-version example: an `nvs` partition (which holds the Zigbee network data), and **no** `zb_storage`.
+- **Expect (1.x control build only):** `zb_storage` present with `fat` subtype.
+- **Fail:** a 1.x table (`zb_storage`) used with 2.x, or a 2.x table with 1.x.
 - **Recover:** copy `partitions.csv` from the same-version example, then `idf.py -p <PORT> erase-flash` and reflash.
 
 ### CP6: Flash
@@ -223,7 +223,7 @@ On the ZHA device page:
 Power-cycle the board.
 
 - **Expect:** non-factory-new boot; the device returns online in ZHA without permit join or a new interview.
-- **Fail:** factory-new on every boot. `zb_storage` is not persisting; go to CP5.
+- **Fail:** factory-new on every boot. Zigbee network data is not persisting in `nvs` (2.x) or `zb_storage` (1.x); go to CP5.
 
 ### CP12: Repeatability proof
 
@@ -246,7 +246,7 @@ Two paths back to factory-new, both implemented in the firmware.
 
 - **Expect:** the board logs the reset, erases Zigbee NVRAM and re-enters network steering. ZHA still lists the old device until you remove it; re-pairing with **Add device** open gives the same descriptors as CP9.
 - **Fail:** no log on long-press, or the board still rejoins with old network data.
-- **Recover:** confirm the GPIO number (BOOT = GPIO28 is **unverified** against the schematic) and that the press is only read after boot, so the ROM bootloader's download mode is not triggered.
+- **Recover:** confirm the button is read on GPIO28 (per Seeed's wiki) and that the press is only read after boot, so the ROM bootloader's download mode is not triggered.
 
 ---
 
@@ -309,14 +309,14 @@ Run with ZHA **Add device** open:
 | `IDF_TARGET=esp32` in new terminals | ESP-IDF defaults to `esp32` when nothing sets a target. The VS Code extension can export `IDF_TARGET=esp32` when no `sdkconfig` exists and `customExtraVars` is unset (known extension issue; check its GitHub tracker for fix status). | Always do the three-place pin in P1 |
 | Target reverts after deleting `sdkconfig` | Deleting it drops the target back to `esp32` | Never delete `sdkconfig` without rerunning `set-target` |
 | Xtensa vs RISC-V toolchain mismatch | The C5 is RISC-V. Xtensa paths appear only when the target resolves to `esp32`. | A symptom of the rows above; use the CP4 compiler-path check |
-| Mixing 1.x and 2.x | API rename, `zb_storage` `fat` to `nvs`, ZBOSS removed | One library major per project; `erase-flash` when switching a board |
+| Mixing 1.x and 2.x | API rename, `zb_storage` removed (2.x uses `nvs`), ZBOSS removed | One library major per project; `erase-flash` when switching a board |
 | Stale network data | Old NVRAM makes the device skip steering | Erase flash before any re-pair |
 | ZHA caches the interview | Changed endpoints, clusters or strings after pairing leave ZHA with the old descriptors | Any descriptor change means remove from ZHA, erase, re-pair |
 | Analog Input for temperature | ZHA drops it without unit/type information | Use cluster 0x0402 |
 | End device + BLE on 2.0.5 | Reported to go factory-new after a lost parent poll | Soak-test every end device before relying on it; no ED + BLE without a long soak test |
 | Out-of-range first join | A joining device needs direct radio contact | Pair within a few meters of the dongle |
 | Dongle serial saturation | At 115200 baud without flow control, heavy OTA traffic reset the NCP for one user; a software-flow-control build fixed it | Freeze coordinator firmware; log its version; do not change it mid-bring-up |
-| XIAO C5 board facts | User LED is GPIO27. BOOT is GPIO28 **(unverified against the schematic)**. Flash is 8 MB. | Do not copy GPIO0 or 4 MB values from generic examples |
+| XIAO C5 board facts | User LED is GPIO27. BOOT is GPIO28 (per Seeed's wiki). Flash is 8 MB. | Do not copy GPIO0 or 4 MB values from generic examples |
 | DS18B20 behavior | Reads +85.0 °C on power-up; conversion takes up to ~750 ms at 12-bit; needs a 4.7 kΩ pull-up to 3.3 V | Reject exactly 85.0 on the first read; read in a separate task from the Zigbee task; send ZCL values in 0.01 °C units |
 
 ---
@@ -406,9 +406,10 @@ Keep one row per run in the project repo.
 | esp-zigbee-lib 2.1.0 builds on ESP-IDF 6.1.1 for C5 | Supported by Arduino-ESP32's bundled build; not built locally |
 | C5 + esp-zigbee-lib 2.x + ZHA join | **Not verified.** No published report found. The Stage 0 gate resolves it per project. |
 | Exact 2.x Kconfig names, example paths, release tag names | **Not verified.** Copy from the same-version example. |
+| 2.1.0 example: no `zb_storage`, Zigbee data in `nvs`, no `esp-zboss-lib` | Taken from the official 2.1.0 HA temperature sensor example (greenhouse PR 2); not yet run on hardware |
 | `esp_zb_zdo_active_scan_request` channel-mask macro name | **Not verified** for the pinned version |
 | Signal 23 = `PRODUCTION_CONFIG_READY` | **Not verified** in a header |
-| BOOT = GPIO28 | **Not verified** against the board schematic (CP13 B depends on it) |
+| BOOT = GPIO28 | **Verified** in Seeed's XIAO ESP32-C5 wiki (not checked against the schematic) |
 | Leave-signal handling API names in 2.1.0 (CP13 A) | **Not verified** |
 | Manual download-mode steps for C5 | Standard XIAO procedure; **not re-verified** for C5 |
 | VS Code extension `IDF_TARGET` behavior fix status | **Not verified** whether shipped |
