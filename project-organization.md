@@ -1,0 +1,78 @@
+# Project Organization
+
+| | |
+|---|---|
+| Status | Draft v0.1 |
+| Last reviewed | 2026-12-05 |
+| Applies to | Every repository in the AdventureOutdoorsProductions GitHub org |
+
+## Purpose
+
+Anyone (Chris, family, or an AI agent) should be able to open any AOP repository and find the purpose, the current state, the design reasoning and the test evidence in the same places every time.
+
+## Rules
+
+### 1. One repository per long-lived system
+
+- A repository holds one system or platform with its own lifecycle (Greenhouse, DustX, MeshCore Hilltop).
+- Org-wide material lives in shared repos: `engineering-standards` (how we work), `portfolio` (catalog of projects), `.github` (org profile).
+- A component reused across systems (for example a generic Zigbee sensor platform) gets its own repo once a **second** system depends on it. Until then it lives in the first system's repo. *(Proposed; avoids splitting too early.)*
+
+### 2. Organize by system, not by technology
+
+Top-level folders are functional systems, named for what they do and with durable names, not implementation details. Greenhouse example:
+
+```
+greenhouse/
+├── README.md               Purpose, systems, status
+├── docs/                   Charter, AI agent instructions, cross-cutting docs
+├── architecture/           How the systems fit together
+├── climate-battery/        A physical system
+├── automation/             Home Assistant integration
+├── zigbee-devices/         Device family
+├── ai-observation/
+├── hardware/  bom/         Shared hardware and bills of materials
+├── research/               Background reading, comparisons, notes
+└── lessons-learned/
+```
+
+- Every folder has a `README.md` saying what belongs in it. An empty README is acceptable as a placeholder, but fill it before adding the folder's first real content.
+
+### 3. Standard layout for a buildable device
+
+Each physical device or firmware project uses the same subfolders. This is the `zigbee-devices/xiao-c5-temp-sensor/` layout:
+
+```
+<device-name>/
+├── README.md         What it is, status, how to build and flash, current version
+├── docs/             Design notes, decisions, wiring, bring-up log
+├── fw/               Firmware project (one ESP-IDF project root)
+├── hardware/         Schematics, wiring diagrams, enclosure and CAD
+├── images/           Photos of the build
+└── test-results/     Checkpoint results, soak tests, calibration data
+```
+
+- `fw/` is a self-contained ESP-IDF project root (it can be opened alone in VS Code). See [Firmware and Software](firmware-and-software.md).
+- Device names describe the board and function: `<board>-<function>`, lowercase with hyphens, for example `xiao-c5-temp-sensor`. *(Full naming rules belong in [Repository Naming](repository-naming.md), not yet written.)*
+
+### 4. Experiments and learning projects are separated
+
+- Code copied from vendor examples to learn from goes in a `*-learning/` folder (for example `zigbee-devices/zigbee-learning/`), never mixed into a device project.
+- A learning project keeps a short README note: where it was copied from, which version, and what was learned.
+- When an experiment proves something, record the result in the device's `docs/` or in `lessons-learned/`, then build the device project from a clean copy.
+
+### 5. Every repository has these files
+
+| File | Contents |
+|---|---|
+| `README.md` | Purpose, major parts, status (Idea, Research, Design, Prototype, Active, Retired) |
+| `docs/project-charter.md` | Vision, objectives, principles (system repos only) |
+| `docs/ai-agent-instructions.md` | Rules for AI agents, from [the template](templates/ai-agent-instructions-template.md) |
+| `.gitignore` | See [Version Control Practices](version-control-practices.md) |
+| Local setup | README section listing every local setting; see [Configuration and Paths](configuration-and-paths.md) |
+
+### 6. Where documents live
+
+- **GitHub Markdown** is the source of truth for technical documentation.
+- **Google Drive** holds drafts, spreadsheets, media and family-editable documents. When a Drive document becomes authoritative, link it from the repo README.
+- **Google Keep** is quick capture only. Move anything worth keeping into a repo or Drive.

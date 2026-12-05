@@ -49,7 +49,7 @@ The bundled antenna is a 2.4 GHz part, which is correct for Zigbee.
 | ESP-IDF | **v6.1.1**, selected explicitly in the extension | Seeed's C5 router build compiled unchanged on v5.5.1 and v6.1.1, and joined ZHA. Arduino-ESP32's v6.1.1 library build bundles esp-zigbee-lib 2.1.0 and includes C5. |
 | Zigbee library | `espressif/esp-zigbee-lib` **2.1.0**, exact pin, **no** `esp-zboss-lib` | Espressif positions 2.x for new designs and 1.x as bug-fix-only. |
 | Control build | Seeed's unmodified 1.6.9 C5 router project | The only C5 project with a documented ZHA join. Used to separate hardware faults from code faults. |
-| Role | **Router** (mains/USB powered) | Matches the validated C5 + ZHA baseline. Avoids reported end-device parent-loss behavior on 2.0.5. |
+| Role | **End Device** for battery sensors; **Router** only for mains/USB-powered devices | A router must stay powered, so a battery device cannot be one. The 1.6.9 control build is a router; soak-test end devices because of the parent-loss report on 2.0.5 (see Section 5). |
 | Sensor model | **Temperature Measurement cluster (0x0402)** | ZHA ignores Analog Input sensors without unit/type information. |
 | Coordinator | ZBDongle-E on EmberZNet NCP, **frozen** during device bring-up | A controlled variable. Do not change it while debugging a device. |
 | Project origin | Copy the official example at the **same version** as the library | Never hand-author partitions or `CONFIG_ZB_*` options. |
@@ -60,8 +60,7 @@ The bundled antenna is a 2.4 GHz part, which is correct for Zigbee.
 
 - 2.x replaced the ZBOSS-based stack with Espressif's own stack
 - APIs were renamed from `esp_zb_*` to `ezb_*`
-- The `zb_storage` partition subtype changed from `fat` to `nvs`
-- `nvs_flash_init_partition("zb_storage")` is required
+- The 1.x `zb_storage` partition is gone: the 2.1.0 example keeps Zigbee network data in the regular `nvs` partition (its table has `nvs`, `otadata`, `phy_init`, `factory`, `zb_fct`)
 - `esp-zboss-lib` is no longer a dependency
 
 One library major per project. Switching a board between majors requires `idf.py erase-flash`.
@@ -175,8 +174,9 @@ Inspect `dependencies.lock` and `managed_components/`.
 
 ### CP5: Partition table
 
-- **Expect:** `zb_storage` present with `nvs` subtype (2.x); a custom partition table is in use.
-- **Fail:** `fat` subtype with 2.x, or no `zb_storage`.
+- **Expect (2.x):** the custom partition table matches the same-version example: an `nvs` partition (which holds the Zigbee network data), and **no** `zb_storage`.
+- **Expect (1.x control build only):** `zb_storage` present with `fat` subtype.
+- **Fail:** a 1.x table (`zb_storage`) used with 2.x, or a 2.x table with 1.x.
 - **Recover:** copy `partitions.csv` from the same-version example, then `idf.py -p <PORT> erase-flash` and reflash.
 
 ### CP6: Flash
@@ -209,7 +209,7 @@ Open ZHA **Add device** first, then reset the board.
 
 On the ZHA device page:
 
-- **Expect:** correct manufacturer and model; correct device type (Router); correct power source; Temperature Measurement cluster (0x0402) listed.
+- **Expect:** correct manufacturer and model; device type matches the role being built (**End Device** for battery sensors such as the temperature sensor; Router only for mains/USB-powered routers); power source matches (battery or mains); Temperature Measurement cluster (0x0402) listed.
 - **Fail:** garbled model/manufacturer. ZCL strings need a correct length prefix.
 - **Recover:** fix the code, remove the device in ZHA, `erase-flash`, re-pair.
 
@@ -223,7 +223,7 @@ On the ZHA device page:
 Power-cycle the board.
 
 - **Expect:** non-factory-new boot; the device returns online in ZHA without permit join or a new interview.
-- **Fail:** factory-new on every boot. `zb_storage` is not persisting; go to CP5.
+- **Fail:** factory-new on every boot. Zigbee network data is not persisting in `nvs` (2.x) or `zb_storage` (1.x); go to CP5.
 
 ### CP12: Repeatability proof
 
@@ -231,6 +231,22 @@ Remove from ZHA → `erase-flash` → flash → pair.
 
 - **Expect:** clean join with identical descriptors.
 - **Fail:** anything different from CP8 to CP10. That is a bug in your process; fix it before calling the project done.
+
+### CP13: Leave and rejoin
+
+Two paths back to factory-new, both implemented in the firmware.
+
+**A. Leave from ZHA.** Remove the device on its ZHA device page while the board is powered and the serial monitor is attached.
+
+- **Expect:** the board logs the leave, erases its Zigbee network data and reboots (or resets the stack) factory-new, then starts network steering. With ZHA **Add device** open, it re-pairs cleanly with the same descriptors as CP9.
+- **Fail:** the board keeps its old network data and never steers, or reboots into a non-factory-new state.
+- **Recover:** handle the leave signal in the firmware's Zigbee signal handler by erasing Zigbee NVRAM and restarting steering. Check the exact signal and API names in the same-version example **(unverified for 2.1.0)**.
+
+**B. Local factory reset.** After the board has booted, long-press the XIAO **BOOT** button (GPIO28).
+
+- **Expect:** the board logs the reset, erases Zigbee NVRAM and re-enters network steering. ZHA still lists the old device until you remove it; re-pairing with **Add device** open gives the same descriptors as CP9.
+- **Fail:** no log on long-press, or the board still rejoins with old network data.
+- **Recover:** confirm the button is read on GPIO28 (per Seeed's wiki) and that the press is only read after boot, so the ROM bootloader's download mode is not triggered.
 
 ---
 
@@ -293,14 +309,14 @@ Run with ZHA **Add device** open:
 | `IDF_TARGET=esp32` in new terminals | ESP-IDF defaults to `esp32` when nothing sets a target. The VS Code extension can export `IDF_TARGET=esp32` when no `sdkconfig` exists and `customExtraVars` is unset (known extension issue; check its GitHub tracker for fix status). | Always do the three-place pin in P1 |
 | Target reverts after deleting `sdkconfig` | Deleting it drops the target back to `esp32` | Never delete `sdkconfig` without rerunning `set-target` |
 | Xtensa vs RISC-V toolchain mismatch | The C5 is RISC-V. Xtensa paths appear only when the target resolves to `esp32`. | A symptom of the rows above; use the CP4 compiler-path check |
-| Mixing 1.x and 2.x | API rename, `zb_storage` `fat` to `nvs`, ZBOSS removed | One library major per project; `erase-flash` when switching a board |
+| Mixing 1.x and 2.x | API rename, `zb_storage` removed (2.x uses `nvs`), ZBOSS removed | One library major per project; `erase-flash` when switching a board |
 | Stale network data | Old NVRAM makes the device skip steering | Erase flash before any re-pair |
 | ZHA caches the interview | Changed endpoints, clusters or strings after pairing leave ZHA with the old descriptors | Any descriptor change means remove from ZHA, erase, re-pair |
 | Analog Input for temperature | ZHA drops it without unit/type information | Use cluster 0x0402 |
-| End device + BLE on 2.0.5 | Reported to go factory-new after a lost parent poll | Router role; no ED + BLE without a long soak test |
+| End device + BLE on 2.0.5 | Reported to go factory-new after a lost parent poll | Soak-test every end device before relying on it; no ED + BLE without a long soak test |
 | Out-of-range first join | A joining device needs direct radio contact | Pair within a few meters of the dongle |
 | Dongle serial saturation | At 115200 baud without flow control, heavy OTA traffic reset the NCP for one user; a software-flow-control build fixed it | Freeze coordinator firmware; log its version; do not change it mid-bring-up |
-| XIAO C5 board facts | User LED is GPIO27. BOOT is GPIO28 **(unverified against the schematic)**. Flash is 8 MB. | Do not copy GPIO0 or 4 MB values from generic examples |
+| XIAO C5 board facts | User LED is GPIO27. BOOT is GPIO28 (per Seeed's wiki). Flash is 8 MB. | Do not copy GPIO0 or 4 MB values from generic examples |
 | DS18B20 behavior | Reads +85.0 °C on power-up; conversion takes up to ~750 ms at 12-bit; needs a 4.7 kΩ pull-up to 3.3 V | Reject exactly 85.0 on the first read; read in a separate task from the Zigbee task; send ZCL values in 0.01 °C units |
 
 ---
@@ -322,7 +338,7 @@ Run with ZHA **Add device** open:
 5. **Then** reset the board. Watch the monitor for CP7 and CP8.
 6. **Wait for the interview to finish.** Do not power-cycle mid-interview.
 7. **Verify CP9 and CP10** on the device page. Name the device and area only after CP9 passes.
-8. **Run CP11 and CP12** once per project version before calling it done.
+8. **Run CP11, CP12 and CP13** once per project version before calling it done.
 
 ---
 
@@ -355,8 +371,8 @@ Run once, and again after any change to ESP-IDF, dongle firmware, or the Home As
 - [ ] CP4 to CP6 pass on the **unmodified** example
 - [ ] CP7 to CP9 pass on the **unmodified** example
 - [ ] Only now add your sensor code and edits
-- [ ] CP10 to CP12 pass after the edits
-- [ ] Any library, ESP-IDF or descriptor change is a separate commit followed by a rerun of CP4 to CP12
+- [ ] CP10 to CP13 pass after the edits
+- [ ] Any library, ESP-IDF or descriptor change is a separate commit followed by a rerun of CP4 to CP13
 
 ### 7.3 Bring-up log
 
@@ -364,7 +380,7 @@ Keep one row per run in the project repo.
 
 | Date | ESP-IDF | Lib version | Target | Role | Dongle firmware | HA / ZHA | Device IEEE | Checkpoints passed | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| | | | esp32c5 | Router | | | | | |
+| | | | esp32c5 | End Device / Router | | | | | |
 
 ---
 
@@ -390,8 +406,10 @@ Keep one row per run in the project repo.
 | esp-zigbee-lib 2.1.0 builds on ESP-IDF 6.1.1 for C5 | Supported by Arduino-ESP32's bundled build; not built locally |
 | C5 + esp-zigbee-lib 2.x + ZHA join | **Not verified.** No published report found. The Stage 0 gate resolves it per project. |
 | Exact 2.x Kconfig names, example paths, release tag names | **Not verified.** Copy from the same-version example. |
+| 2.1.0 example: no `zb_storage`, Zigbee data in `nvs`, no `esp-zboss-lib` | Taken from the official 2.1.0 HA temperature sensor example (greenhouse PR 2); not yet run on hardware |
 | `esp_zb_zdo_active_scan_request` channel-mask macro name | **Not verified** for the pinned version |
 | Signal 23 = `PRODUCTION_CONFIG_READY` | **Not verified** in a header |
-| BOOT = GPIO28 | **Not verified** against the board schematic |
+| BOOT = GPIO28 | **Verified** in Seeed's XIAO ESP32-C5 wiki (not checked against the schematic) |
+| Leave-signal handling API names in 2.1.0 (CP13 A) | **Not verified** |
 | Manual download-mode steps for C5 | Standard XIAO procedure; **not re-verified** for C5 |
 | VS Code extension `IDF_TARGET` behavior fix status | **Not verified** whether shipped |
