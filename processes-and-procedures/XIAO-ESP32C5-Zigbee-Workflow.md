@@ -209,7 +209,7 @@ Open ZHA **Add device** first, then reset the board.
 
 On the ZHA device page:
 
-- **Expect:** correct manufacturer and model; device type matches the role being built (**End Device** for battery sensors such as the temperature sensor; Router only for mains/USB-powered routers); power source matches (battery or mains);  Temperature Measurement cluster (0x0402) listed.
+- **Expect:** correct manufacturer and model; device type matches the role being built (**End Device** for battery sensors such as the temperature sensor; Router only for mains/USB-powered routers); power source matches (battery or mains); Temperature Measurement cluster (0x0402) listed.
 - **Fail:** garbled model/manufacturer. ZCL strings need a correct length prefix.
 - **Recover:** fix the code, remove the device in ZHA, `erase-flash`, re-pair.
 
