@@ -30,7 +30,7 @@ Every firmware project must build the same way on any machine, months later, and
 ### 3. Use the latest stable Zigbee library, pinned
 
 - New projects use the **latest stable `espressif/esp-zigbee-lib`**, currently **2.1.0**, pinned exactly in `main/idf_component.yml`. Add any companion library only if the official example at that same version declares it. *(The workflow doc says 2.x no longer needs `esp-zboss-lib`; confirm against the example.)*
-- **Upgrades are deliberate, tested changes:** one commit that changes only the library version (and `dependencies.lock`), then `idf.py erase-flash`, a re-pair, and a rerun of checkpoints CP4 to CP12. Never let a version range pull in an upgrade silently.
+- **Upgrades are deliberate, tested changes:** one commit that changes only the library version (and `dependencies.lock`), then `idf.py erase-flash`, a re-pair, and a rerun of checkpoints CP4 to CP13. Never let a version range pull in an upgrade silently.
 - Do not mix library majors (1.x and 2.x) in one project. Switching a board between them requires `idf.py erase-flash`.
 
 | Item | Current standard |
@@ -60,9 +60,9 @@ Every firmware project must build the same way on any machine, months later, and
 
 ### 7. Prove it with the checkpoints before calling it done
 
-- Run workflow checkpoints CP0 to CP9 on the **unmodified** official example before adding custom code, then CP10 to CP12 after.
+- Run workflow checkpoints CP0 to CP9 on the **unmodified** official example before adding custom code, then CP10 to CP13 after. CP13 needs firmware that handles a ZHA leave and a BOOT-button factory reset.
 - Record each run in the device's `test-results/` folder using the bring-up log table (workflow section 7.3).
-- A library, ESP-IDF or descriptor change is its own commit, followed by a rerun of CP4 to CP12.
+- A library, ESP-IDF or descriptor change is its own commit, followed by a rerun of CP4 to CP13.
 
 ### 8. Each project has a README that someone else can follow
 

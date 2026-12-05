@@ -209,7 +209,7 @@ Open ZHA **Add device** first, then reset the board.
 
 On the ZHA device page:
 
-- **Expect:** correct manufacturer and model; correct device type (Router); correct power source; Temperature Measurement cluster (0x0402) listed.
+- **Expect:** correct manufacturer and model; device type matches the role being built (**End Device** for battery sensors such as the temperature sensor; Router only for mains/USB-powered routers); power source matches (battery or mains);  Temperature Measurement cluster (0x0402) listed.
 - **Fail:** garbled model/manufacturer. ZCL strings need a correct length prefix.
 - **Recover:** fix the code, remove the device in ZHA, `erase-flash`, re-pair.
 
@@ -231,6 +231,22 @@ Remove from ZHA → `erase-flash` → flash → pair.
 
 - **Expect:** clean join with identical descriptors.
 - **Fail:** anything different from CP8 to CP10. That is a bug in your process; fix it before calling the project done.
+
+### CP13: Leave and rejoin
+
+Two paths back to factory-new, both implemented in the firmware.
+
+**A. Leave from ZHA.** Remove the device on its ZHA device page while the board is powered and the serial monitor is attached.
+
+- **Expect:** the board logs the leave, erases its Zigbee network data and reboots (or resets the stack) factory-new, then starts network steering. With ZHA **Add device** open, it re-pairs cleanly with the same descriptors as CP9.
+- **Fail:** the board keeps its old network data and never steers, or reboots into a non-factory-new state.
+- **Recover:** handle the leave signal in the firmware's Zigbee signal handler by erasing Zigbee NVRAM and restarting steering. Check the exact signal and API names in the same-version example **(unverified for 2.1.0)**.
+
+**B. Local factory reset.** After the board has booted, long-press the XIAO **BOOT** button (GPIO28).
+
+- **Expect:** the board logs the reset, erases Zigbee NVRAM and re-enters network steering. ZHA still lists the old device until you remove it; re-pairing with **Add device** open gives the same descriptors as CP9.
+- **Fail:** no log on long-press, or the board still rejoins with old network data.
+- **Recover:** confirm the GPIO number (BOOT = GPIO28 is **unverified** against the schematic) and that the press is only read after boot, so the ROM bootloader's download mode is not triggered.
 
 ---
 
@@ -322,7 +338,7 @@ Run with ZHA **Add device** open:
 5. **Then** reset the board. Watch the monitor for CP7 and CP8.
 6. **Wait for the interview to finish.** Do not power-cycle mid-interview.
 7. **Verify CP9 and CP10** on the device page. Name the device and area only after CP9 passes.
-8. **Run CP11 and CP12** once per project version before calling it done.
+8. **Run CP11, CP12 and CP13** once per project version before calling it done.
 
 ---
 
@@ -355,8 +371,8 @@ Run once, and again after any change to ESP-IDF, dongle firmware, or the Home As
 - [ ] CP4 to CP6 pass on the **unmodified** example
 - [ ] CP7 to CP9 pass on the **unmodified** example
 - [ ] Only now add your sensor code and edits
-- [ ] CP10 to CP12 pass after the edits
-- [ ] Any library, ESP-IDF or descriptor change is a separate commit followed by a rerun of CP4 to CP12
+- [ ] CP10 to CP13 pass after the edits
+- [ ] Any library, ESP-IDF or descriptor change is a separate commit followed by a rerun of CP4 to CP13
 
 ### 7.3 Bring-up log
 
@@ -392,6 +408,7 @@ Keep one row per run in the project repo.
 | Exact 2.x Kconfig names, example paths, release tag names | **Not verified.** Copy from the same-version example. |
 | `esp_zb_zdo_active_scan_request` channel-mask macro name | **Not verified** for the pinned version |
 | Signal 23 = `PRODUCTION_CONFIG_READY` | **Not verified** in a header |
-| BOOT = GPIO28 | **Not verified** against the board schematic |
+| BOOT = GPIO28 | **Not verified** against the board schematic (CP13 B depends on it) |
+| Leave-signal handling API names in 2.1.0 (CP13 A) | **Not verified** |
 | Manual download-mode steps for C5 | Standard XIAO procedure; **not re-verified** for C5 |
 | VS Code extension `IDF_TARGET` behavior fix status | **Not verified** whether shipped |
