@@ -13,12 +13,12 @@ The goal is not bureaucracy, but consistency. Standards help projects remain und
 This repository will ultimately define standards for:
 
 - Repository naming
-- Project organization
+- [Project organization](project-organization.md) (draft)
 - Documentation
 - Bills of Materials (BOM)
 - CAD and design files
-- Firmware and software
-- Version control practices
+- [Firmware and software](firmware-and-software.md) (draft)
+- [Version control practices](version-control-practices.md) (draft)
 - Knowledge preservation
 - Lessons learned
 - Project lifecycle management
