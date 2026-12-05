@@ -8,21 +8,31 @@ The goal is not bureaucracy, but consistency. Standards help projects remain und
 
 ---
 
-## Scope
+## Start here
 
-This repository will ultimately define standards for:
+- **[The AOP Way](the-aop-way.md)**: the eight guiding principles (draft)
+- **[Working Agreement](working-agreement.md)**: how Chris and Claude work together (draft)
+- **[Decision records](decisions/README.md)**: ADRs for org-wide decisions
 
-- Repository naming
+Templates (idea brief, decision record, test plan, README, issues, PR) live in the [.github repository](https://github.com/AdventureOutdoorsProductions/.github).
+
+---
+
+## Standards
+
+- [Naming conventions](naming-conventions.md) (draft)
 - [Project organization](project-organization.md) (draft)
 - Documentation
-- Bills of Materials (BOM)
+- [Hardware documentation and BOM](hardware-documentation.md) (draft)
 - CAD and design files
 - [Firmware and software](firmware-and-software.md) (draft)
 - [Version control practices](version-control-practices.md) (draft)
 - [Configuration and paths](configuration-and-paths.md) (draft)
 - Knowledge preservation
 - Lessons learned
-- Project lifecycle management
+- Project lifecycle management (summarized in [The AOP Way](the-aop-way.md) principle 1)
+
+Procedures: [XIAO ESP32-C5 Zigbee Workflow](processes-and-procedures/XIAO-ESP32C5-Zigbee-Workflow.md)
 
 ---
 
@@ -34,6 +44,8 @@ This repository will ultimately define standards for:
 - Engineering before experimentation
 - Long-term maintainability
 - Continuous learning and improvement
+
+How these become day-to-day practice: [The AOP Way](the-aop-way.md).
 
 ---
 
