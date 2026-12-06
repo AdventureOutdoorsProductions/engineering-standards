@@ -10,7 +10,7 @@ The goal is not bureaucracy, but consistency. Standards help projects remain und
 
 ## Start here
 
-- **[The AOP Way](the-aop-way.md)**: the eight guiding principles (draft)
+- **[The AOP Way](the-aop-way.md)**: the nine guiding principles (draft)
 - **[Working Agreement](working-agreement.md)**: how Chris and Claude work together (draft)
 - **[Decision records](decisions/README.md)**: ADRs for org-wide decisions
 
@@ -29,7 +29,7 @@ Templates (idea brief, decision record, test plan, README, issues, PR) live in t
 - [Version control practices](version-control-practices.md) (draft)
 - [Configuration and paths](configuration-and-paths.md) (draft)
 - Knowledge preservation
-- Lessons learned
+- [Lessons learned](lessons-learned.md) (draft)
 - Project lifecycle management (summarized in [The AOP Way](the-aop-way.md) principle 1)
 
 Procedures: [XIAO ESP32-C5 Zigbee Workflow](processes-and-procedures/XIAO-ESP32C5-Zigbee-Workflow.md)
@@ -44,6 +44,7 @@ Procedures: [XIAO ESP32-C5 Zigbee Workflow](processes-and-procedures/XIAO-ESP32C
 - Engineering before experimentation
 - Long-term maintainability
 - Continuous learning and improvement
+- A stated need before changing what works
 
 How these become day-to-day practice: [The AOP Way](the-aop-way.md).
 
