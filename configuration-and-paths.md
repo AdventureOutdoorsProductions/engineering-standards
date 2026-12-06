@@ -2,8 +2,8 @@
 
 | | |
 |---|---|
-| Status | Draft v0.2 |
-| Last reviewed | 2026-12-05 |
+| Status | Draft v0.3 |
+| Last reviewed | 2026-12-06 |
 | Applies to | Every repository in the AdventureOutdoorsProductions GitHub org |
 
 ## Purpose
@@ -43,7 +43,7 @@ ESPPORT=
 | Tool | Where settings go |
 |---|---|
 | ESP-IDF | `IDF_PATH` and `IDF_TOOLS_PATH` come from the installer's environment, never from the repo. Project options go in `sdkconfig.defaults` and `Kconfig.projbuild`. Serial port comes from the `ESPPORT` environment variable or `idf.py -p <PORT>`. |
-| VS Code | Workspace settings (`.vscode/settings.json`, committed) hold only portable settings such as `idf.customExtraVars` for `IDF_TARGET`. Machine-specific ones (ESP-IDF install path `idf.currentSetup`, serial port `idf.port`) go in **user** settings, put there by hand. Never commit `idf.port`, not even `"detect"`: a workspace value overrides the user setting. Do not rely on `idf.saveScope`: with ESP-IDF v6.1.1 the extension still rewrote the project's `.vscode/settings.json` (adding `idf.currentSetup` and `"idf.port": "COM6"`) when **ESP-IDF: Select Current ESP-IDF Version** ran or a status-bar item (port, version) was clicked, with `"idf.saveScope": 1` set. Don't use the extension's status-bar pickers; build, flash and monitor with `idf.py` in the ESP-IDF terminal, and run `git status` after any extension change ([LL-0001](lessons-learned.md#ll-0001-idfsavescope-does-not-keep-idfcurrentsetup-out-of-the-repo)). If it appears there, move the line to user settings and `git restore` the project file. |
+| VS Code | Each project commits `.vscode/settings.example.json` with portable settings only (such as `idf.customExtraVars` for `IDF_TARGET`, OpenOCD board, CMake options) and **git-ignores** `.vscode/settings.json` (`**/.vscode/settings.json` in the repo `.gitignore`). Each PC copies the example to `settings.json` once. Why: with ESP-IDF v6.1.1 the extension writes `idf.currentSetup` (a drive path) into the project's `settings.json` on every load, and the status-bar port picker writes `idf.port` (a COM port), even with `"idf.saveScope": 1` and the same values in user settings ([LL-0001](lessons-learned.md#ll-0001-idfsavescope-does-not-keep-idfcurrentsetup-out-of-the-repo)). Do not rely on `idf.saveScope`. Keep `idf.currentSetup`, `idf.port` and any drive path or COM port out of the example; put them in VS Code **user** settings if you want them everywhere. Other `.vscode` files (`launch.json`, `c_cpp_properties.json`) stay committed and portable (`${workspaceFolder}`). |
 | PowerShell | `param()` with defaults read from environment variables or `config.local.psd1`. Build paths from `$PSScriptRoot`. Check every path with `Test-Path` before use. |
 
 ### 4. Secrets follow the same pattern
@@ -66,7 +66,7 @@ Wi-Fi credentials, Home Assistant tokens, API keys and Zigbee network keys go on
 
 ### 7. Guard committed VS Code settings
 
-Every repo that commits `.vscode/` settings runs a guard that fails on `idf.currentSetup`, `idf.port`, drive-letter paths (`D:\`, `C:/`) and COM ports in tracked `.vscode/*.json` and `*.code-workspace` files (templates named `*.example.*` are skipped):
+Every repo that commits `.vscode/` settings runs a guard that fails on `idf.currentSetup`, `idf.port`, drive-letter paths (`D:\`, `C:/`) and COM ports in tracked `.vscode/*.json` files (including `settings.example.json`) and `*.code-workspace` files. Only the user-settings template (`user-settings.example.jsonc`), which documents user settings, is skipped. It catches a `settings.json` force-added past `.gitignore` and machine values copied into an example:
 
 - **CI (required):** a workflow with no path filter, so it always reports and can be a required check.
 - **Pre-commit hook (optional):** `.githooks/pre-commit`, turned on once per clone with `git config core.hooksPath .githooks`. It checks the staged copy, so the bad line never reaches a commit.
@@ -79,5 +79,5 @@ Both call one PowerShell script, so the rules live in one place. Reference imple
 - [ ] Every local setting is in a template with a comment and example
 - [ ] Local files are gitignored; templates are committed
 - [ ] README has a Local setup section
-- [ ] `idf.currentSetup` and `idf.port` are only in VS Code user settings; the settings guard passes in CI
+- [ ] Project `.vscode/settings.json` is git-ignored and `settings.example.json` is committed; the settings guard passes in CI
 - [ ] Scripts fail fast on missing settings
