@@ -4,11 +4,11 @@
 
 | | |
 |---|---|
-| Status | Draft v0.1 |
-| Last reviewed | 2026-12-05 |
+| Status | Draft v0.2 |
+| Last reviewed | 2026-12-06 |
 | Applies to | Every AOP project, repository and AI-agent session |
 
-Eight principles. Every other standard in this repository applies one of them.
+Nine principles. Every other standard in this repository applies one of them.
 
 ## 1. A light lifecycle, scaled to the project
 
@@ -62,6 +62,14 @@ Use the latest stable release of tools and libraries, pin the exact version, and
 - **No secrets in repositories.** Keys, passwords and tokens live in gitignored local files ([Configuration and Paths](configuration-and-paths.md)).
 - **Personal and work stay separate.** AOP work never touches employer systems, accounts or repositories.
 - **Physical safety comes before progress.** Mains wiring is enclosed, fused and done powered off. LiPo cells have protection circuits and are never charged unattended. Radios are never powered without their antenna, and stay within legal power and bands.
+
+## 9. Change needs a stated problem
+
+> Don't change a working technology without a clearly stated problem it fails to solve. Curiosity drives learning; a stated need drives change.
+
+- Exploring a new board, library or tool is welcome, on a branch, a bench experiment or in `research/`. That is learning, and it doesn't touch what works.
+- Replacing something that works (a protocol, a platform, a library, a part) starts with one or two sentences naming the problem the current choice fails to solve. That statement goes in the idea brief or the decision record, and the replacement is verified against it.
+- "Newer", "more popular" or "interesting" is not a stated problem. Upgrading a pinned version within the same technology is covered by principle 7.
 
 [idea-brief]: https://github.com/AdventureOutdoorsProductions/.github/blob/main/templates/idea-brief.md
 [test-plan]: https://github.com/AdventureOutdoorsProductions/.github/blob/main/templates/test-plan.md

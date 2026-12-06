@@ -10,7 +10,7 @@ The goal is not bureaucracy, but consistency. Standards help projects remain und
 
 ## Start here
 
-- **[The AOP Way](the-aop-way.md)**: the eight guiding principles (draft)
+- **[The AOP Way](the-aop-way.md)**: the nine guiding principles (draft)
 - **[Working Agreement](working-agreement.md)**: how Chris and Claude work together (draft)
 - **[Decision records](decisions/README.md)**: ADRs for org-wide decisions
 
@@ -44,6 +44,7 @@ Procedures: [XIAO ESP32-C5 Zigbee Workflow](processes-and-procedures/XIAO-ESP32C
 - Engineering before experimentation
 - Long-term maintainability
 - Continuous learning and improvement
+- A stated need before changing what works
 
 How these become day-to-day practice: [The AOP Way](the-aop-way.md).
 
