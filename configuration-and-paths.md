@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Status | Draft v0.1 |
+| Status | Draft v0.2 |
 | Last reviewed | 2026-12-05 |
 | Applies to | Every repository in the AdventureOutdoorsProductions GitHub org |
 
@@ -43,7 +43,7 @@ ESPPORT=
 | Tool | Where settings go |
 |---|---|
 | ESP-IDF | `IDF_PATH` and `IDF_TOOLS_PATH` come from the installer's environment, never from the repo. Project options go in `sdkconfig.defaults` and `Kconfig.projbuild`. Serial port comes from the `ESPPORT` environment variable or `idf.py -p <PORT>`. |
-| VS Code | Workspace settings (`.vscode/settings.json`, committed) hold only portable settings such as `idf.customExtraVars` for `IDF_TARGET`. Machine-specific ones (ESP-IDF install path such as `idf.currentSetup`, serial port) go in **user** settings. The ESP-IDF extension may write `idf.currentSetup` into workspace settings when you pick a version; move it to user settings before committing. *(Verify which ESP-IDF extension settings are safe at workspace scope.)* |
+| VS Code | Workspace settings (`.vscode/settings.json`, committed) hold only portable settings such as `idf.customExtraVars` for `IDF_TARGET`. Machine-specific ones (ESP-IDF install path `idf.currentSetup`, serial port `idf.port`) go in **user** settings, put there by hand. Never commit `idf.port`, not even `"detect"`: a workspace value overrides the user setting. Do not rely on `idf.saveScope`: with ESP-IDF v6.1.1 the extension still rewrote the project's `.vscode/settings.json` (adding `idf.currentSetup` and `"idf.port": "COM6"`) when **ESP-IDF: Select Current ESP-IDF Version** ran or a status-bar item (port, version) was clicked, with `"idf.saveScope": 1` set. Don't use the extension's status-bar pickers; build, flash and monitor with `idf.py` in the ESP-IDF terminal, and run `git status` after any extension change ([LL-0001](lessons-learned.md#ll-0001-idfsavescope-does-not-keep-idfcurrentsetup-out-of-the-repo)). If it appears there, move the line to user settings and `git restore` the project file. |
 | PowerShell | `param()` with defaults read from environment variables or `config.local.psd1`. Build paths from `$PSScriptRoot`. Check every path with `Test-Path` before use. |
 
 ### 4. Secrets follow the same pattern
@@ -63,7 +63,15 @@ Wi-Fi credentials, Home Assistant tokens, API keys and Zigbee network keys go on
 
 - Ignore every local override: `.env`, `config.local.psd1`, `*.local.*`, and similar.
 - Never ignore the templates (`.env.example`, `config.example.psd1`).
-- *(Future, optional)* a pre-commit check that blocks commits containing drive-letter or user-profile paths.
+
+### 7. Guard committed VS Code settings
+
+Every repo that commits `.vscode/` settings runs a guard that fails on `idf.currentSetup`, `idf.port`, drive-letter paths (`D:\`, `C:/`) and COM ports in tracked `.vscode/*.json` and `*.code-workspace` files (templates named `*.example.*` are skipped):
+
+- **CI (required):** a workflow with no path filter, so it always reports and can be a required check.
+- **Pre-commit hook (optional):** `.githooks/pre-commit`, turned on once per clone with `git config core.hooksPath .githooks`. It checks the staged copy, so the bad line never reaches a commit.
+
+Both call one PowerShell script, so the rules live in one place. Reference implementation: `tools/Test-CommittedSettings.ps1`, `.githooks/pre-commit` and `.github/workflows/settings-guard.yml` in the greenhouse repo.
 
 ## Checklist
 
@@ -71,4 +79,5 @@ Wi-Fi credentials, Home Assistant tokens, API keys and Zigbee network keys go on
 - [ ] Every local setting is in a template with a comment and example
 - [ ] Local files are gitignored; templates are committed
 - [ ] README has a Local setup section
+- [ ] `idf.currentSetup` and `idf.port` are only in VS Code user settings; the settings guard passes in CI
 - [ ] Scripts fail fast on missing settings

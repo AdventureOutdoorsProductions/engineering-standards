@@ -29,7 +29,7 @@ Procedure for developing Zigbee devices on the **Seeed Studio XIAO ESP32-C5** th
 
 ## 0. Hardware prerequisite: attach the antenna
 
-**The board has no onboard antenna.** The only way the radio reaches the air is the tiny **U.FL connector** on the top face, between the **R** (reset) and **B** (boot) buttons. Seeed ships the antenna in the box, but it is easy to miss. The XIAO FPC Antenna A-01 is a thin black flag with a short black cable, and in the retail packaging it can be wrapped around black foam.
+**The board has no onboard antenna.** The only way the radio reaches the air is the tiny **U.FL connector** on the top face, between the **R** (reset) and **B** (boot) buttons. Verified on the bench: with the **USB-C port toward you**, **R** is to the **right** of the antenna connector and **B** is to the **left** (mnemonic: **Reset = Right**). Seeed ships the antenna in the box, but it is easy to miss. The XIAO FPC Antenna A-01 is a thin black flag with a short black cable, and in the retail packaging it can be wrapped around black foam.
 
 A board with no antenna attached still boots and can even join Wi-Fi at close range, so it looks healthy while Zigbee fails. In the original bring-up of this procedure, a week of troubleshooting ended when the antenna was found wrapped around the packaging foam and attached.
 
