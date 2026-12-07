@@ -81,5 +81,6 @@ Each physical device or firmware project uses the same subfolders. This is the `
 
 - Every central index (outputs, cheat sheets, capabilities, processes, preflights, decisions, lessons learned, device lists) is linked from the [AOP Hub](hub.md), the org's list of lists.
 - A PR that creates, renames or removes a central list updates the hub in the same PR, or with a one-line PR here when the list lives in another repo.
+- The hub never links to something that does not exist yet or has no entries. It shows **Coming soon** with no link, and the PR that adds the first entry adds the link.
 - The org's member-only front page on GitHub links to the hub, so it is one click from the org page.
 - **Lists may be public; what they point to stays private.** This repository is public, so anyone can read the hub and the lists, but links into private repositories open only for people Chris has given access. Keep the files themselves in private repositories, and write link text and descriptions so they reveal no secrets: no design details, settings, personal information or anything Chris calls secret sauce. Name the thing; the details stay behind the link.
