@@ -10,7 +10,7 @@ The goal is not bureaucracy, but consistency. Standards help projects remain und
 
 ## Start here
 
-- **[The AOP Way](the-aop-way.md)**: the nine guiding principles (draft)
+- **[The AOP Way](the-aop-way.md)**: the ten guiding principles (draft)
 - **[Working Agreement](working-agreement.md)**: how Chris and Claude work together (draft)
 - **[Decision records](decisions/README.md)**: ADRs for org-wide decisions
 
@@ -31,6 +31,7 @@ Templates (idea brief, decision record, test plan, README, issues, PR) live in t
 - [CI and repository security](ci-and-repo-security.md) (draft)
 - Knowledge preservation
 - [Lessons learned](lessons-learned.md) (draft)
+- [Preflights](preflights.md) (draft): a short checklist before every repeatable process
 - Project lifecycle management (summarized in [The AOP Way](the-aop-way.md) principle 1)
 
 Procedures: [XIAO ESP32-C5 Zigbee Workflow](processes-and-procedures/XIAO-ESP32C5-Zigbee-Workflow.md), [GitHub repository settings](processes-and-procedures/github-repo-settings.md) (owner-only steps)
@@ -46,6 +47,7 @@ Procedures: [XIAO ESP32-C5 Zigbee Workflow](processes-and-procedures/XIAO-ESP32C
 - Long-term maintainability
 - Continuous learning and improvement
 - A stated need before changing what works
+- A preflight before every repeatable process
 
 How these become day-to-day practice: [The AOP Way](the-aop-way.md).
 

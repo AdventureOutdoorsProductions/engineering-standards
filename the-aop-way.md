@@ -4,11 +4,11 @@
 
 | | |
 |---|---|
-| Status | Draft v0.2 |
-| Last reviewed | 2026-12-06 |
+| Status | Draft v0.3 |
+| Last reviewed | 2026-12-07 |
 | Applies to | Every AOP project, repository and AI-agent session |
 
-Nine principles. Every other standard in this repository applies one of them.
+Ten principles. Every other standard in this repository applies one of them.
 
 ## 1. A light lifecycle, scaled to the project
 
@@ -70,6 +70,17 @@ Use the latest stable release of tools and libraries, pin the exact version, and
 - Exploring a new board, library or tool is welcome, on a branch, a bench experiment or in `research/`. That is learning, and it doesn't touch what works.
 - Replacing something that works (a protocol, a platform, a library, a part) starts with one or two sentences naming the problem the current choice fails to solve. That statement goes in the idea brief or the decision record, and the replacement is verified against it.
 - "Newer", "more popular" or "interesting" is not a stated problem. Upgrading a pinned version within the same technology is covered by principle 7.
+
+## 10. Every repeatable process starts with a preflight
+
+> If it will be done again, it gets a preflight. If the preflight missed something, the preflight gets fixed.
+
+- A preflight is a short checklist at the top of the process: each check says what to look at, the expected result, and whether a miss means **STOP** or **Fix**. It ends with how to recover, and shows when it was last verified.
+- Checks look; they don't touch. Anything that could hurt someone, ruin material or tools, or leak a secret is a STOP.
+- Preflights are kept current: every run that finds a gap updates the preflight, and a version upgrade updates its expected values.
+- Safety-critical work (shop machines, mains, LiPo, RF) runs its preflight every time, however familiar the job feels.
+
+See [Preflights](preflights.md) and the [preflight template](templates/preflight-template.md).
 
 [idea-brief]: https://github.com/AdventureOutdoorsProductions/.github/blob/main/templates/idea-brief.md
 [test-plan]: https://github.com/AdventureOutdoorsProductions/.github/blob/main/templates/test-plan.md
