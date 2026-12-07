@@ -2,12 +2,16 @@
 
 The list of lists: every central index in the AdventureOutdoorsProductions org, one click away. Bookmark this page. Rule: [Project Organization](project-organization.md) section 7.
 
-## Waiting on me
+## Start here (picking back up)
 
-| List | What it answers | Link |
+Open these two first, in this order, whenever you come back after a break.
+
+| | What it answers | Link |
 |---|---|---|
-| Open pull requests | What is waiting for my review or merge? | [All open PRs in the org](https://github.com/pulls?q=is%3Aopen+is%3Apr+org%3AAdventureOutdoorsProductions+sort%3Acreated-desc) |
-| Idea board | Which ideas are in which stage? | [Org projects](https://github.com/AdventureOutdoorsProductions/projects) |
+| 1. Open pull requests | What is waiting for my review or merge? | [All open PRs in the org](https://github.com/pulls?q=is%3Aopen+is%3Apr+org%3AAdventureOutdoorsProductions+sort%3Acreated-desc) |
+| 2. Idea board | Which ideas are in which stage, and what's next? | [Org projects](https://github.com/orgs/AdventureOutdoorsProductions/projects) |
+
+Then, if you are about to make something: the [output index](outputs/README.md) for the latest files, and the [cheat sheet index](cheat-sheets/README.md) for how to do it again.
 
 ## Find a thing
 
