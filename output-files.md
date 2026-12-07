@@ -1,84 +1,136 @@
-# Output Files
+# Design and Output Files
 
 | | |
 |---|---|
-| Status | Draft v0.1 |
+| Status | Draft v0.2 |
 | Last reviewed | 2026-12-07 |
-| Applies to | Every file a project produces for use outside the repo: print, cut, flash, view or hand to someone |
+| Applies to | Every design file and every output: models, CAD source, machine files, firmware, documents, images |
 
 ## Purpose
 
-Every output file has one home, one predictable name and one line in the [output index](outputs/README.md), so Chris can find it months later without remembering which thread made it. This standard applies [The AOP Way](the-aop-way.md) principles 4 (decisions are written down), 8 (safe and private by default) and 11 (every capability has a cheat sheet), and [Project Organization](project-organization.md).
+Every design and output file has one home, a predictable folder and file name, and one line in the [output index](outputs/README.md), so a file can be found months later without remembering which thread made it. Files live in three places, GitHub, Google Drive and the DAS, and **the folder path is the same in all three**, so finding a project in one place tells you where it is in the others. Decision: [ADR-0004](decisions/ADR-0004-one-path-across-github-drive-and-das.md). Size limits: [ADR-0003](decisions/ADR-0003-large-outputs-in-github-releases.md).
 
-An **output** is a file someone uses rather than edits: an STL to print, an SVG to cut, a firmware image to flash, a PDF to print, a wiring diagram to look at. Source files (code, specs, CAD source) follow their own standards.
+| Word | Means | Examples |
+|---|---|---|
+| **Output** | A file someone uses rather than edits | STL, STEP, 3MF, SVG, DXF, PES, firmware `.bin`, PDF |
+| **Machine file** | An output prepared for one machine and material | G-code, `.bgcode`, `.nc`, sliced 3MF project, laser job |
+| **Native source** | The file a design tool edits | Fusion `.f3d`/`.f3z`, Blender `.blend`, FreeCAD `.FCStd`, LightBurn `.lbrn2`, xTool `.xcs`, Vectric `.crv`, Inkscape master SVG |
+| **Code source** | Text that generates a part | `spec.yaml`, `part.py` (build123d) |
 
 ## Rules
 
-### 1. Every output lands in a repo, through a PR
+### 1. One path everywhere
 
-- Claude's working folders (the project's shared files, a chat attachment) are a **delivery tray**, not a home. Anything Chris may want again goes into its repo in a PR in the same thread that made it, and Claude's reply links to the file **on GitHub**.
-- A quick try-it file can be handed over in chat first, but it gets its home before the thread is resolved.
-
-### 2. Where each kind of output lives
-
-Decide in this order: **belongs to one project?** It lives in that project's repo. **Reusable across projects?** It lives in `fabrication` (physical) or the repo that owns the capability.
-
-| Output | Repo | Folder | Committed? |
-|---|---|---|---|
-| Enclosure, bracket or part for **one device or project** (STL, STEP, 3MF) | The project's repo | `<device>/hardware/cad/release/` | Yes |
-| **General-purpose** part or personalization template | `fabrication` | `parts/<part>/release/` | Yes |
-| **Remix of someone else's model** (Printables, Thingiverse, vendor) | `fabrication` (private) | `remixes/<remix>/release/` | Yes, with source and licence note |
-| 2D designs for laser, CNC, plasma, Cricut (SVG, DXF) | Same rule as parts | `.../release/` | Yes |
-| Embroidery files (PES) | Same rule as parts | `.../release/` | Yes |
-| Machine files (G-code, `.bgcode`, `.nc`, sliced 3MF with toolpaths) | None | Made locally per job | **No** (per printer and job) |
-| Firmware images (`.bin`, `.uf2`, `.hex`) | The device's repo | **GitHub Release** on the version tag | **No**, attached to the Release |
-| Wiring diagrams, screenshots, previews (PNG, SVG) | The device's repo | `<device>/docs/img/` | Yes, under 1 MB each |
-| Printable documents (labels, checklists as PDF) | The owning repo | Next to the Markdown source, in `docs/` | Only if there is no Markdown source |
-| Test data and logs (CSV) | The device's repo | `<device>/test-results/` | Yes |
-| Bench photos, videos | Google Drive | One folder per project | No; link the folder from the README |
-| Spreadsheets, family-editable docs | Google Drive | One folder per project | No; link from the README |
-| Home Assistant blueprints and config snippets | The owning repo | `home-assistant/` | Yes |
-
-### 3. Every output folder has a README
-
-The `README.md` next to `release/` says, in this order: what it is and what it fits; **status** (untested, test-printed, verified); how to make it (printer and material, or machine and settings); the **source and licence** for anything not 100 % AOP; and a version history (one line per version). GitHub code search cannot read STL or other binary files, so the README is what makes an output findable by search.
-
-### 4. Names
+Every part, design or device has a **part path**: its repo, then its folder inside the repo.
 
 ```
-<name>-v<MAJOR>.<MINOR>.<PATCH>[-<body>].<ext>
+<repo>/<folder path in the repo>
+fabrication/remixes/wroom-32d-long-case/variants/base-bh1750
 ```
 
-- `<name>` is the folder name: lowercase kebab-case, says what it is and what it fits, for example `wroom-32d-long-case-base-bh1750`.
-- The version is in the file name because files leave the repo (USB stick, printer, slicer) and must still say which one they are. Versions follow [Naming Conventions](naming-conventions.md) section 4: `0.x` until test-fitted, `1.0.0` once verified.
-- `-<body>` names one piece of a multi-part design: `-base`, `-lid`, `-button`.
-- Keep every released version in `release/`; these files are small, and an older version is sometimes the one that fits. Mark the current one in the README.
+| Place | Root | Full path for the example |
+|---|---|---|
+| GitHub | the repo | `fabrication/remixes/wroom-32d-long-case/variants/base-bh1750/` |
+| Google Drive | `Adventure Outdoors Productions/Engineering/` | `Adventure Outdoors Productions/Engineering/fabrication/remixes/wroom-32d-long-case/variants/base-bh1750/` |
+| DAS | `AOP-Engineering\` at the top of the DAS | `AOP-Engineering\fabrication\remixes\wroom-32d-long-case\variants\base-bh1750\` |
 
-### 5. Size limits
+- Make the Drive or DAS folder only when there is something to put in it. No empty mirrors.
+- The GitHub folder is always created first, because it holds the README that points to the other two.
+- Never write the DAS drive letter or a full local path in a repo ([Configuration and Paths](configuration-and-paths.md)). Write it as `DAS: AOP-Engineering\<part path>`.
 
-From [ADR-0003](decisions/ADR-0003-large-outputs-in-github-releases.md):
+### 2. What lives where
 
-| File size | Where |
+| File | Where | Folder |
+|---|---|---|
+| README, specs, code source (`spec.yaml`, `part.py`) | GitHub | `<part>/` |
+| Outputs under 10 MB (STL, STEP, 3MF, SVG, DXF, PES, PDF) | GitHub | `<part>/release/` |
+| **Proven machine files** under 10 MB (G-code, `.bgcode`, `.nc`, sliced 3MF, laser jobs) | GitHub | `<part>/release/machine-files/` |
+| Outputs and machine files from 10 MB to 2 GB | GitHub Release on the version tag | linked from the README |
+| Firmware images | GitHub Release on the version tag | linked from the README |
+| Preview pictures, wiring diagrams (under 1 MB each) | GitHub | `<part>/img/` |
+| **Native source** (Fusion, Blender, LightBurn, Vectric and so on), any size | Google Drive | `<part path>/source/` |
+| Bench photos and video worth sharing, spreadsheets, family-editable docs | Google Drive | `<part path>/photos/`, `video/`, `docs/` |
+| Full-resolution masters, raw video, 3D scans, archives, anything over 2 GB | DAS | `<part path>\` |
+
+- **Machine files:** commit one only when it has made a good part (a "proven" file), so it can be sent straight to a printer, the print farm or a machine again. Untried machine files are made locally and not committed. Claude does not write CNC, mill or plasma G-code until that machine has a preflight and an air-cut checkpoint; those files come from Chris's CAM.
+- **Fusion 360:** the live design stays in the Fusion cloud, which keeps its own history. At each release, export `<part>-v<version>.f3d` to the Drive `source/` folder. The Fusion project and design use the part name.
+- **Other native source:** keep the working file as `<part>.<ext>` in Drive `source/`, and save a copy named `<part>-v<version>.<ext>` at each release.
+- **The DAS is not a backup.** Anything that lives only on the DAS needs a second copy somewhere else.
+
+### 3. Every part folder has a README
+
+The `README.md` says, in this order: what it is and what it fits; **status** (Untested, Test-fitted, Verified, Superseded); how to make it (machine, material, settings); **source and licence** for anything not 100 % AOP; a **Locations** table; and a version history (one line per version).
+
+```markdown
+## Locations
+
+| Place | Link or path |
 |---|---|
-| Under 10 MB | Commit it |
-| 10 MB to 2 GB | Attach it to the GitHub Release for the version tag, and link it from the README |
-| Photos and video | Google Drive |
+| GitHub | this folder |
+| Google Drive | [source and photos](<Drive folder link>) |
+| DAS | `AOP-Engineering\fabrication\remixes\wroom-32d-long-case\variants\base-bh1750\` |
+```
 
-No Git LFS until a stated need appears (principle 9).
+Leave out a row when nothing is there. GitHub search cannot read STL or other binary files, so the README is what makes a part findable.
+
+### 4. Folder names
+
+- Lowercase kebab-case, saying what it is and what it fits: `wroom-32d-long-case`, `greenhouse-light-sensor-cap`.
+- **Families:** when several variants share an interface that never changes (same lid, carrier and snap fit, for example), use one family folder:
+
+```
+<family>/
+├── README.md        The shared interface and the rule that it never changes; variants table
+├── upstream/        Unchanged original files, for a remix (with their source and licence)
+├── common/release/  Parts every variant uses (lid, carrier)
+└── variants/
+    └── <variant>/   One folder per variant, named for what it adds: base-veml7700, base-ds18b20-2wire
+        ├── README.md
+        ├── release/
+        └── img/
+```
+
+- Each variant's file names start with the family name, so a file still says what it is once it leaves the folder.
+
+### 5. File names
+
+```
+<name>-v<MAJOR>.<MINOR>.<PATCH>[-<body>][-<machine>-<material>].<ext>
+```
+
+| Part | Rule | Example |
+|---|---|---|
+| `<name>` | The folder name; for a variant, family + variant | `wroom-32d-long-case-base-veml7700` |
+| Version | [SemVer](naming-conventions.md#4-versions-and-tags-semver): `0.x` until test-fitted, `1.0.0` once verified | `v0.1.0` |
+| `<body>` | One piece of a multi-part design | `-lid`, `-carrier`, `-button` |
+| `<machine>-<material>` | Machine files only, using the slugs below | `-core-one-plus-petg` |
+
+Full example: `wroom-32d-long-case-base-veml7700-v0.2.0-core-one-plus-petg.bgcode`.
+
+Keep every released version in `release/`; they are small, and an older version is sometimes the one that fits. The README marks the current one.
+
+**Machine slugs:** `xl` (Prusa XL), `core-one-plus` (Prusa Core ONE+), `mk3s-plus` (Prusa MK3S+, print farm), `cc2` (Elegoo Centauri Carbon 2), `onefinity` (Onefinity Elite Journeyman), `crossfire` (Langmuir Crossfire PRO), `c500` (NestWorks C500), `p2s` (xTool P2S), `f2-mopa` (xTool F2 Ultra MOPA), `f2-uv` (xTool F2 Ultra UV), `cricut` (Cricut Joy Xtra), `se625` (Brother SE625). Add a slug here when a machine is added.
+
+**Material slugs:** the material, then the thickness for sheet stock: `pla`, `petg`, `asa`, `tpu`, `pa-cf`; `ply-3mm`, `acrylic-3mm`, `steel-16ga`.
 
 ### 6. Licences and privacy
 
-- A remix or download of someone else's model lives in a **private** repo until both licences are checked and recorded in its README. Never put an unverified or NC (non-commercial) licensed file in a public repo such as `wr4vr-meshcore`.
+- A remix or download of someone else's model lives in a **private** repo until every source licence is checked and recorded in its README. Never put an unverified or NC (non-commercial) licensed file in a public repo such as `wr4vr-meshcore`.
 - Credit the original authors by name in the README.
 - No personal details (home address, phone number, family names) in outputs that will be shared, unless the output is a personalized gift made for that person.
 
 ### 7. One index
 
-The [output index](outputs/README.md) lists every output, **newest first**, split into one page per year so it stays fast as it grows. A PR that adds or changes an output in another repo comes with a one-line PR here that adds its row; both PRs link each other. How to find things: [Where to find outputs](cheat-sheets/where-to-find-outputs.md). The index is listed in the [AOP Hub](hub.md). The index is public (this repo is), but the files stay in private repos: each row names the file and says what it is, with no secrets in the text.
+The [output index](outputs/README.md) lists every output, **newest first**, with one page per year so it stays fast as it grows. Each row links the file on GitHub (or its Release asset) and the folder, whose README links Drive and names the DAS path. A PR that adds an output in another repo comes with a one-line PR here that adds its row. How to find things: [Where to find outputs](cheat-sheets/where-to-find-outputs.md). The index is listed in the [AOP Hub](hub.md). The index is public (this repo is), but the files stay in private repos: each row names the file and says what it is, with no secrets in the text.
 
-## Checklist for a new output
+### 8. Existing files on the DAS
 
-- [ ] File in the right repo and folder (table above), named `<name>-v<version>.<ext>`
-- [ ] README next to it: what, status, how to make, source and licence, version history
+Hundreds of thousands of existing files stay where they are. Only new work uses `AOP-Engineering\`. When an old project becomes active again, give it a part path and move its active files into the tree then (principle 9: a stated need drives change). For finding things across the whole DAS, use a filename search tool rather than reorganizing.
+
+## Checklist for a new part or output
+
+- [ ] Part path chosen; GitHub folder made with a README (status, how to make, source and licence, Locations, versions)
+- [ ] Outputs in `release/`, proven machine files in `release/machine-files/`, named `<name>-v<version>[-<body>][-<machine>-<material>].<ext>`
+- [ ] Native source in Drive `<part path>/source/`, exported or copied with the version at each release
 - [ ] Row added at the top of this year's [output index](outputs/README.md) page
 - [ ] Claude's reply links to the file on GitHub

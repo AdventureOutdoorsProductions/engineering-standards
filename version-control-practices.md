@@ -56,7 +56,7 @@ Commit what a person wrote or chose. Do not commit what a tool can regenerate.
 ### 6. Large and binary files
 
 - Documentation images: compress before committing; aim for under 1 MB each.
-- Outputs (STL, STEP, SVG and so on) under 10 MB are committed in the owning repo's `release/` folder. Firmware images and anything from 10 MB to 2 GB go on the GitHub Release; photos and video go in Google Drive. No Git LFS. See [Output Files](output-files.md) and [ADR-0003](decisions/ADR-0003-large-outputs-in-github-releases.md).
+- Outputs (STL, STEP, SVG and so on) under 10 MB are committed in the owning repo's `release/` folder. Firmware images and anything from 10 MB to 2 GB go on the GitHub Release; native design source (Fusion and so on), photos and video go in Google Drive; masters and anything over 2 GB on the DAS. No Git LFS. See [Design and Output Files](output-files.md), [ADR-0003](decisions/ADR-0003-large-outputs-in-github-releases.md) and [ADR-0004](decisions/ADR-0004-one-path-across-github-drive-and-das.md).
 
 ### 7. Releases
 
