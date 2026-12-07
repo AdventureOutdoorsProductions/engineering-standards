@@ -41,6 +41,8 @@ A piece of work is done when all of these are true:
 
 - [ ] Acceptance checkpoints passed, with evidence saved (for example in `test-results/`)
 - [ ] Documentation updated (README, wiring, Local setup)
+- [ ] Preflight added or updated for any repeatable process this work created or changed ([Preflights](preflights.md))
+- [ ] Cheat sheet added or updated for any capability this work created or changed, and listed in the [index](cheat-sheets/README.md)
 - [ ] Decisions recorded as ADRs
 - [ ] PR reviewed and merged by Chris
 - [ ] Released with a version tag, if it is a device or release ([Naming Conventions](naming-conventions.md) section 4)

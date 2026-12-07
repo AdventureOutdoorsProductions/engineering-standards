@@ -35,7 +35,7 @@ Number lessons `LL-NNNN` in order. Each entry has:
 
 ### 4. Close the loop
 
-A lesson is done when its prevention is merged: the doc or standard is corrected and, where possible, a check (CI or pre-commit) catches a repeat.
+A lesson is done when its prevention is merged: the doc or standard is corrected and, where possible, a check (CI or pre-commit) catches a repeat. If the lesson came from a repeatable process, its preflight gains a check for it ([Preflights](preflights.md) rule 6).
 
 ## Log
 

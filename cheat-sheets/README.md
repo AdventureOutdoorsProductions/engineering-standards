@@ -1,0 +1,53 @@
+# Cheat Sheet Index
+
+Every AOP cheat sheet, in one place. Standard: [Cheat Sheets](../cheat-sheets.md).
+
+## Search
+
+Sign in to GitHub first; these links search the org's private repositories.
+
+- **[Search all cheat sheets](https://github.com/search?q=org%3AAdventureOutdoorsProductions+path%3Acheat-sheets&type=code)**: then add your word to the end of the search box, for example `flash` or `COM port`.
+- **[Search all preflights](https://github.com/search?q=org%3AAdventureOutdoorsProductions+%22%23%23+Preflight%22&type=code)**
+- On this page: **Ctrl+F**.
+
+GitHub code search covers each repo's default branch, so a cheat sheet shows up once its PR is merged.
+
+Add a row in the same PR as each new cheat sheet or preflight.
+
+## Capabilities
+
+| Capability | Cheat sheet | Repo | Last verified |
+|---|---|---|---|
+| *None yet* | | | |
+
+## Processes and procedures
+
+| Process | Cheat sheet | Full procedure | Last verified |
+|---|---|---|---|
+| *None yet* | | | |
+
+## Troubleshooting
+
+| Topic | Cheat sheet | Repo | Last verified |
+|---|---|---|---|
+| *None yet* | | | |
+
+## Preflights
+
+| Process | Preflight | Safety-critical | Last verified |
+|---|---|---|---|
+| *None yet* | | | |
+
+## Planned
+
+Written the next time each capability is used (principle 9: a stated need drives change).
+
+| Cheat sheet | Will live at |
+|---|---|
+| ESP-IDF Zigbee firmware (XIAO ESP32-C5) | `zigbee-devices/cheat-sheets/esp-idf-zigbee.md` |
+| ESPHome nodes (ESP32-WROOM) | `esphome-devices/cheat-sheets/esphome.md` |
+| Home Assistant ZHA | `engineering-standards/cheat-sheets/home-assistant-zha.md` |
+| MeshCore nodes and repeaters | `meshcore/cheat-sheets/meshcore.md` |
+| Git and GitHub pull requests | `engineering-standards/cheat-sheets/git-and-github.md` |
+| Troubleshooting: Zigbee device won't join | `zigbee-devices/cheat-sheets/troubleshoot-zigbee-join.md` |
+| Onefinity Elite CNC (ATC, vacuum table), safety-critical | to be decided |
