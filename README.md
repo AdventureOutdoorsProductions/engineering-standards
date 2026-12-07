@@ -25,7 +25,7 @@ Templates (idea brief, decision record, test plan, README, issues, PR) live in t
 
 - [Naming conventions](naming-conventions.md) (draft)
 - [Project organization](project-organization.md) (draft)
-- Documentation
+- [Documentation](documentation.md) (draft): patterned documents keep every section, in order, even when empty
 - [Hardware documentation and BOM](hardware-documentation.md) (draft)
 - CAD and design files
 - [Firmware and software](firmware-and-software.md) (draft)
@@ -36,7 +36,7 @@ Templates (idea brief, decision record, test plan, README, issues, PR) live in t
 - Knowledge preservation
 - [Lessons learned](lessons-learned.md) (draft)
 - [Preflights](preflights.md) (draft): a short checklist before every repeatable process
-- [Build sheets](build-sheets.md) (draft): every cut list, fabrication sheet and build list has Preflight, Pro Tips and, where there is a hazard, Safety sections
+- [Build sheets](build-sheets.md) (draft): every cut list, fabrication sheet and build list has Safety, Preflight and Pro Tips sections
 - [Cheat sheets](cheat-sheets.md) (draft): a one-page quick reference for every capability
 - Project lifecycle management (summarized in [The AOP Way](the-aop-way.md) principle 1)
 

@@ -3,8 +3,9 @@ Build sheet template: cut lists, fabrication sheets, build lists, assembly
 and wiring steps. Copy to <part path>/docs/build-sheet.md (or cut-list.md,
 assembly.md).
 Standard: engineering-standards/build-sheets.md
-Delete this comment and every <placeholder>. Delete the Safety section only
-if the build has no hazard at all (see the standard, rule 2).
+Delete this comment and every <placeholder>. Never delete a section: if it
+is empty, write "None yet." or "Not applicable: <reason>." under its heading
+(Documentation standard, rule 1).
 -->
 
 # <What it makes> build sheet
@@ -26,6 +27,8 @@ if the build has no hazard at all (see the standard, rule 2).
 
 PPE: <safety glasses, hearing protection, respirator, gloves, laser goggles for this wavelength>.
 
+<If no hazard applies, replace the table and PPE line with: Not applicable: <reason>.>
+
 ## Preflight
 
 | # | Check (what, and exactly where) | Expected | If not |
@@ -46,6 +49,8 @@ Machine preflight: <link to the machine's preflight, if it has one>.
 
 - <A tip from a real build: jig, order of operations, setting that worked>
 - <What to buy or cut extra of>
+
+<On a first build with nothing learned yet: None yet.>
 
 ## Checkpoints
 

@@ -8,12 +8,12 @@
 
 ## Purpose
 
-A build sheet is what Chris has in hand while making something. Every one has the same three extra sections, so each build starts ready, stays safe, and passes on what was learned last time:
+A build sheet is what Chris has in hand while making something. Every one has the same three extra sections, always present and always in the same order, so each build starts ready, stays safe, and passes on what was learned last time:
 
 | Section | Question it answers | Required |
 |---|---|---|
 | **Preflight** | "Am I ready to start?" | Always |
-| **Safety** | "What can hurt me, the machine or the work, and how do I prevent it?" | Whenever the build has a hazard (see rule 2) |
+| **Safety** | "What can hurt me, the machine or the work, and how do I prevent it?" | Always; "Not applicable: <reason>" when there is no hazard |
 | **Pro Tips** | "What makes this go faster, cleaner or better?" | Always |
 
 This standard applies [The AOP Way](the-aop-way.md) principles 8 (safe by default) and 10 (a preflight before every repeatable process).
@@ -26,10 +26,10 @@ Cut lists, fabrication sheets, build lists, bills of materials used at the bench
 
 ### 2. Sections, in this order
 
-Use the [build sheet template](templates/build-sheet-template.md).
+Use the [build sheet template](templates/build-sheet-template.md). Every section is always present, with its heading in this order; an empty one says `None yet.` or `Not applicable: <reason>.` ([Documentation](documentation.md) rule 1).
 
 1. **At a glance:** what it makes, status, version, time, and links to the part folder and files ([Design and Output Files](output-files.md)).
-2. **Safety:** required whenever the build involves a hazard: power tools or machines (CNC, mill, plasma, laser, saws), heat (soldering, hot glue, printers), fumes or dust, mains voltage, LiPo cells, RF, chemicals (resin, finishes, solvents), sharp edges or heavy parts. It lists the hazards, the PPE and the rules that apply **during** the work. If there is truly no hazard, leave it out; never write a filler line.
+2. **Safety:** the hazards, the PPE and the rules that apply **during** the work. Check for: power tools or machines (CNC, mill, plasma, laser, saws), heat (soldering, hot glue, printers), fumes or dust, mains voltage, LiPo cells, RF, chemicals (resin, finishes, solvents), sharp edges or heavy parts. If none apply, the section says `Not applicable: <reason>.`
 3. **Preflight:** the checklist from the [preflight template](templates/preflight-template.md), or a link to the machine's or process's own preflight plus any checks specific to this build. Safety items in the preflight are **STOP** items ([Preflights](preflights.md)).
 4. **The list or steps:** cut list, parts list, steps, settings, whatever the sheet is for.
 5. **Pro Tips:** short, specific tips that make the work better: jig and fixture ideas, order of operations, settings that worked, how to hide a seam, what to buy extra of. Each tip is one or two lines.
@@ -52,7 +52,8 @@ Next to what they build, in the part or device folder: `<part path>/docs/build-s
 ## Checklist for a new build sheet
 
 - [ ] Made from the [template](templates/build-sheet-template.md), in the part or device folder
-- [ ] Safety section if the build has any hazard in rule 2
-- [ ] Preflight section (or a link to the machine preflight plus build-specific checks)
-- [ ] Pro Tips section, with at least the tips known now
+- [ ] Every section present, in order; empty ones say `None yet.` or `Not applicable: <reason>.`
+- [ ] Safety checked against every hazard in rule 2
+- [ ] Preflight (or a link to the machine preflight plus build-specific checks)
+- [ ] Pro Tips, with at least the tips known now
 - [ ] Checkpoints for each stage
