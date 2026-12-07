@@ -87,7 +87,8 @@ See [Preflights](preflights.md) and the [preflight template](templates/preflight
 > If you'd have to look it up again, it belongs on the cheat sheet.
 
 - A cheat sheet is a one-page quick reference: key facts, the common tasks with where each happens, gotchas, and how to get unstuck. It links to the preflight and procedure instead of repeating them.
-- A new capability isn't done until its cheat sheet exists and is listed in the one [cheat sheet index](cheat-sheets/README.md).
+- Cheat sheets also cover processes and procedures in short form, and troubleshooting (symptom, cause, fix).
+- A new capability isn't done until its cheat sheet exists and is listed in the one [cheat sheet index](cheat-sheets/README.md), which also links every preflight.
 - Cheat sheets are kept current the same way as preflights: fix them whenever they were missing something.
 
 See [Cheat Sheets](cheat-sheets.md) and the [cheat sheet template](templates/cheat-sheet-template.md).

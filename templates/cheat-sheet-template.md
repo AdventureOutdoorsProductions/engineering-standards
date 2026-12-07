@@ -5,7 +5,7 @@ Standard: engineering-standards/cheat-sheets.md
 Keep it to one page. Delete this comment and every <placeholder>.
 -->
 
-# <Capability> cheat sheet
+# <Capability, process or troubleshooting topic> cheat sheet
 
 <One line: what this capability is.>
 
@@ -37,3 +37,12 @@ Keep it to one page. Delete this comment and every <placeholder>.
 
 - <How to get back to known-good>
 - <Where to look next>
+
+<!--
+Troubleshooting cheat sheet (troubleshoot-<topic>.md): replace "Common tasks"
+and "Gotchas" with this table, most common symptom first.
+
+| Symptom | Likely cause | Check | Fix |
+|---|---|---|---|
+| <what you see> | <cause> | <how to confirm, and where> | <fix> (<LL-NNNN link>) |
+-->

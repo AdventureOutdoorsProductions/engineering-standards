@@ -12,21 +12,42 @@ Sign in to GitHub first; these links search the org's private repositories.
 
 GitHub code search covers each repo's default branch, so a cheat sheet shows up once its PR is merged.
 
-## Cheat sheets
+Add a row in the same PR as each new cheat sheet or preflight.
+
+## Capabilities
 
 | Capability | Cheat sheet | Repo | Last verified |
 |---|---|---|---|
-| *None yet. Add a row in the same PR as each new cheat sheet.* | | | |
+| *None yet* | | | |
+
+## Processes and procedures
+
+| Process | Cheat sheet | Full procedure | Last verified |
+|---|---|---|---|
+| *None yet* | | | |
+
+## Troubleshooting
+
+| Topic | Cheat sheet | Repo | Last verified |
+|---|---|---|---|
+| *None yet* | | | |
+
+## Preflights
+
+| Process | Preflight | Safety-critical | Last verified |
+|---|---|---|---|
+| *None yet* | | | |
 
 ## Planned
 
 Written the next time each capability is used (principle 9: a stated need drives change).
 
-| Capability | Will live at |
+| Cheat sheet | Will live at |
 |---|---|
 | ESP-IDF Zigbee firmware (XIAO ESP32-C5) | `zigbee-devices/cheat-sheets/esp-idf-zigbee.md` |
 | ESPHome nodes (ESP32-WROOM) | `esphome-devices/cheat-sheets/esphome.md` |
 | Home Assistant ZHA | `engineering-standards/cheat-sheets/home-assistant-zha.md` |
 | MeshCore nodes and repeaters | `meshcore/cheat-sheets/meshcore.md` |
 | Git and GitHub pull requests | `engineering-standards/cheat-sheets/git-and-github.md` |
+| Troubleshooting: Zigbee device won't join | `zigbee-devices/cheat-sheets/troubleshoot-zigbee-join.md` |
 | Onefinity Elite CNC (ATC, vacuum table), safety-critical | to be decided |

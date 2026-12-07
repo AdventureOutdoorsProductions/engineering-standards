@@ -8,7 +8,13 @@
 
 ## Purpose
 
-A cheat sheet is a one-page quick reference for a **capability**: something Chris does, such as ESP-IDF Zigbee firmware, ESPHome nodes, MeshCore radios, Git pull requests or the Onefinity CNC. It answers "how do I do that again?" in seconds, so coming back after months is fast. This standard applies [The AOP Way](the-aop-way.md) principle 11.
+A cheat sheet is a one-page quick reference. It answers "how do I do that again?" or "how do I fix this?" in seconds, so coming back after months is fast. There are three kinds:
+
+| Kind | Covers | Example |
+|---|---|---|
+| **Capability** | A technology or tool Chris uses | ESP-IDF Zigbee firmware, ESPHome, MeshCore, Git pull requests, the Onefinity CNC |
+| **Process** | A repeatable process or procedure, in short form | Flashing and joining a Zigbee end device, adding a new ESPHome node |
+| **Troubleshooting** | Symptoms, causes and fixes | Zigbee device won't join, VS Code changed `.vscode` files | This standard applies [The AOP Way](the-aop-way.md) principle 11.
 
 ## How it relates to the other documents
 
@@ -22,14 +28,15 @@ A cheat sheet **links** to its preflight and procedure; it does not copy them. W
 
 ## Rules
 
-### 1. Every capability has one
+### 1. When one is required
 
-- Adding a new capability is not done until its cheat sheet exists and is listed in the [index](cheat-sheets/README.md) ([Working Agreement](working-agreement.md) definition of done).
-- One cheat sheet per capability. If it no longer fits on one page, split the capability.
+- Every **capability** has one. Adding a new capability is not done until its cheat sheet exists and is listed in the [index](cheat-sheets/README.md) ([Working Agreement](working-agreement.md) definition of done).
+- A **process** or **troubleshooting** cheat sheet is added when the full procedure or the lessons are too long to scan quickly. A capability cheat sheet links to them.
+- One page each. If it no longer fits, split it.
 
 ### 2. What it holds
 
-Use the [cheat sheet template](templates/cheat-sheet-template.md). In order:
+Use the [cheat sheet template](templates/cheat-sheet-template.md). Capability and process cheat sheets hold, in order:
 
 1. **What it is:** one line, plus links to the preflight, procedure and ADRs.
 2. **Key facts:** pinned versions, pins, ports, channels, addresses (never secrets or machine-specific values, see [Configuration and Paths](configuration-and-paths.md)).
@@ -38,15 +45,17 @@ Use the [cheat sheet template](templates/cheat-sheet-template.md). In order:
 5. **If stuck:** how to get back to known-good, and where to look next.
 6. **Last verified:** the date it was last used for real.
 
+A troubleshooting cheat sheet replaces Common tasks and Gotchas with one table: **Symptom | Likely cause | Check | Fix**, most common first, with lessons-learned links.
+
 ### 3. Where it lives and how it is named
 
 - **In the repository that owns the capability**, in a `cheat-sheets/` folder at the repo root: for example `zigbee-devices/cheat-sheets/esp-idf-zigbee.md`.
 - **Org-wide capabilities** (Git, GitHub, PowerShell, VS Code) live in [`engineering-standards/cheat-sheets/`](cheat-sheets/README.md).
-- File name: the capability in lowercase kebab-case, `<capability>.md`. No dates or versions in the name; those go inside.
+- File name: lowercase kebab-case. Capability: `<capability>.md`. Process: `<process>.md`. Troubleshooting: `troubleshoot-<topic>.md`. No dates or versions in the name; those go inside.
 
 ### 4. One index
 
-[`cheat-sheets/README.md`](cheat-sheets/README.md) in this repository lists **every** cheat sheet in the org, with a link, its repo and its last-verified date. A PR that adds, renames or removes a cheat sheet in another repo comes with a one-line PR here to update the index.
+[`cheat-sheets/README.md`](cheat-sheets/README.md) in this repository lists **every** cheat sheet in the org by kind, with a link, its repo and its last-verified date, and links to every preflight. A PR that adds, renames or removes a cheat sheet in another repo comes with a one-line PR here to update the index.
 
 ### 5. Keep it current
 
