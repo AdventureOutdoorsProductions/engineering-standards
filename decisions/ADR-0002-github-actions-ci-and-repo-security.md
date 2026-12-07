@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Status | Proposed |
+| Status | Accepted (Chris merged it, 2026-12-06) |
 | Date | 2026-12-05 |
 | Deciders | Chris (decision), Claude (research and recommendation) |
 

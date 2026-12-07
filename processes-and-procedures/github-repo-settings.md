@@ -3,23 +3,29 @@
 | | |
 |---|---|
 | Status | Draft v0.1 |
-| Last reviewed | 2026-12-05 |
+| Last reviewed | 2026-12-07 |
 | Who | Chris (org owner). Claude cannot change these settings. |
 | Standard | [CI and repository security](../ci-and-repo-security.md) |
 
 Every step happens on the **GitHub website** (github.com), signed in as the org owner. Do one step, check the result, then go to the next. GitHub moves buttons now and then; if a name below does not match, look for the closest match on the same page.
 
-Repos as of 2026-12-05:
+All nine org repos, checked 2026-12-07. Use this table to know which parts apply to each repo.
 
-| Repo | Visibility | CI checks to require |
-|---|---|---|
-| engineering-standards | Public | none yet |
-| .github | Public | none yet |
-| portfolio | Public | none yet |
-| greenhouse | Private | Firmware build result, trufflehog, Settings guard |
-| zigbee-devices | Private | Firmware build result, trufflehog, Settings guard |
-| esphome-devices | Private | ESPHome validate result, trufflehog, Settings guard |
-| meshcore, ham-shack, aop-ai | Private | trufflehog |
+| Repo | Visibility | Part B3: secret scanning | Part C: ruleset on `main` | Part C5: checks to require |
+|---|---|---|---|---|
+| engineering-standards | Public | Yes, turn it on | Enforced | None (no CI) |
+| .github | Public | Yes, turn it on | Enforced | None (no CI) |
+| portfolio | Public | Yes, turn it on | Enforced | None (no CI) |
+| greenhouse | Private | Not available; CI scan instead | Create it; not enforced on Free | `Firmware build result`, `trufflehog`, `Settings guard` |
+| zigbee-devices | Private | Not available; CI scan instead | Create it; not enforced on Free | `Firmware build result`, `trufflehog`, `Settings guard` |
+| esphome-devices | Private | Not available; CI scan instead | Create it; not enforced on Free | `ESPHome validate result`, `trufflehog` |
+| meshcore | Private | Not available; no CI scan yet | Create it; not enforced on Free | None (no CI yet) |
+| ham-shack | Private | Not available; no CI scan yet | Create it; not enforced on Free | None (no CI yet) |
+| aop-ai | Private | Not available; no CI scan yet | Create it; not enforced on Free | None (no CI yet) |
+
+Parts A, B2 (Dependabot) and D apply to every repo. For a repo with "None" in the last column, skip step C5.
+
+If a repo is added or gets CI, update this table in the same PR.
 
 ---
 
