@@ -10,10 +10,12 @@ The goal is not bureaucracy, but consistency. Standards help projects remain und
 
 ## Start here
 
+- **[AOP Hub](hub.md)**: the list of lists. Bookmark this one.
 - **[The AOP Way](the-aop-way.md)**: the eleven guiding principles (draft)
 - **[Working Agreement](working-agreement.md)**: how Chris and Claude work together (draft)
 - **[Decision records](decisions/README.md)**: ADRs for org-wide decisions
 - **[Cheat sheet index](cheat-sheets/README.md)**: every AOP cheat sheet, with search
+- **[Output index](outputs/README.md)**: every file to print, cut or flash, newest first, with search
 
 Templates (idea brief, decision record, test plan, README, issues, PR) live in the [.github repository](https://github.com/AdventureOutdoorsProductions/.github).
 
@@ -30,6 +32,7 @@ Templates (idea brief, decision record, test plan, README, issues, PR) live in t
 - [Version control practices](version-control-practices.md) (draft)
 - [Configuration and paths](configuration-and-paths.md) (draft)
 - [CI and repository security](ci-and-repo-security.md) (draft)
+- [Output files](output-files.md) (draft): where every STL, SVG, firmware image and PDF lives, and the [index](outputs/README.md)
 - Knowledge preservation
 - [Lessons learned](lessons-learned.md) (draft)
 - [Preflights](preflights.md) (draft): a short checklist before every repeatable process
