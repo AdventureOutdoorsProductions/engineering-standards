@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Status | Draft |
+| Status | Approved (Chris, PR 8, 2026-12-07) |
 | Date | 2026-12-07 |
 | Size | Medium |
 | Idea issue | none yet |
