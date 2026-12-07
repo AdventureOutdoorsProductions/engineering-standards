@@ -24,7 +24,7 @@ Add a row in the same PR as each new cheat sheet or preflight.
 
 | Process | Cheat sheet | Full procedure | Last verified |
 |---|---|---|---|
-| Find and download an output file (STL, firmware, SVG) | [Where to find outputs](where-to-find-outputs.md) | [Output Files](../output-files.md) | 2026-12-07 |
+| Find and download an output file (STL, firmware, SVG) | [Where to find outputs](where-to-find-outputs.md) | [Design and Output Files](../output-files.md) | 2026-12-07 |
 
 ## Troubleshooting
 

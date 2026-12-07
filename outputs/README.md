@@ -1,6 +1,6 @@
 # Output Index
 
-Every file AOP projects produce to print, cut, flash or view, **newest first**. Standard: [Output Files](../output-files.md). Quick help: [Where to find outputs](../cheat-sheets/where-to-find-outputs.md).
+Every file AOP projects produce to print, cut, flash or view, **newest first**. Standard: [Design and Output Files](../output-files.md). Quick help: [Where to find outputs](../cheat-sheets/where-to-find-outputs.md).
 
 ## Find a file
 

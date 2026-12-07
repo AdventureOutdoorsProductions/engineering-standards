@@ -32,7 +32,7 @@ Templates (idea brief, decision record, test plan, README, issues, PR) live in t
 - [Version control practices](version-control-practices.md) (draft)
 - [Configuration and paths](configuration-and-paths.md) (draft)
 - [CI and repository security](ci-and-repo-security.md) (draft)
-- [Output files](output-files.md) (draft): where every STL, SVG, firmware image and PDF lives, and the [index](outputs/README.md)
+- [Design and output files](output-files.md) (draft): where every model, CAD source, machine file, firmware image and PDF lives (GitHub, Google Drive, DAS), how folders and files are named, and the [index](outputs/README.md)
 - Knowledge preservation
 - [Lessons learned](lessons-learned.md) (draft)
 - [Preflights](preflights.md) (draft): a short checklist before every repeatable process
