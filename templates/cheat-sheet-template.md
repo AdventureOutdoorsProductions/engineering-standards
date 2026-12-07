@@ -2,7 +2,9 @@
 Cheat sheet template. Copy to <repo>/cheat-sheets/<capability>.md and add a
 row to engineering-standards/cheat-sheets/README.md in the same change.
 Standard: engineering-standards/cheat-sheets.md
-Keep it to one page. Delete this comment and every <placeholder>.
+Keep it to one page. Delete this comment and every <placeholder>, but never a
+section: an empty one says "None yet." or "Not applicable: <reason>."
+(Documentation standard, rule 1).
 -->
 
 # <Capability, process or troubleshooting topic> cheat sheet

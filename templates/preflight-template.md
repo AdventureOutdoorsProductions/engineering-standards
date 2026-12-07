@@ -2,7 +2,9 @@
 Preflight template. Copy the "## Preflight" section below to the top of a
 process document or project README, directly after its status table.
 Standard: engineering-standards/preflights.md
-Delete this comment and every <placeholder> when you use it.
+Delete this comment and every <placeholder> when you use it. Keep every row
+and section; one that cannot apply says "Not applicable: <reason>."
+(Documentation standard, rule 1).
 -->
 
 ## Preflight
