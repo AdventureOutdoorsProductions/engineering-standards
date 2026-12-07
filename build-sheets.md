@@ -45,7 +45,20 @@ The **Preflight** is checked once, **before** starting: guards on, e-stop tested
 - Mark a tip that came from a mistake with its lessons-learned entry where there is one.
 - Tips that apply to a whole machine or capability move to its [cheat sheet](cheat-sheets.md) (Gotchas) and are linked, not copied.
 
-### 5. Where build sheets live
+### 5. Measure from what's on site that day
+
+Every number given to the person doing the work (an operator, a helper, Chris at the bench) is measured from a
+reference they can **see or touch on site that day**: the current ground at a marked stake, a laser set at a named
+point, the edge of the board, the face of the vise. Never from something that doesn't exist yet, such as a finished
+floor or a slab top that will be poured later.
+
+- Name the reference at the top of the sheet, and say how to set it (where the stake goes, what the laser is set to).
+- Design files may use another datum. Convert to the site reference on the build sheet, and say how the two relate
+  ("finished floor will be 8 in above this").
+- Lesson: the climate battery operator brief first gave depths from a future finished floor, which would have had the
+  excavator dig 8 in too deep (greenhouse PR 19).
+
+### 6. Where build sheets live
 
 Next to what they build, in the part or device folder: `<part path>/docs/build-sheet.md`, or a clearer name such as `cut-list.md` or `assembly.md` ([Design and Output Files](output-files.md) rule 1). A printable PDF, if needed, is generated from the Markdown and is not committed.
 
@@ -57,3 +70,4 @@ Next to what they build, in the part or device folder: `<part path>/docs/build-s
 - [ ] Preflight (or a link to the machine preflight plus build-specific checks)
 - [ ] Pro Tips, with at least the tips known now
 - [ ] Checkpoints for each stage
+- [ ] Every measurement is from a reference that exists on site that day, named at the top (rule 5)
