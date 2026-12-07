@@ -15,3 +15,4 @@ A decision record captures one decision: the context, what was decided, what els
 |---|---|---|
 | [ADR-0001](ADR-0001-esp-zigbee-lib-2-1-0.md) | Use esp-zigbee-lib 2.1.0 (latest stable), pinned | Accepted |
 | [ADR-0002](ADR-0002-github-actions-ci-and-repo-security.md) | GitHub Actions CI, pinned actions, and free-tier repo security | Accepted |
+| [ADR-0003](ADR-0003-large-outputs-in-github-releases.md) | Large outputs go in GitHub Releases, not Git LFS | Proposed |
