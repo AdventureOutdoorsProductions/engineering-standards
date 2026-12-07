@@ -22,6 +22,7 @@ Fitting enclosures, covers and adapters to a device is the slowest part of Chris
 - A **printer profile** with measured clearances, so "slip fit" means the same thing on Chris's printer every time.
 - A repeatable **workflow, preflight and cheat sheet** (principles 10 and 11).
 - Multi-part assemblies: base + lid, and adapters that carry a fan, display or sensor.
+- Board revisions: adapt an existing enclosure to a new revision of a device (for example Pi 4 to Pi 5 hole and port changes) by swapping the reference device file.
 
 ## Non-goals
 
