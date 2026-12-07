@@ -10,9 +10,10 @@ The goal is not bureaucracy, but consistency. Standards help projects remain und
 
 ## Start here
 
-- **[The AOP Way](the-aop-way.md)**: the ten guiding principles (draft)
+- **[The AOP Way](the-aop-way.md)**: the eleven guiding principles (draft)
 - **[Working Agreement](working-agreement.md)**: how Chris and Claude work together (draft)
 - **[Decision records](decisions/README.md)**: ADRs for org-wide decisions
+- **[Cheat sheet index](cheat-sheets/README.md)**: every AOP cheat sheet, with search
 
 Templates (idea brief, decision record, test plan, README, issues, PR) live in the [.github repository](https://github.com/AdventureOutdoorsProductions/.github).
 
@@ -32,6 +33,7 @@ Templates (idea brief, decision record, test plan, README, issues, PR) live in t
 - Knowledge preservation
 - [Lessons learned](lessons-learned.md) (draft)
 - [Preflights](preflights.md) (draft): a short checklist before every repeatable process
+- [Cheat sheets](cheat-sheets.md) (draft): a one-page quick reference for every capability
 - Project lifecycle management (summarized in [The AOP Way](the-aop-way.md) principle 1)
 
 Procedures: [XIAO ESP32-C5 Zigbee Workflow](processes-and-procedures/XIAO-ESP32C5-Zigbee-Workflow.md), [GitHub repository settings](processes-and-procedures/github-repo-settings.md) (owner-only steps)
@@ -48,6 +50,7 @@ Procedures: [XIAO ESP32-C5 Zigbee Workflow](processes-and-procedures/XIAO-ESP32C
 - Continuous learning and improvement
 - A stated need before changing what works
 - A preflight before every repeatable process
+- A cheat sheet for every capability
 
 How these become day-to-day practice: [The AOP Way](the-aop-way.md).
 

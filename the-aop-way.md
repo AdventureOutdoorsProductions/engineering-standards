@@ -8,7 +8,7 @@
 | Last reviewed | 2026-12-07 |
 | Applies to | Every AOP project, repository and AI-agent session |
 
-Ten principles. Every other standard in this repository applies one of them.
+Eleven principles. Every other standard in this repository applies one of them.
 
 ## 1. A light lifecycle, scaled to the project
 
@@ -81,6 +81,16 @@ Use the latest stable release of tools and libraries, pin the exact version, and
 - Safety-critical work (shop machines, mains, LiPo, RF) runs its preflight every time, however familiar the job feels.
 
 See [Preflights](preflights.md) and the [preflight template](templates/preflight-template.md).
+
+## 11. Every capability has a cheat sheet
+
+> If you'd have to look it up again, it belongs on the cheat sheet.
+
+- A cheat sheet is a one-page quick reference: key facts, the common tasks with where each happens, gotchas, and how to get unstuck. It links to the preflight and procedure instead of repeating them.
+- A new capability isn't done until its cheat sheet exists and is listed in the one [cheat sheet index](cheat-sheets/README.md).
+- Cheat sheets are kept current the same way as preflights: fix them whenever they were missing something.
+
+See [Cheat Sheets](cheat-sheets.md) and the [cheat sheet template](templates/cheat-sheet-template.md).
 
 [idea-brief]: https://github.com/AdventureOutdoorsProductions/.github/blob/main/templates/idea-brief.md
 [test-plan]: https://github.com/AdventureOutdoorsProductions/.github/blob/main/templates/test-plan.md
