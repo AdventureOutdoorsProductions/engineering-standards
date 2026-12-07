@@ -76,3 +76,9 @@ Each physical device or firmware project uses the same subfolders. This is the `
 - **GitHub Markdown** is the source of truth for technical documentation.
 - **Google Drive** holds drafts, spreadsheets, media and family-editable documents. When a Drive document becomes authoritative, link it from the repo README.
 - **Google Keep** is quick capture only. Move anything worth keeping into a repo or Drive.
+
+### 7. One hub for every central list
+
+- Every central index (outputs, cheat sheets, capabilities, processes, preflights, decisions, lessons learned, device lists) is linked from the [AOP Hub](hub.md), the org's list of lists.
+- A PR that creates, renames or removes a central list updates the hub in the same PR, or with a one-line PR here when the list lives in another repo.
+- The org's member-only front page on GitHub links to the hub, so it is one click from the org page.

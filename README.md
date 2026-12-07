@@ -10,6 +10,7 @@ The goal is not bureaucracy, but consistency. Standards help projects remain und
 
 ## Start here
 
+- **[AOP Hub](hub.md)**: the list of lists. Bookmark this one.
 - **[The AOP Way](the-aop-way.md)**: the eleven guiding principles (draft)
 - **[Working Agreement](working-agreement.md)**: how Chris and Claude work together (draft)
 - **[Decision records](decisions/README.md)**: ADRs for org-wide decisions
