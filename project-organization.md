@@ -82,3 +82,4 @@ Each physical device or firmware project uses the same subfolders. This is the `
 - Every central index (outputs, cheat sheets, capabilities, processes, preflights, decisions, lessons learned, device lists) is linked from the [AOP Hub](hub.md), the org's list of lists.
 - A PR that creates, renames or removes a central list updates the hub in the same PR, or with a one-line PR here when the list lives in another repo.
 - The org's member-only front page on GitHub links to the hub, so it is one click from the org page.
+- **The hub and every central list are private.** They live only in private repositories, and public repositories (`portfolio`, `.github`, `wr4vr-meshcore`) never contain or link to them. Only the portfolio is meant to be public.

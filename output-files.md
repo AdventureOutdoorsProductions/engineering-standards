@@ -74,7 +74,7 @@ No Git LFS until a stated need appears (principle 9).
 
 ### 7. One index
 
-The [output index](outputs/README.md) lists every output, **newest first**, split into one page per year so it stays fast as it grows. A PR that adds or changes an output in another repo comes with a one-line PR here that adds its row; both PRs link each other. How to find things: [Where to find outputs](cheat-sheets/where-to-find-outputs.md). The index is listed in the [AOP Hub](hub.md).
+The [output index](outputs/README.md) lists every output, **newest first**, split into one page per year so it stays fast as it grows. A PR that adds or changes an output in another repo comes with a one-line PR here that adds its row; both PRs link each other. How to find things: [Where to find outputs](cheat-sheets/where-to-find-outputs.md). The index is listed in the [AOP Hub](hub.md). The index is private, like the hub: public repos never contain or link to it.
 
 ## Checklist for a new output
 
