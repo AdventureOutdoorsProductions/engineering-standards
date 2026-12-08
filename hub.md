@@ -4,10 +4,11 @@ The list of lists: every central index in the AdventureOutdoorsProductions org, 
 
 ## Start here (picking back up)
 
-Open these first, in this order, whenever you come back after a break.
+Open these first, in this order, whenever you come back after a break. Row 0 is a private page: only org members can open it.
 
 | | What it answers | Link |
 |---|---|---|
+| 0. Needs Chris soon | What needs me in the next 1 to 2 weeks? (private) | [Needs Chris soon](https://github.com/AdventureOutdoorsProductions/greenhouse/issues/22) |
 | 1. Open pull requests | What is waiting for my review or merge? | [All open PRs in the org](https://github.com/pulls?q=is%3Aopen+is%3Apr+org%3AAdventureOutdoorsProductions+sort%3Acreated-desc) |
 | 2. Idea board | Which ideas are in which stage, and what's next? | Coming soon |
 | 3. Start a new project | Where do I create a new GitHub project board? | [Org projects](https://github.com/orgs/AdventureOutdoorsProductions/projects) |
