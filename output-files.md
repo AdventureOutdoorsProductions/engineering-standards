@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Status | Draft v0.2 |
-| Last reviewed | 2026-12-07 |
+| Last reviewed | 2026-12-11 |
 | Applies to | Every design file and every output: models, CAD source, machine files, firmware, documents, images |
 
 ## Purpose
@@ -48,8 +48,9 @@ fabrication/remixes/wroom-32d-long-case/variants/base-bh1750
 | Outputs and machine files from 10 MB to 2 GB | GitHub Release on the version tag | linked from the README |
 | Firmware images | GitHub Release on the version tag | linked from the README |
 | Preview pictures, wiring diagrams (under 1 MB each) | GitHub | `<part>/img/` |
+| **Photos and hand drawings from Chris** that drove a design ("for Claude" emails, test fits, measurements) | GitHub | `<part>/photos/`, drawings in `hand-drawn/` ([Photos and Drawings from Chris](photo-intake.md)) |
 | **Native source** (Fusion, Blender, LightBurn, Vectric and so on), any size | Google Drive | `<part path>/source/` |
-| Bench photos and video worth sharing, spreadsheets, family-editable docs | Google Drive | `<part path>/photos/`, `video/`, `docs/` |
+| Video, photo sets too big or too many for GitHub, spreadsheets, family-editable docs | Google Drive | `<part path>/photos/`, `video/`, `docs/` |
 | Full-resolution masters, raw video, 3D scans, archives, anything over 2 GB | DAS | `<part path>\` |
 
 - **Machine files:** commit one only when it has made a good part (a "proven" file), so it can be sent straight to a printer, the print farm or a machine again. Untried machine files are made locally and not committed. Claude does not write CNC, mill or plasma G-code until that machine has a preflight and an air-cut checkpoint; those files come from Chris's CAM.
