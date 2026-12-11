@@ -36,6 +36,7 @@ Templates (idea brief, decision record, test plan, README, issues, PR) live in t
 - Knowledge preservation
 - [Lessons learned](lessons-learned.md) (draft)
 - [Preflights](preflights.md) (draft): a short checklist before every repeatable process
+- [Photos and drawings from Chris](photo-intake.md) (draft): how "for Claude" email photos and hand drawings get into the right repo folder, named, and linked to what they drove
 - [Build sheets](build-sheets.md) (draft): every cut list, fabrication sheet and build list has Safety, Preflight and Pro Tips sections
 - [Cheat sheets](cheat-sheets.md) (draft): a one-page quick reference for every capability
 - Project lifecycle management (summarized in [The AOP Way](the-aop-way.md) principle 1)
