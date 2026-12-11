@@ -48,10 +48,18 @@ is empty, write "None yet." or "Not applicable: <reason>." under its heading
 
 - <the same discussion's record in another repo, or an earlier record this builds on>
 
+## Looking back
+
+None yet.
+
+<!-- Filled in at a retrospective: what held up, what didn't, what we would
+do differently, with links to the retrospective and any lesson or principle
+change. -->
+
 ## Transcript
 
-<!-- Verbatim, in order, Eastern time. Keep only the paragraphs about this
-repo; mark cuts with [...]. Mark redactions [redacted: <kind>]. Decision
+<!-- Complete and verbatim, every message in order, Eastern time. Nothing is
+trimmed for being off-topic. Mark redactions [redacted: <kind>]. Decision
 cards: question, options, and the option Chris picked. -->
 
 **Chris**, <YYYY-MM-DD HH:MM> ET

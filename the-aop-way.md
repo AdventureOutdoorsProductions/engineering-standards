@@ -22,7 +22,7 @@ Eleven principles. Every other standard in this repository applies one of them.
 | Build | Code, hardware, docs on a branch | One PR | Several PRs, one change each |
 | Verify | Checkpoints passed, evidence saved | One or two checks | Full [test plan][test-plan] |
 | Release | Merged PR, version tag | Merge | Tag and GitHub Release |
-| Improve | Lessons learned, next idea | A line in the PR | `lessons-learned/` entry |
+| Improve | Lessons learned, retrospective, next idea | A line in the PR | `lessons-learned/` entry; retrospective from the [discussion records](knowledge-preservation.md) |
 
 Skip what adds nothing, but never skip **Verify**.
 
@@ -45,7 +45,7 @@ Start from the vendor's official example or a known-good build. Get it working u
 
 Any choice someone would otherwise have to rediscover (a library version, an architecture, a part) gets a short decision record in the repo's `decisions/` folder. See [Decision records](decisions/README.md).
 
-The discussion that led there (the question, the context and limits at the time, what was considered and set aside, and the messages themselves) goes in the repo's `docs/discussions/` folder, in the same PR as the work. See [Knowledge Preservation](knowledge-preservation.md).
+The discussion that led there (the question, the context and limits at the time, what was considered and set aside, and the messages themselves) goes in the repo's `docs/discussions/` folder, complete and in the same PR as the work, so later retrospectives can see what we considered and why. See [Knowledge Preservation](knowledge-preservation.md).
 
 ## 5. `main` always works
 
