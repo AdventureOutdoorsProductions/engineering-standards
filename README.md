@@ -33,7 +33,7 @@ Templates (idea brief, decision record, test plan, README, issues, PR) live in t
 - [Configuration and paths](configuration-and-paths.md) (draft)
 - [CI and repository security](ci-and-repo-security.md) (draft)
 - [Design and output files](output-files.md) (draft): where every model, CAD source, machine file, firmware image and PDF lives (GitHub, Google Drive, DAS), how folders and files are named, and the [index](outputs/README.md)
-- Knowledge preservation
+- [Knowledge preservation](knowledge-preservation.md) (draft): every repo keeps a discussion record (summary and verbatim transcript) of how the work came about, in `docs/discussions/`
 - [Lessons learned](lessons-learned.md) (draft)
 - [Preflights](preflights.md) (draft): a short checklist before every repeatable process
 - [Photos and drawings from Chris](photo-intake.md) (draft): how "for Claude" email photos and hand drawings get into the right repo folder, named, and linked to what they drove
