@@ -4,8 +4,8 @@
 
 | | |
 |---|---|
-| Status | Draft v0.3 |
-| Last reviewed | 2026-12-07 |
+| Status | Draft v0.4 |
+| Last reviewed | 2026-12-11 |
 | Applies to | Every AOP project, repository and AI-agent session |
 
 Eleven principles. Every other standard in this repository applies one of them.
@@ -41,9 +41,11 @@ Details: [Working Agreement](working-agreement.md).
 
 Start from the vendor's official example or a known-good build. Get it working unchanged, then make one change, verify, commit, repeat. When something breaks, the last change is the suspect.
 
-## 4. Decisions are written down
+## 4. Decisions, and the discussions behind them, are written down
 
 Any choice someone would otherwise have to rediscover (a library version, an architecture, a part) gets a short decision record in the repo's `decisions/` folder. See [Decision records](decisions/README.md).
+
+The discussion that led there (the question, the context and limits at the time, what was considered and set aside, and the messages themselves) goes in the repo's `docs/discussions/` folder, in the same PR as the work. See [Knowledge Preservation](knowledge-preservation.md).
 
 ## 5. `main` always works
 

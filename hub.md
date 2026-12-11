@@ -26,6 +26,7 @@ Then, if you are about to make something: the [output index](outputs/README.md) 
 | Preflights | Am I ready to start? | Coming soon |
 | Troubleshooting | Something is broken; what usually causes it? | Coming soon |
 | Decisions (org-wide ADRs) | Why is it done this way? | [decisions/README.md](decisions/README.md); each repo also has its own `decisions/` |
+| Discussion records | What were we thinking, and what led to this? | [This repo's records](docs/discussions/README.md); each repo also has its own `docs/discussions/` ([standard](knowledge-preservation.md)) |
 | Lessons learned (org-wide) | What surprised us before? | [Lessons learned log](lessons-learned.md#log); each repo also has its own `lessons-learned/` |
 | Standards | What are the rules? | [Standards list](README.md#standards) and [The AOP Way](the-aop-way.md) |
 | Build sheets | Cut lists, fabrication sheets and build lists, each with Safety, Preflight and Pro Tips | Coming soon |

@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Status | Draft v0.1 |
-| Last reviewed | 2026-12-05 |
+| Last reviewed | 2026-12-11 |
 | Applies to | Chris and every AI-agent session working on AOP projects |
 
 ## Purpose
@@ -46,6 +46,7 @@ A piece of work is done when all of these are true:
 - [ ] Design and output files (STL, CAD source, machine files, firmware) in their home and listed in the [output index](outputs/README.md) ([Design and Output Files](output-files.md))
 - [ ] Build sheets (cut lists, fabrication sheets, build lists) have Safety, Preflight and Pro Tips sections ("Not applicable" or "None yet" when empty) ([Build Sheets](build-sheets.md))
 - [ ] Decisions recorded as ADRs
+- [ ] Discussion record added or updated in `docs/discussions/`, with the transcript ([Knowledge Preservation](knowledge-preservation.md))
 - [ ] PR reviewed and merged by Chris
 - [ ] Released with a version tag, if it is a device or release ([Naming Conventions](naming-conventions.md) section 4)
 
