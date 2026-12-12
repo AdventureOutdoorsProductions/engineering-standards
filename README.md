@@ -11,7 +11,7 @@ The goal is not bureaucracy, but consistency. Standards help projects remain und
 ## Start here
 
 - **[AOP Hub](hub.md)**: the list of lists. Bookmark this one.
-- **[The AOP Way](the-aop-way.md)**: the eleven guiding principles (draft)
+- **[The AOP Way](the-aop-way.md)**: the twelve guiding principles (draft)
 - **[Working Agreement](working-agreement.md)**: how Chris and Claude work together (draft)
 - **[Decision records](decisions/README.md)**: ADRs for org-wide decisions
 - **[Cheat sheet index](cheat-sheets/README.md)**: every AOP cheat sheet, with search
@@ -38,6 +38,7 @@ Templates (idea brief, decision record, test plan, README, issues, PR) live in t
 - [Preflights](preflights.md) (draft): a short checklist before every repeatable process
 - [Photos and drawings from Chris](photo-intake.md) (draft): how "for Claude" email photos and hand drawings get into the right repo folder, named, and linked to what they drove
 - [Build sheets](build-sheets.md) (draft): every cut list, fabrication sheet and build list has Safety, Preflight and Pro Tips sections
+- [Pilot and production runs](pilot-and-production-runs.md) (draft): pilot one item end to end, tune, pilot again if needed, then run the batch one step at a time
 - [Cheat sheets](cheat-sheets.md) (draft): a one-page quick reference for every capability
 - Project lifecycle management (summarized in [The AOP Way](the-aop-way.md) principle 1)
 

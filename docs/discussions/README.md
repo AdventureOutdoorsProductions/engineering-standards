@@ -6,4 +6,5 @@ Newest first.
 
 | Date | Discussion | Part path | Status | Produced |
 |---|---|---|---|---|
+| 2026-12-12 | [Pilot one end to end, then run the batch by step](2026-12-12-pilot-then-batch.md) | `/` | Open | AOP Way principle 12, Pilot and Production Runs v0.1 |
 | 2026-12-11 | [Keep a discussion record in every repo](2026-12-11-discussion-records-standard.md) | `/` | Open | Knowledge Preservation v0.1, template, AOP Way principle 4 |

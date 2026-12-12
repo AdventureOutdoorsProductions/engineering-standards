@@ -36,6 +36,7 @@ PPE: <safety glasses, hearing protection, respirator, gloves, laser goggles for 
 | 1 | <Safety: guards, e-stop, PPE, ventilation, fire extinguisher> | <exact state> | **STOP.** <how to fix> |
 | 2 | <Materials and stock: type, thickness, quantity> | <exact state> | **STOP** or **Fix.** <how> |
 | 3 | <Tools, bits, settings, machine profile> | <exact state> | **Fix.** <how> |
+| 4 | <More than one item: process piloted end to end since its last significant change ([Pilot and Production Runs](../pilot-and-production-runs.md))> | <Yes, on YYYY-MM-DD> | **STOP.** Pilot one item first. |
 
 Machine preflight: <link to the machine's preflight, if it has one>.
 

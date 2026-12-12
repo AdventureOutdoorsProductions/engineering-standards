@@ -4,11 +4,11 @@
 
 | | |
 |---|---|
-| Status | Draft v0.4 |
-| Last reviewed | 2026-12-11 |
+| Status | Draft v0.5 |
+| Last reviewed | 2026-12-12 |
 | Applies to | Every AOP project, repository and AI-agent session |
 
-Eleven principles. Every other standard in this repository applies one of them.
+Twelve principles. Every other standard in this repository applies one of them.
 
 ## 1. A light lifecycle, scaled to the project
 
@@ -94,6 +94,21 @@ See [Preflights](preflights.md) and the [preflight template](templates/preflight
 - Cheat sheets are kept current the same way as preflights: fix them whenever they were missing something.
 
 See [Cheat Sheets](cheat-sheets.md) and the [cheat sheet template](templates/cheat-sheet-template.md).
+
+## 12. Pilot one end to end, then run the batch by step
+
+> Before a production run, run one item through every step, end to end. Tune the process, and pilot again if the tuning was significant. Then run the batch one step at a time.
+
+- **Pilot first.** Take **one** item all the way through every step of the process before doing any step for the rest. The pilot is how the process proves itself.
+- **Tune, then pilot again if needed.** Adjust the process from what the pilot taught. If the tuning was significant, update the process and run another end-to-end pilot before the production run.
+- **Scale the pilots to the stakes.** The more items in the run, and the more quality, cost or time that could be lost, the more end-to-end refinement pilots may be warranted before the production run.
+- **Don't commit the batch's materials before the pilot proves the process.** Don't cut all the heat-shrink, print all the labels or cut all the stock until a pilot has shown the steps, sizes and order are right.
+- **Then run production batched by step.** Do the same step for every item, then move the whole batch to the next step. That gives flow and no context switching.
+- **Receiving QC is its own process.** Checking incoming parts is separate from production processing, and is done separately when it is warranted.
+
+Example: preparing 20 DS18B20 probes. Pilot one probe through shrink, print its label from the list, label it by matching length, and register its ROM ID. Tune, then do the shrink step for all 20, then labels for all 20, and so on.
+
+See [Pilot and Production Runs](pilot-and-production-runs.md).
 
 [idea-brief]: https://github.com/AdventureOutdoorsProductions/.github/blob/main/templates/idea-brief.md
 [test-plan]: https://github.com/AdventureOutdoorsProductions/.github/blob/main/templates/test-plan.md
