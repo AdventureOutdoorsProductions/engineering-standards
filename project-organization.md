@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Status | Draft v0.1 |
-| Last reviewed | 2026-12-05 |
+| Last reviewed | 2026-12-12 |
 | Applies to | Every repository in the AdventureOutdoorsProductions GitHub org |
 
 ## Purpose
@@ -66,6 +66,7 @@ Each physical device or firmware project uses the same subfolders. This is the `
 | File | Contents |
 |---|---|
 | `README.md` | Purpose, major parts, status (Idea, Research, Design, Prototype, Active, Retired) |
+| `CLAUDE.md` | Entry point for every Claude session: the AOP core block plus this repo's pointers, from [the template](templates/claude-md-template.md) ([AI Sessions and Handover](ai-sessions-and-handover.md)) |
 | `docs/project-charter.md` | Vision, objectives, principles (system repos only) |
 | `docs/ai-agent-instructions.md` | Rules for AI agents, from [the template](templates/ai-agent-instructions-template.md) |
 | `.gitignore` | See [Version Control Practices](version-control-practices.md) |
