@@ -16,7 +16,7 @@ A build sheet is what Chris has in hand while making something. Every one has th
 | **Safety** | "What can hurt me, the machine or the work, and how do I prevent it?" | Always; "Not applicable: <reason>" when there is no hazard |
 | **Pro Tips** | "What makes this go faster, cleaner or better?" | Always |
 
-This standard applies [The AOP Way](the-aop-way.md) principles 8 (safe by default) and 10 (a preflight before every repeatable process).
+This standard applies [The AOP Way](the-aop-way.md) principles 8 (safe by default) and 10 (a preflight before every repeatable process). A build sheet for more than one item is proven by a pilot first ([Pilot and Production Runs](pilot-and-production-runs.md), principle 12).
 
 ## Rules
 
