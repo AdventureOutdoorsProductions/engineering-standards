@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Status | Draft v0.1 |
-| Last reviewed | 2026-12-05 |
+| Last reviewed | 2026-12-12 |
 | Applies to | Every repository in the AdventureOutdoorsProductions GitHub org |
 
 ## Purpose
@@ -48,3 +48,13 @@ A lesson is done when its prevention is merged: the doc or standard is corrected
 | Expected | The greenhouse README and [Configuration and Paths](configuration-and-paths.md) v0.1 said `idf.saveScope: 1` makes the extension save its settings to user settings, so the repo file would not change. |
 | Fix | Moved the `idf.currentSetup` line to VS Code user settings (**Preferences: Open User Settings (JSON)**), then `git restore` on the project's `.vscode/settings.json`. Stopped using the status-bar pickers; flash and monitor with `idf.py` in the ESP-IDF terminal, and check `git status` after any extension change. **Final fix (2026-12-06, greenhouse PR #10):** restoring by hand after every load was not workable, so each project's `.vscode/settings.json` is now git-ignored and a portable `settings.example.json` is committed. |
 | Prevention | [Configuration and Paths](configuration-and-paths.md) v0.3: git-ignore project `.vscode/settings.json`, commit `settings.example.json`, never commit `idf.currentSetup` or `idf.port`, do not rely on `idf.saveScope`, and rule 7 requires a settings guard. greenhouse: PR #10 (ignore + examples) and PR #7 (`tools/Test-CommittedSettings.ps1` in the **Settings guard** CI check and an optional pre-commit hook, blocking `idf.currentSetup`, `idf.port`, drive-letter paths and COM ports in committed VS Code files). |
+
+### LL-0002: A decision made in one Claude chat never reached the other Claude
+
+| Field | |
+|---|---|
+| Date, where | 2026-12-12, greenhouse climate battery probe prep. Project thread on claude.ai, and Claude Code in VS Code on Chris's laptop. |
+| What happened | Chris and the project Claude agreed that a probe label is the bench sheet's Code column only (no `T###` serial, no length), and that the standards are followed as written, with changes going through a proposal path. Claude Code, working the same task, still expected `T###` labels and knew nothing of the rule. The merged greenhouse docs still described `T###` labels, so Claude Code was following the repo. Chris had to explain both again, mid-bench. |
+| Expected | That what Chris tells one Claude is known to every Claude. It isn't: chat history and project memory stay on the surface where they were said. Only the repo is shared. |
+| Fix | The project Claude wrote a paste-ready handover block for Claude Code the same morning. The probe label docs got their own fix PR. |
+| Prevention | [AI Sessions and Handover](ai-sessions-and-handover.md) v0.1: a `CLAUDE.md` in every repo (rule 1), decisions merged in the same thread's PR (rule 2), handover blocks from the [handover template](templates/handover-template.md) (rule 3). [Working Agreement](working-agreement.md) section 7 and a Definition of Done check. |

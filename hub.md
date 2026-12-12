@@ -30,6 +30,7 @@ Then, if you are about to make something: the [output index](outputs/README.md) 
 | Lessons learned (org-wide) | What surprised us before? | [Lessons learned log](lessons-learned.md#log); each repo also has its own `lessons-learned/` |
 | Standards | What are the rules? | [Standards list](README.md#standards) and [The AOP Way](the-aop-way.md) |
 | Build sheets | Cut lists, fabrication sheets and build lists, each with Safety, Preflight and Pro Tips | Coming soon |
+| Bringing a Claude up to speed | How does another Claude pick up where this one left off? | [AI Sessions and Handover](ai-sessions-and-handover.md) and the [handover template](templates/handover-template.md) |
 | Templates | What do I start a brief, ADR, test plan or README from? | [Templates](https://github.com/AdventureOutdoorsProductions/.github/tree/main/templates) |
 
 ## Device and part lists

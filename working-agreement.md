@@ -2,8 +2,8 @@
 
 | | |
 |---|---|
-| Status | Draft v0.1 |
-| Last reviewed | 2026-12-11 |
+| Status | Draft v0.2 |
+| Last reviewed | 2026-12-12 |
 | Applies to | Chris and every AI-agent session working on AOP projects |
 
 ## Purpose
@@ -46,6 +46,7 @@ A piece of work is done when all of these are true:
 - [ ] Design and output files (STL, CAD source, machine files, firmware) in their home and listed in the [output index](outputs/README.md) ([Design and Output Files](output-files.md))
 - [ ] Build sheets (cut lists, fabrication sheets, build lists) have Safety, Preflight and Pro Tips sections ("Not applicable" or "None yet" when empty) ([Build Sheets](build-sheets.md))
 - [ ] Decisions recorded as ADRs
+- [ ] Any new way of working Chris decided is merged into the standard or repo doc it changes (section 7)
 - [ ] Discussion record added or updated in `docs/discussions/`, with the transcript ([Knowledge Preservation](knowledge-preservation.md))
 - [ ] PR reviewed and merged by Chris
 - [ ] Released with a version tag, if it is a device or release ([Naming Conventions](naming-conventions.md) section 4)
@@ -54,6 +55,15 @@ A piece of work is done when all of these are true:
 
 - This is personal work. Never connect to or use employer systems, accounts or repositories.
 - No secrets in chat, repos or docs.
+
+## 7. Following the standards, and changing them
+
+In Chris's words (2026-12-12): "Without adhering to the standards, what is the point of doing them." And: "I don't want to snuff out potential good ideas or better ways to do something."
+
+- **Follow the standards as written.** Every session, every repo, every Claude surface. Don't improvise outside a standard, and don't invent a format that a standard already defines.
+- **Challenge them freely, in a set way.** Anyone (Chris or any Claude) can raise an idea or challenge to how something is done. The path is: **propose > discuss > Chris reviews and approves > the standard or SOP is updated and merged > the new way is used.** Until the update is merged, the old way stands.
+- **No time now? Table it.** Write the idea down (in the discussion record's "Open questions and parked ideas", or as an issue) and carry on the current way.
+- **A decision isn't real to other Claudes until it's merged.** Chat and memory don't travel between Claude surfaces; the repo does. See [AI Sessions and Handover](ai-sessions-and-handover.md).
 
 [idea-brief]: https://github.com/AdventureOutdoorsProductions/.github/blob/main/templates/idea-brief.md
 [pr-template]: https://github.com/AdventureOutdoorsProductions/.github/blob/main/.github/pull_request_template.md
