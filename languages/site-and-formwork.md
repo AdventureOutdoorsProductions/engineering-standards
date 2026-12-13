@@ -47,7 +47,7 @@ Every change names four things, in this order:
 
 > Extend the slab **1'-0" south**: move the **S form board 1'-0" south**, measured from **the pit's S string line**.
 
-Lesson: on 2026-12-13 an extra foot of slab to the south was talked about in east-west terms, and the slab question went back and forth for days until a labeled plan and this rule sorted it out.
+Lesson: on 2026-12-13 an extra foot of slab to the south was talked about in east-west terms, and the slab question went back and forth several times until a labeled plan and this rule sorted it out.
 
 Where the new position is easier to give than the move, say where it ends up instead, still with all four parts:
 
