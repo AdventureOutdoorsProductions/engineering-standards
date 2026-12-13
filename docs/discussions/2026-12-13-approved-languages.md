@@ -33,6 +33,8 @@ A slab question in the climate battery thread went back and forth because "the 5
 | "A wall" means its whole face; its end is named "the S end of the E wall"; never say "past" a wall | Chosen | Chris, 2026-12-13: "1 ft past the pit's East wall" made sense to Claude from the wall's south end, but people read a wall as its whole face. Added to the site and formwork language. |
 | Say when a question restates something already decided, and give the decided value | Chosen | Chris, 2026-12-13: the east pad (15.3 ft) was already decided, so he assumed the 1 ft question had to mean another direction. |
 | Mark every drawing feature as existing, decided or proposed, with a legend | Chosen | Chris, 2026-12-13: the plan seemed to show a 1 ft strip heading south that covered the SE pier, so he read it as a proposal. |
+| Community-agreed definitions and acronyms, the why behind principle 13 | Chosen | Chris, 2026-12-13: what he does on every system at work; "ALWAYS pays off in dividends". Added to principle 13, the standard, and an Acronyms section in every language. |
+| Label every band, hatch and fill: what it is, and whether it adds area or sits inside | Chosen | The 12 in south grade beam was an unlabeled dark band exactly 1 ft wide, matching the "1 ft" question, so it read as the extension. |
 | Board line = inside face of the form board | Proposed | Without it, "1'-0" from the string line" could be to either face of the board. Awaiting Chris's review in this PR. |
 | Compass sides only, from the project's site-plan north arrow | Proposed | Left/right and "this end" caused the slab mix-up. Awaiting Chris's review in this PR. |
 
@@ -106,3 +108,7 @@ The proposal that started this was made in the climate battery thread (its full 
 
 > oh, yeah, the confusing part was, we already established concrete going east 15.3 feet for solar.  So I figured the 1foot you were asking couldn't have meant that direction (East) then when I look at your drawing, you had what appeared to be about a 1 foot south grade heading south and it completely covered the SE pier.
 > This is VERY confusing, and we will need to establish better comms in future, so we don't think we are both talking apples and really you are talking oranges, and I am talking apples...
+
+**Chris**, 2026-12-13 17:15 ET (climate battery thread)
+
+> ahhhhh, the dark grey was already there, you are saying that dark part is a beam.  GOTCHA.  Had your extension request been 18" or 2 feet, it wouldn't have matched up perfectly with the dark grey 1 foot, which added to the confusion, since it matched up perfectly, and in trying to understand I assumed incorreclty.  We will fix these kind of things with establishing the language standard.  This is something I do on all of my projects at work, because it always pays off to have everyone on the same foot when talking about a system (troubleshooting, implementing, scaling, changing, etc).  I use the "community" (aka the people/stakeholders of that project and/or system) to establish what the agreed version of definitions are, acronyms, etc.  ALWAYS pays off in dividends, so we will do it here as well.  The AOP Way

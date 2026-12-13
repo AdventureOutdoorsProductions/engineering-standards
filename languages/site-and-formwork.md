@@ -34,6 +34,17 @@ Where things go on the ground and how to ask for one to move: sides, form boards
 | **Move** | Shift a form board, stake or line in one compass direction, keeping it parallel. | "Push out", "bring in", "extend" |
 | **Extend, trim** | Grow or shrink a pour by sliding one edge. The direction named is the way that edge slides, which is the way the added area grows: "extend the slab 1'-0\" south" means the S form board moves 1'-0" south. Think of dragging a slider in a 3D modeling tool: which way does the line move? | "Make it a foot longer", "add a foot to the east end", a direction taken from which dimension gets bigger |
 
+## Acronyms
+
+Project acronyms (CB1, GH1) stay in each project's docs, which link here.
+
+| Acronym | Stands for | Means |
+|---|---|---|
+| N, S, E, W | North, south, east, west | Compass sides (see Terms) |
+| NE, NW, SE, SW | Northeast, northwest, southeast, southwest | Corners (see Terms) |
+| OC | On center | Spacing measured center to center, for example piers 4'-0" OC |
+| TBD | To be decided | A value not yet agreed; never built from |
+
 ## How a change is said
 
 Every change names four things, in this order:
@@ -51,7 +62,7 @@ Every change names four things, in this order:
 
 **Never say "past" a wall or line.** Name the direction, and name the face or the end it is measured from (Chris, 2026-12-13): people read "a wall" as its whole face, not its end.
 
-Lesson (2026-12-13): "the slab runs about 1 ft past the pit's east wall to cover the SE pier" went back and forth several times. Claude meant 1'-0" east of the pit's E string line, to cover the SE pier (the east pad already did). Chris read it as more concrete beyond the wall's south end, heading south. Nothing was ever meant to go south; the wording allowed both readings. The words named neither the direction the concrete grows nor which part of the wall it was measured from. Two more things fed it: the question restated something already decided (the 15'-3" east pad) without saying so, so Chris assumed it had to mean a new direction; and the drawing showed a strip along the south side that looked like a proposed south extension covering the SE pier. A labeled plan and the rules above sorted it out. Chris's sketch of the two readings: `climate-battery/pit-and-manifolds/photos/2026-12-13-wall-extension-wording-sticky-notes.jpg` in greenhouse ([PR 37](https://github.com/AdventureOutdoorsProductions/greenhouse/pull/37)).
+Lesson (2026-12-13): "the slab runs about 1 ft past the pit's east wall to cover the SE pier" went back and forth several times. Claude meant 1'-0" east of the pit's E string line, to cover the SE pier (the east pad already did). Chris read it as more concrete beyond the wall's south end, heading south. Nothing was ever meant to go south; the wording allowed both readings. The words named neither the direction the concrete grows nor which part of the wall it was measured from. Two more things fed it: the question restated something already decided (the 15'-3" east pad) without saying so, so Chris assumed it had to mean a new direction; and the drawing showed the decided 12 in south grade beam as an unlabeled dark band. It was exactly 1 ft wide and covered the SE pier, so it read as a proposed 1 ft extension south. A labeled plan and the rules above sorted it out. Chris's sketch of the two readings: `climate-battery/pit-and-manifolds/photos/2026-12-13-wall-extension-wording-sticky-notes.jpg` in greenhouse ([PR 37](https://github.com/AdventureOutdoorsProductions/greenhouse/pull/37)).
 
 Where the new position is easier to give than the move, say where it ends up instead, still with all four parts:
 
@@ -67,6 +78,7 @@ A change always comes with its plan drawing (next section). A change that says "
 
 - **Plan view**, north up, with a north arrow.
 - **Every feature marked as existing, decided or proposed**, with a legend. Only proposed items carry the change styling; an existing or decided item never looks like a proposal, and a proposal never looks like something already there.
+- **Every band, hatch and fill labeled** with what it is (for example "S grade beam, 12 in, decided") and whether it **adds area** or **sits inside** the pour. A band that lines up with a number being asked about is called out so it isn't read as the answer.
 - **Every form board labeled** by its side (`N`, `S`, `E`, `W` form board), and each pour named.
 - **Before** is dashed; **after** is solid; an arrow shows the move with its distance.
 - **The reference** is drawn and labeled (string line, stake, wall face), and every dimension runs from it to a board line.
@@ -77,4 +89,4 @@ A change always comes with its plan drawing (next section). A change that says "
 
 | Version | Date | Change | PR |
 |---|---|---|---|
-| v0.1 | 2026-12-13 | First version: sides, form board, board line, references, benchmark, heights, distances, four-part change statement (approved by Chris 2026-12-13), extend/trim named by the direction the area grows, wall face vs end, never "past", say when an item is already decided, mark drawing features existing/decided/proposed (Chris 2026-12-13), plan drawing conventions | This PR |
+| v0.1 | 2026-12-13 | First version: sides, form board, board line, references, benchmark, heights, distances, four-part change statement (approved by Chris 2026-12-13), extend/trim named by the direction the area grows, wall face vs end, never "past", say when an item is already decided, mark drawing features existing/decided/proposed, label every band, acronyms (Chris 2026-12-13), plan drawing conventions | This PR |

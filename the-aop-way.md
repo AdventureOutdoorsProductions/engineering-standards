@@ -114,7 +114,9 @@ See [Pilot and Production Runs](pilot-and-production-runs.md).
 
 > Agree the words, then use them everywhere: in documents, in diagrams and in conversation.
 
-- An approved language is a short vocabulary for one capability: each term and what it means, the words it replaces, how a change is said, and how it is drawn.
+Why, in Chris's words (2026-12-13): it "always pays off to have everyone on the same foot when talking about a system (troubleshooting, implementing, scaling, changing, etc)." The people who work on a project or system (its community: Chris, every Claude, helpers on site) agree on its definitions and acronyms together, and that pays dividends.
+
+- An approved language is a short vocabulary for one capability: each term and what it means, the words it replaces, its acronyms, how a change is said, and how it is drawn.
 - Start one as soon as a capability is in use, small, from the words that actually caused confusion. It is never a gate: work doesn't wait for it.
 - Terms are adjusted and added over time only by the standards path: propose > discuss > Chris approves > merged > used.
 - Languages live in engineering-standards; project repos link to them, never copy them.

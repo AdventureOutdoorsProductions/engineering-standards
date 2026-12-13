@@ -15,6 +15,10 @@ Words cost rework when two people mean different things by them. In Chris's word
 
 An **approved language** is a short, agreed vocabulary for one capability: the words, what each one means, how a change is said, and how it is drawn. Docs, diagrams and conversations about that capability all use it, so a sentence means the same thing to Chris, to every Claude, and to a helper on site.
 
+It is how Chris runs every system at work, and now the AOP Way (2026-12-13):
+
+> This is something I do on all of my projects at work, because it always pays off to have everyone on the same foot when talking about a system (troubleshooting, implementing, scaling, changing, etc). I use the "community" (aka the people/stakeholders of that project and/or system) to establish what the agreed version of definitions are, acronyms, etc. ALWAYS pays off in dividends
+
 This standard applies [The AOP Way](the-aop-way.md) principle 13.
 
 ## Rules
@@ -25,9 +29,10 @@ Start from the [language template](templates/language-template.md). It is a patt
 
 1. **What it covers:** the capability, in one line, and what it does not cover.
 2. **Terms:** a table of **Term | Means | Say instead of** (the vague words it replaces, such as "this end" or "the long side").
-3. **How a change is said:** the fixed sentence pattern for asking for a change, with an example.
-4. **How it is drawn:** the diagram conventions that go with the words (view, labels, line styles, units).
-5. **Change log:** version, date, what changed, and the PR.
+3. **Acronyms:** a table of **Acronym | Stands for | Means**, for every abbreviation the capability uses.
+4. **How a change is said:** the fixed sentence pattern for asking for a change, with an example.
+5. **How it is drawn:** the diagram conventions that go with the words (view, labels, line styles, units).
+6. **Change log:** version, date, what changed, and the PR.
 
 Keep it to what has actually caused, or would cause, a misunderstanding. A v0.1 with five terms is a good language.
 
@@ -45,7 +50,7 @@ Keep it to what has actually caused, or would cause, a misunderstanding. A v0.1 
 
 ### 4. Changes follow the standards path
 
-Terms and definitions are adjusted over time, and new ones added, the same way as any standard ([Working Agreement](working-agreement.md) section 7): **propose > discuss > Chris approves > the language is updated and merged > the new words are used.**
+A language belongs to the capability's community: everyone who works on it (Chris, every Claude, helpers on site). Anyone in it can propose a term or acronym. Terms and definitions are adjusted over time, and new ones added, the same way as any standard ([Working Agreement](working-agreement.md) section 7): **propose > discuss > Chris approves > the language is updated and merged > the new words are used.**
 
 - A term proposed in a conversation can be used in that conversation marked *(proposed)*. It is not part of the language until its PR is merged.
 - Every change raises the language's version and adds a row to its change log.

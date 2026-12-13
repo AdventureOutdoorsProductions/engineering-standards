@@ -26,6 +26,12 @@ empty, write "None yet." or "Not applicable: <reason>." under its heading
 |---|---|---|
 | <term> | <definition, one or two lines> | <vague words it replaces> |
 
+## Acronyms
+
+| Acronym | Stands for | Means |
+|---|---|---|
+| <ACR> | <words> | <what it means here> |
+
 ## How a change is said
 
 <The fixed sentence pattern, then one example.>
