@@ -4,11 +4,11 @@
 
 | | |
 |---|---|
-| Status | Draft v0.5 |
-| Last reviewed | 2026-12-12 |
+| Status | Draft v0.6 |
+| Last reviewed | 2026-12-13 |
 | Applies to | Every AOP project, repository and AI-agent session |
 
-Twelve principles. Every other standard in this repository applies one of them.
+Thirteen principles. Every other standard in this repository applies one of them.
 
 ## 1. A light lifecycle, scaled to the project
 
@@ -109,6 +109,19 @@ See [Cheat Sheets](cheat-sheets.md) and the [cheat sheet template](templates/che
 Example: preparing 20 DS18B20 probes. Pilot one probe through shrink, print its label from the list, label it by matching length, and register its ROM ID. Tune, then do the shrink step for all 20, then labels for all 20, and so on.
 
 See [Pilot and Production Runs](pilot-and-production-runs.md).
+
+## 13. Every capability has an approved language
+
+> Agree the words, then use them everywhere: in documents, in diagrams and in conversation.
+
+- An approved language is a short vocabulary for one capability: each term and what it means, the words it replaces, how a change is said, and how it is drawn.
+- Start one as soon as a capability is in use, small, from the words that actually caused confusion. It is never a gate: work doesn't wait for it.
+- Terms are adjusted and added over time only by the standards path: propose > discuss > Chris approves > merged > used.
+- Languages live in engineering-standards; project repos link to them, never copy them.
+
+Example: a form change is always said as board, direction, distance and on-site reference ("Move the S form board 1'-0" south, measured from the pit's S string line"), with a plan showing before (dashed) and after (solid).
+
+See [Approved Languages](approved-languages.md) and the [language index](languages/README.md).
 
 [idea-brief]: https://github.com/AdventureOutdoorsProductions/.github/blob/main/templates/idea-brief.md
 [test-plan]: https://github.com/AdventureOutdoorsProductions/.github/blob/main/templates/test-plan.md

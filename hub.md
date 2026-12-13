@@ -21,6 +21,7 @@ Then, if you are about to make something: the [output index](outputs/README.md) 
 |---|---|---|
 | **Output index** | Where is the file to print, cut or flash? (newest first) | [outputs/README.md](outputs/README.md) |
 | **Cheat sheet index** | How do I do X again? | [cheat-sheets/README.md](cheat-sheets/README.md) |
+| **Approved languages** | What does this word mean? How do I say a change? | [languages/README.md](languages/README.md) |
 | Capabilities | Which technologies and tools do we use, and their cheat sheets? | Coming soon |
 | Processes and procedures | What are the steps for a repeatable process? | [Processes](cheat-sheets/README.md#processes-and-procedures) and the [procedures folder](processes-and-procedures/) |
 | Preflights | Am I ready to start? | Coming soon |

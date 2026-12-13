@@ -1,0 +1,64 @@
+# Site and formwork language
+
+| | |
+|---|---|
+| Status | Draft v0.1 |
+| Last reviewed | 2026-12-13 |
+| Capability | Site layout, digging, and concrete forms and pours |
+| Used by | greenhouse (climate battery pit, slab, piers and pads); any future slab, pad or footing |
+
+Standard: [Approved Languages](../approved-languages.md). Builds on [Build sheets](../build-sheets.md) rule 5: measure from what's on site that day.
+
+## What it covers
+
+Where things go on the ground and how to ask for one to move: sides, form boards, references, distances and heights, and the plan drawing that goes with them. It does not cover how to build forms or place concrete; that is in each project's build sheet.
+
+## Terms
+
+| Term | Means | Say instead of |
+|---|---|---|
+| **N, S, E, W** (sides) | Compass sides as shown by the north arrow on the project's site plan. Each project's site plan says once how its north relates to true north. | Left, right, front, back, "this end", "the long side", "the gazebo end" |
+| **NE, NW, SE, SW** (corners) | The corner between two named sides. | "That corner", "the far corner" |
+| **Form board** | One straight run of forming lumber along one side of a pour. Named by the pour and its side: "the S form board" (add the pour if there is more than one: "the east pad's S form board"). | "The board", "the edge", "the form" |
+| **Board line** | The **inside face** of a form board: the face the concrete touches. Every board position and distance is to the board line. | The board's outside, its center, "the board" |
+| **Pour** | One area of concrete placed together, named in the project docs (for example the greenhouse slab, the east pad). | "The concrete", "the slab" when more than one pour exists |
+| **Edge** | The finished edge of a pour, at its board line. Named by side: "the slab's W edge". | "The end" |
+| **String line** | A line pulled tight between two stakes to mark a straight line on site. Named by what it marks and its side: "the pit's S string line". | "The line", "the string" |
+| **Stake** | A marked stake driven at a known point. Named by what it marks: "the SW pier stake", "the benchmark stake". | "The stake" |
+| **Reference** | Something on site that day, that can be seen or touched, that a distance is measured from: a string line, a stake, an existing wall face, a laser set at a named point. Never a thing that doesn't exist yet. | "From the slab", "from finished floor" |
+| **Benchmark** | The one named reference for heights on a site, with its height set to 0 (for example current ground at the SW stake = 0). | "Ground level", "grade" |
+| **Height** | Above (+) or below (−) the benchmark, in feet and inches: `+8"`, `−4'-3"`. | "Up a bit", "deeper", "finished floor" |
+| **Distance** | Feet and inches, written `1'-0"`, `5'-6"`, `0'-9"`. Measured square to the reference unless the change says otherwise. | "About a foot", "a little" |
+| **Move** | Shift a form board, stake or line in one compass direction, keeping it parallel. | "Push out", "bring in", "extend" |
+
+## How a change is said
+
+Every change names four things, in this order:
+
+1. **What moves**, by its name and side: the S form board.
+2. **The direction** it moves, as a compass direction: south.
+3. **The distance**: `1'-0"`.
+4. **The reference** its new position is measured from, on site that day: the pit's S string line.
+
+> Move the **S form board** **1'-0" south**, measured from **the pit's S string line**.
+
+Where the new position is easier to give than the move, say where it ends up instead, still with all four parts:
+
+> Set the **S form board** board line **2'-0" south of the pit's S string line**.
+
+A change always comes with its plan drawing (next section). A change that says "nothing moves" names the boards it checked.
+
+## How it is drawn
+
+- **Plan view**, north up, with a north arrow.
+- **Every form board labeled** by its side (`N`, `S`, `E`, `W` form board), and each pour named.
+- **Before** is dashed; **after** is solid; an arrow shows the move with its distance.
+- **The reference** is drawn and labeled (string line, stake, wall face), and every dimension runs from it to a board line.
+- Distances in feet and inches, as in the change statement.
+- Heights, where shown, are written `+`/`−` from the named benchmark.
+
+## Change log
+
+| Version | Date | Change | PR |
+|---|---|---|---|
+| v0.1 | 2026-12-13 | First version: sides, form board, board line, references, benchmark, heights, distances, four-part change statement (approved by Chris 2026-12-13), plan drawing conventions | This PR |

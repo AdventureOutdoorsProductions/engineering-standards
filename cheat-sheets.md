@@ -2,8 +2,8 @@
 
 | | |
 |---|---|
-| Status | Draft v0.1 |
-| Last reviewed | 2026-12-07 |
+| Status | Draft v0.2 |
+| Last reviewed | 2026-12-13 |
 | Applies to | Every AOP capability, in every repository |
 
 ## Purpose
@@ -38,7 +38,7 @@ A cheat sheet **links** to its preflight and procedure; it does not copy them. W
 
 Use the [cheat sheet template](templates/cheat-sheet-template.md). Capability and process cheat sheets hold, in order:
 
-1. **What it is:** one line, plus links to the preflight, procedure and ADRs.
+1. **What it is:** one line, plus links to the preflight, procedure, ADRs and [approved language](approved-languages.md).
 2. **Key facts:** pinned versions, pins, ports, channels, addresses (never secrets or machine-specific values, see [Configuration and Paths](configuration-and-paths.md)).
 3. **Common tasks:** the 5 to 15 things done most often, each with exactly **where** it happens (VS Code terminal, PowerShell, Home Assistant, the bench) and the command or action.
 4. **Gotchas:** the mistakes that cost time before, each linked to its lessons-learned entry where there is one.

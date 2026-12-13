@@ -1,0 +1,79 @@
+# Approved languages for each capability
+
+| | |
+|---|---|
+| Started | 2026-12-13 |
+| Last updated | 2026-12-13 |
+| Repo and part path | engineering-standards/ (`the-aop-way.md`, `approved-languages.md`, `languages/`) |
+| Status | Open |
+| PRs | This PR |
+| Thread | Define approved languages for each capability |
+
+## What started it
+
+A slab question in the climate battery thread went back and forth because "the 5 ft end" was the west side to Chris and was read as the east side. Claude proposed a fixed way to describe site changes (board, direction, distance, on-site reference, plus a before/after plan). Chris agreed, and asked for an AOP Way for creating "approved languages" per capability, kept in engineering-standards, used by documents, diagrams and conversations, and changed only by review and approval.
+
+## Context at the time
+
+- The AOP Way had twelve principles. Nothing covered shared vocabulary; [Naming conventions](../../naming-conventions.md) covers identifiers (repos, branches, HA entities), not words.
+- [Build sheets](../../build-sheets.md) rule 5 already said every number is measured from a reference visible on site that day (greenhouse PR 19 lesson).
+- The CAD [fit spec language](https://github.com/AdventureOutdoorsProductions/fabrication/blob/main/docs/fit-spec-language.md) (draft v0.1) already existed in the private fabrication repo: the first language in all but name.
+- Dig week for the climate battery starts 2026-12-14, so the formwork words were needed right away. Chris: it must not become a show-stopper.
+
+## What we considered
+
+| Idea or option | Outcome | Why |
+|---|---|---|
+| New AOP Way principle 13 plus its own standard | Chosen | Chris asked for an AOP Way for it if none existed; every principle has a standard that applies it. |
+| Put languages inside cheat sheets | Dropped | A cheat sheet answers "how do I do X"; a language answers "what does this word mean" and is used in conversation too. The cheat sheet links to the language instead. |
+| Extend Naming conventions | Dropped | That standard is about identifiers; terms and change patterns are a different thing. Rule 6 of the new standard says so. |
+| Languages in each project repo | Dropped | Chris: engineering-standards is the place; projects like greenhouse link to them. |
+| Make a language a gate before work starts | Dropped | Chris: not a show-stopper. Start small, from words that caused confusion; use plain words until a term exists. |
+| Board line = inside face of the form board | Proposed | Without it, "1'-0" from the string line" could be to either face of the board. Awaiting Chris's review in this PR. |
+| Compass sides only, from the project's site-plan north arrow | Proposed | Left/right and "this end" caused the slab mix-up. Awaiting Chris's review in this PR. |
+
+## Where we landed
+
+AOP Way principle 13, "Every capability has an approved language"; the [Approved Languages](../../approved-languages.md) standard; a [language template](../../templates/language-template.md); a [language index](../../languages/README.md); and the first language, [Site and formwork](../../languages/site-and-formwork.md), with the four-part change statement Chris approved on 2026-12-13. The fit spec language is listed in the index where it lives now. Cheat sheets link to their language. No ADR: this is a principle, not a technical choice.
+
+## Open questions and parked ideas
+
+- Whether to move the fit spec language from fabrication into `languages/` now, or when it next changes (asked on a decision card in the thread).
+- Planned languages (ESP-IDF Zigbee, Home Assistant, shop machines) start when each next causes a misunderstanding or gets its first document.
+
+## What it produced
+
+- `the-aop-way.md` v0.6 (principle 13), `approved-languages.md` v0.1, `templates/language-template.md`, `languages/README.md`, `languages/site-and-formwork.md` v0.1
+- `cheat-sheets.md` v0.2 and the cheat sheet template: link to the capability's language
+- README standards list and Start here, hub row
+
+## Related records
+
+- The climate battery thread's record in greenhouse (`docs/discussions/`), where the four-part change statement was first proposed, and greenhouse PR 37.
+- [Keep every Claude on the AOP Way](2026-12-12-keep-every-claude-on-the-aop-way.md): the propose > discuss > approve path this standard uses for changes.
+
+## Looking back
+
+None yet.
+
+## Transcript
+
+The proposal that started this was made in the climate battery thread (its full record is in greenhouse). The part of that reply about it:
+
+**Claude**, 2026-12-13 16:29 ET (climate battery thread, excerpt)
+
+> **Proposal for describing site changes:** each change names four things:
+> 1. The form board, by its side.
+> 2. The direction it moves.
+> 3. The distance.
+> 4. The on-site reference it's measured from.
+>
+> It also comes with a plan showing the board before (dashed) and after (solid). For example: "Move the S form board 1'-0" south, measured from the pit's S string line." If you like it, I'll draft it into engineering-standards in its own PR.
+
+**Chris**, 2026-12-13 16:40 ET
+
+> 1), crap, yes, sorry I had the wrong side, again, why a labeled diagram to talk to with established "language" is always superior.  The west side of the slab, is going like 14 to 15 foot to the edge of the slope for the solar panels, so yeah, that 1 foot is already in there.  But if you need another foot to head south the length, we likely need to ensure that is done.  Plrease refer to drawing on this, we are going back and forth way too much
+>
+> 2) to answer your question, those sound like a good start.  I'm thinking engineering-standards is probably the right place for those to be kept, those various projects like "Greenhouse" should likely refer to those with links.   If we don't already have an AOP Way for creating this approved language, we probably should.  I don't want it to be a show stopper thing that has to be done, but establishing the language for a given capability should be done asap, because documents, diagrams, our conversations, should all use those "languages" with definitions.  I would see those definitions being adjusted over time (after review and approval) and new ones being added...
+
+*(Point 1 was answered in the climate battery thread.)*
