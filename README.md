@@ -11,10 +11,11 @@ The goal is not bureaucracy, but consistency. Standards help projects remain und
 ## Start here
 
 - **[AOP Hub](hub.md)**: the list of lists. Bookmark this one.
-- **[The AOP Way](the-aop-way.md)**: the twelve guiding principles (draft)
+- **[The AOP Way](the-aop-way.md)**: the thirteen guiding principles (draft)
 - **[Working Agreement](working-agreement.md)**: how Chris and Claude work together (draft)
 - **[Decision records](decisions/README.md)**: ADRs for org-wide decisions
 - **[Cheat sheet index](cheat-sheets/README.md)**: every AOP cheat sheet, with search
+- **[Language index](languages/README.md)**: the approved words for each capability
 - **[Output index](outputs/README.md)**: every file to print, cut or flash, newest first, with search
 
 Templates (idea brief, decision record, test plan, README, issues, PR) live in the [.github repository](https://github.com/AdventureOutdoorsProductions/.github).
@@ -40,6 +41,7 @@ Templates (idea brief, decision record, test plan, README, issues, PR) live in t
 - [Build sheets](build-sheets.md) (draft): every cut list, fabrication sheet and build list has Safety, Preflight and Pro Tips sections
 - [Pilot and production runs](pilot-and-production-runs.md) (draft): pilot one item end to end, tune, pilot again if needed, then run the batch one step at a time
 - [Cheat sheets](cheat-sheets.md) (draft): a one-page quick reference for every capability
+- [Approved languages](approved-languages.md) (draft): one agreed vocabulary per capability, used in docs, diagrams and conversation; languages in [languages/](languages/README.md)
 - [AI sessions and handover](ai-sessions-and-handover.md) (draft): a `CLAUDE.md` in every repo, decisions merged before other Claudes can know them, and a paste-ready handover block when work moves between Claude surfaces
 - Project lifecycle management (summarized in [The AOP Way](the-aop-way.md) principle 1)
 
@@ -58,6 +60,7 @@ Procedures: [XIAO ESP32-C5 Zigbee Workflow](processes-and-procedures/XIAO-ESP32C
 - A stated need before changing what works
 - A preflight before every repeatable process
 - A cheat sheet for every capability
+- An approved language for every capability
 
 How these become day-to-day practice: [The AOP Way](the-aop-way.md).
 

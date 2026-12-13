@@ -16,6 +16,7 @@ section: an empty one says "None yet." or "Not applicable: <reason>."
 | Preflight | <link> |
 | Procedure | <link> |
 | Decisions | <links to ADRs> |
+| Language | <link to its approved language in engineering-standards/languages/, or "None yet."> |
 | Last verified | <YYYY-MM-DD>, <what it was used for> |
 
 ## Key facts
