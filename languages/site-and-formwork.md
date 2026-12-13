@@ -51,17 +51,22 @@ Every change names four things, in this order:
 
 **Never say "past" a wall or line.** Name the direction, and name the face or the end it is measured from (Chris, 2026-12-13): people read "a wall" as its whole face, not its end.
 
-Lesson (2026-12-13): "the slab runs about 1 ft past the pit's east wall to cover the SE pier" went back and forth several times. Claude meant 1'-0" east of the pit's E string line, to cover the SE pier (the east pad already did). Chris read it as more concrete beyond the wall's south end, heading south. Nothing was ever meant to go south; the wording allowed both readings. The words named neither the direction the concrete grows nor which part of the wall it was measured from. A labeled plan and the rules above sorted it out. Chris's sketch of the two readings: `climate-battery/pit-and-manifolds/photos/2026-12-13-wall-extension-wording-sticky-notes.jpg` in greenhouse ([PR 37](https://github.com/AdventureOutdoorsProductions/greenhouse/pull/37)).
+Lesson (2026-12-13): "the slab runs about 1 ft past the pit's east wall to cover the SE pier" went back and forth several times. Claude meant 1'-0" east of the pit's E string line, to cover the SE pier (the east pad already did). Chris read it as more concrete beyond the wall's south end, heading south. Nothing was ever meant to go south; the wording allowed both readings. The words named neither the direction the concrete grows nor which part of the wall it was measured from. Two more things fed it: the question restated something already decided (the 15'-3" east pad) without saying so, so Chris assumed it had to mean a new direction; and the drawing showed a strip along the south side that looked like a proposed south extension covering the SE pier. A labeled plan and the rules above sorted it out. Chris's sketch of the two readings: `climate-battery/pit-and-manifolds/photos/2026-12-13-wall-extension-wording-sticky-notes.jpg` in greenhouse ([PR 37](https://github.com/AdventureOutdoorsProductions/greenhouse/pull/37)).
 
 Where the new position is easier to give than the move, say where it ends up instead, still with all four parts:
 
 > Set the **S form board** board line **2'-0" south of the pit's S string line**.
+
+**Say when something is already decided** (Chris, 2026-12-13). A question or change that touches an item already decided says so first and gives the decided value, so nobody assumes it must mean something new:
+
+> Already decided: the east pad runs 15'-3" east of the greenhouse E wall. Question: does that cover the SE pier, 1'-0" east of the pit's E string line? (Yes, so nothing moves.)
 
 A change always comes with its plan drawing (next section). A change that says "nothing moves" names the boards it checked.
 
 ## How it is drawn
 
 - **Plan view**, north up, with a north arrow.
+- **Every feature marked as existing, decided or proposed**, with a legend. Only proposed items carry the change styling; an existing or decided item never looks like a proposal, and a proposal never looks like something already there.
 - **Every form board labeled** by its side (`N`, `S`, `E`, `W` form board), and each pour named.
 - **Before** is dashed; **after** is solid; an arrow shows the move with its distance.
 - **The reference** is drawn and labeled (string line, stake, wall face), and every dimension runs from it to a board line.
@@ -72,4 +77,4 @@ A change always comes with its plan drawing (next section). A change that says "
 
 | Version | Date | Change | PR |
 |---|---|---|---|
-| v0.1 | 2026-12-13 | First version: sides, form board, board line, references, benchmark, heights, distances, four-part change statement (approved by Chris 2026-12-13), extend/trim named by the direction the area grows, wall face vs end, never "past" (Chris 2026-12-13), plan drawing conventions | This PR |
+| v0.1 | 2026-12-13 | First version: sides, form board, board line, references, benchmark, heights, distances, four-part change statement (approved by Chris 2026-12-13), extend/trim named by the direction the area grows, wall face vs end, never "past", say when an item is already decided, mark drawing features existing/decided/proposed (Chris 2026-12-13), plan drawing conventions | This PR |

@@ -31,6 +31,8 @@ A slab question in the climate battery thread went back and forth because "the 5
 | Make a language a gate before work starts | Dropped | Chris: not a show-stopper. Start small, from words that caused confusion; use plain words until a term exists. |
 | Name an extend or trim by the direction the added area grows (the way the edge slides, like a CAD slider) | Chosen | Chris, 2026-12-13: name the direction the new concrete goes, the way you'd drag the edge in a CAD tool. The slab question (1 ft east of the pit's E string line, to cover the SE pier, already covered by the 15'-3" east pad) was read by Chris as meaning south; nothing was ever meant to go south. The wording was ambiguous, and each side read it differently. Added to the site and formwork language. |
 | "A wall" means its whole face; its end is named "the S end of the E wall"; never say "past" a wall | Chosen | Chris, 2026-12-13: "1 ft past the pit's East wall" made sense to Claude from the wall's south end, but people read a wall as its whole face. Added to the site and formwork language. |
+| Say when a question restates something already decided, and give the decided value | Chosen | Chris, 2026-12-13: the east pad (15.3 ft) was already decided, so he assumed the 1 ft question had to mean another direction. |
+| Mark every drawing feature as existing, decided or proposed, with a legend | Chosen | Chris, 2026-12-13: the plan seemed to show a 1 ft strip heading south that covered the SE pier, so he read it as a proposal. |
 | Board line = inside face of the form board | Proposed | Without it, "1'-0" from the string line" could be to either face of the board. Awaiting Chris's review in this PR. |
 | Compass sides only, from the project's site-plan north arrow | Proposed | Left/right and "this end" caused the slab mix-up. Awaiting Chris's review in this PR. |
 
@@ -99,3 +101,8 @@ The proposal that started this was made in the climate battery thread (its full 
 
 > Ah, I just noticed your "old question" at the bottom, you wrote "1ft past the pit's East wall to cover the SE pier"
 > this probably makes total sense to you and I think I figured out the confusion on your side.  You are looking at the pit's "East" wall and saying to go 1 foot past that, and to you makes perfect sense.  Because you are looking at the end edge of the wall that points to the south and you mean from there.  Normally when someone refers to a wall and to extend it, they think the whole plane side, not the ends or the thin parts.  I emailed a hand drawing showing
+
+**Chris**, 2026-12-13 17:10 ET (climate battery thread)
+
+> oh, yeah, the confusing part was, we already established concrete going east 15.3 feet for solar.  So I figured the 1foot you were asking couldn't have meant that direction (East) then when I look at your drawing, you had what appeared to be about a 1 foot south grade heading south and it completely covered the SE pier.
+> This is VERY confusing, and we will need to establish better comms in future, so we don't think we are both talking apples and really you are talking oranges, and I am talking apples...
