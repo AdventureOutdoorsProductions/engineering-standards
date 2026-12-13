@@ -51,7 +51,7 @@ Every change names four things, in this order:
 
 **Never say "past" a wall or line.** Name the direction, and name the face or the end it is measured from (Chris, 2026-12-13): people read "a wall" as its whole face, not its end.
 
-Lesson (2026-12-13): "the slab runs about 1 ft past the pit's east wall to cover the SE pier" went back and forth several times. Claude meant east of the wall's face; Chris read it as more concrete beyond the wall's south end, heading south. The words named neither the direction the concrete grows nor which part of the wall it was measured from. A labeled plan and the rules above sorted it out. Chris's sketch of the two readings: `climate-battery/pit-and-manifolds/photos/2026-12-13-wall-extension-wording-sticky-notes.jpg` in greenhouse ([PR 37](https://github.com/AdventureOutdoorsProductions/greenhouse/pull/37)).
+Lesson (2026-12-13): "the slab runs about 1 ft past the pit's east wall to cover the SE pier" went back and forth several times. Claude meant 1'-0" east of the pit's E string line, to cover the SE pier (the east pad already did). Chris read it as more concrete beyond the wall's south end, heading south. Nothing was ever meant to go south; the wording allowed both readings. The words named neither the direction the concrete grows nor which part of the wall it was measured from. A labeled plan and the rules above sorted it out. Chris's sketch of the two readings: `climate-battery/pit-and-manifolds/photos/2026-12-13-wall-extension-wording-sticky-notes.jpg` in greenhouse ([PR 37](https://github.com/AdventureOutdoorsProductions/greenhouse/pull/37)).
 
 Where the new position is easier to give than the move, say where it ends up instead, still with all four parts:
 
