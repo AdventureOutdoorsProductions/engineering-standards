@@ -19,6 +19,8 @@ Where things go on the ground and how to ask for one to move: sides, form boards
 |---|---|---|
 | **N, S, E, W** (sides) | Compass sides as shown by the north arrow on the project's site plan. Each project's site plan says once how its north relates to true north. | Left, right, front, back, "this end", "the long side", "the gazebo end" |
 | **NE, NW, SE, SW** (corners) | The corner between two named sides. | "That corner", "the far corner" |
+| **Wall, line** (a face) | A wall, string line or board named on its own means its **whole face**, the full plane along that side. "1'-0" east of the pit's E wall" is measured square off that face, eastward. | "Past the wall", "beyond the wall" |
+| **End** (of a wall or line) | One short end of a wall, string line or board, named by the compass side it points to: "the S end of the E wall". A distance from an end still names its own direction: "1'-0" south of the S end of the E wall". | "Past the wall" meaning past its end, "the corner of the wall" |
 | **Form board** | One straight run of forming lumber along one side of a pour. Named by the pour and its side: "the S form board" (add the pour if there is more than one: "the east pad's S form board"). | "The board", "the edge", "the form" |
 | **Board line** | The **inside face** of a form board: the face the concrete touches. Every board position and distance is to the board line. | The board's outside, its center, "the board" |
 | **Pour** | One area of concrete placed together, named in the project docs (for example the greenhouse slab, the east pad). | "The concrete", "the slab" when more than one pour exists |
@@ -47,7 +49,9 @@ Every change names four things, in this order:
 
 > Extend the slab **1'-0" south**: move the **S form board 1'-0" south**, measured from **the pit's S string line**.
 
-Lesson: on 2026-12-13 an extra foot of slab to the south was talked about in east-west terms, and the slab question went back and forth several times until a labeled plan and this rule sorted it out.
+**Never say "past" a wall or line.** Name the direction, and name the face or the end it is measured from (Chris, 2026-12-13): people read "a wall" as its whole face, not its end.
+
+Lesson (2026-12-13): "the slab runs about 1 ft past the pit's east wall to cover the SE pier" went back and forth several times. Claude meant east of the wall's face; Chris read it as more concrete beyond the wall's south end, heading south. The words named neither the direction the concrete grows nor which part of the wall it was measured from. A labeled plan and the rules above sorted it out.
 
 Where the new position is easier to give than the move, say where it ends up instead, still with all four parts:
 
@@ -68,4 +72,4 @@ A change always comes with its plan drawing (next section). A change that says "
 
 | Version | Date | Change | PR |
 |---|---|---|---|
-| v0.1 | 2026-12-13 | First version: sides, form board, board line, references, benchmark, heights, distances, four-part change statement (approved by Chris 2026-12-13), extend/trim named by the direction the area grows (Chris 2026-12-13), plan drawing conventions | This PR |
+| v0.1 | 2026-12-13 | First version: sides, form board, board line, references, benchmark, heights, distances, four-part change statement (approved by Chris 2026-12-13), extend/trim named by the direction the area grows, wall face vs end, never "past" (Chris 2026-12-13), plan drawing conventions | This PR |

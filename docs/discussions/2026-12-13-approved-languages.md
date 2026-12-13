@@ -30,16 +30,18 @@ A slab question in the climate battery thread went back and forth because "the 5
 | Languages in each project repo | Dropped | Chris: engineering-standards is the place; projects like greenhouse link to them. |
 | Make a language a gate before work starts | Dropped | Chris: not a show-stopper. Start small, from words that caused confusion; use plain words until a term exists. |
 | Name an extend or trim by the direction the added area grows (the way the edge slides, like a CAD slider) | Chosen | Chris, 2026-12-13: the slab change was really "1 ft more concrete to the south", but was talked about as east-west, which caused the back and forth. Added to the site and formwork language. |
+| "A wall" means its whole face; its end is named "the S end of the E wall"; never say "past" a wall | Chosen | Chris, 2026-12-13: "1 ft past the pit's East wall" made sense to Claude from the wall's south end, but people read a wall as its whole face. Added to the site and formwork language. |
 | Board line = inside face of the form board | Proposed | Without it, "1'-0" from the string line" could be to either face of the board. Awaiting Chris's review in this PR. |
 | Compass sides only, from the project's site-plan north arrow | Proposed | Left/right and "this end" caused the slab mix-up. Awaiting Chris's review in this PR. |
 
 ## Where we landed
 
-AOP Way principle 13, "Every capability has an approved language"; the [Approved Languages](../../approved-languages.md) standard; a [language template](../../templates/language-template.md); a [language index](../../languages/README.md); and the first language, [Site and formwork](../../languages/site-and-formwork.md), with the four-part change statement Chris approved on 2026-12-13 and his rule that an extend or trim is named by the direction the added area grows. The fit spec language is listed in the index where it lives now. Cheat sheets link to their language. No ADR: this is a principle, not a technical choice.
+AOP Way principle 13, "Every capability has an approved language"; the [Approved Languages](../../approved-languages.md) standard; a [language template](../../templates/language-template.md); a [language index](../../languages/README.md); and the first language, [Site and formwork](../../languages/site-and-formwork.md), with the four-part change statement Chris approved on 2026-12-13 his rule that an extend or trim is named by the direction the added area grows, and his rule that a wall means its whole face, with its end named separately. The fit spec language is listed in the index where it lives now. Cheat sheets link to their language. No ADR: this is a principle, not a technical choice.
 
 ## Open questions and parked ideas
 
 - Whether to move the fit spec language from fabrication into `languages/` now, or when it next changes (asked on a decision card in the thread).
+- Chris emailed a hand drawing ("For Claude", 2026-12-13) about the slab and pit wall wording. The climate battery thread files it in greenhouse; link it here once filed.
 - Planned languages (ESP-IDF Zigbee, Home Assistant, shop machines) start when each next causes a misunderstanding or gets its first document.
 
 ## What it produced
@@ -84,3 +86,16 @@ The proposal that started this was made in the climate battery thread (its full 
 > you wrote "One check, on the drawing....."  did you not get where I said "1), crap, yes, sorry I had the wrong side, again, why a labeled diagram to talk to with established "language" is always superior. The west side of the slab, is going like 14 to 15 foot to the edge of the slope for the solar panels, so yeah, that 1 foot is already in there"
 >
 > I was mixed up on east and west.  Correct the Pergola is west side, and the east side has a substantial slab area for the solar panels (already goes 15.3 feet).  Case in point though, turns out I think you have been meaning to extend the slab South 1 foot, this whole time.  VERY simple way for you think about this, what is the direction that the majority of what you are asking to add go?  In this case, you really want another foot of concrete heading south, not east, and thus the confusion here.  Same thing if you were to "grab" a slider in a 3D modeling tool and add 1 foot, which direction are you sliding the line, answer is south.  Hopefully with diagrams, established language, etc we will get this kind of misunderstanding ironed out quick
+
+**Claude**, 2026-12-13 16:53 ET (climate battery thread)
+
+> Sorry, Chris. You did correct it, and I shouldn't have asked again.
+>
+> To be clear: nothing ever needed to go south. The old question was about the slab running about 1 ft past the pit's **east** string line to cover the SE pier. Your 15'-3" east pad already covers it, so it's settled. The S form board stays where it is. Moving it 1 ft south would put the edge on the slope crest.
+>
+> Your rule is the right one: name the direction the new concrete goes, which is the direction you'd drag the edge. In the approved wording that becomes "Move the S form board 1'-0" south", never "extend east". I've added it to the record in [PR 37] so the language thread can use it. The slab item is closed: no form board moves.
+
+**Chris**, 2026-12-13 17:06 ET (climate battery thread)
+
+> Ah, I just noticed your "old question" at the bottom, you wrote "1ft past the pit's East wall to cover the SE pier"
+> this probably makes total sense to you and I think I figured out the confusion on your side.  You are looking at the pit's "East" wall and saying to go 1 foot past that, and to you makes perfect sense.  Because you are looking at the end edge of the wall that points to the south and you mean from there.  Normally when someone refers to a wall and to extend it, they think the whole plane side, not the ends or the thin parts.  I emailed a hand drawing showing
