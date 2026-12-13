@@ -41,7 +41,6 @@ AOP Way principle 13, "Every capability has an approved language"; the [Approved
 ## Open questions and parked ideas
 
 - Whether to move the fit spec language from fabrication into `languages/` now, or when it next changes (asked on a decision card in the thread).
-- Chris emailed a hand drawing ("For Claude", 2026-12-13) about the slab and pit wall wording. The climate battery thread files it in greenhouse; link it here once filed.
 - Planned languages (ESP-IDF Zigbee, Home Assistant, shop machines) start when each next causes a misunderstanding or gets its first document.
 
 ## What it produced
@@ -49,6 +48,7 @@ AOP Way principle 13, "Every capability has an approved language"; the [Approved
 - `the-aop-way.md` v0.6 (principle 13), `approved-languages.md` v0.1, `templates/language-template.md`, `languages/README.md`, `languages/site-and-formwork.md` v0.1
 - `cheat-sheets.md` v0.2 and the cheat sheet template: link to the capability's language
 - README standards list and Start here, hub row
+- Source drawing: Chris's sticky-note sketch of the two readings of "past the east wall", filed in greenhouse at `climate-battery/pit-and-manifolds/photos/2026-12-13-wall-extension-wording-sticky-notes.jpg` ([PR 37](https://github.com/AdventureOutdoorsProductions/greenhouse/pull/37))
 
 ## Related records
 
