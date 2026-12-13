@@ -30,6 +30,7 @@ Where things go on the ground and how to ask for one to move: sides, form boards
 | **Height** | Above (+) or below (−) the benchmark, in feet and inches: `+8"`, `−4'-3"`. | "Up a bit", "deeper", "finished floor" |
 | **Distance** | Feet and inches, written `1'-0"`, `5'-6"`, `0'-9"`. Measured square to the reference unless the change says otherwise. | "About a foot", "a little" |
 | **Move** | Shift a form board, stake or line in one compass direction, keeping it parallel. | "Push out", "bring in", "extend" |
+| **Extend, trim** | Grow or shrink a pour by sliding one edge. The direction named is the way that edge slides, which is the way the added area grows: "extend the slab 1'-0\" south" means the S form board moves 1'-0" south. Think of dragging a slider in a 3D modeling tool: which way does the line move? | "Make it a foot longer", "add a foot to the east end", a direction taken from which dimension gets bigger |
 
 ## How a change is said
 
@@ -41,6 +42,12 @@ Every change names four things, in this order:
 4. **The reference** its new position is measured from, on site that day: the pit's S string line.
 
 > Move the **S form board** **1'-0" south**, measured from **the pit's S string line**.
+
+**Name the direction the added area grows** (Chris, 2026-12-13). Ask "which way does the edge slide?", the same as grabbing a slider in a 3D modeling tool. One more foot of concrete to the south is "extend the slab 1'-0" south", even when the slab's longest side runs east-west.
+
+> Extend the slab **1'-0" south**: move the **S form board 1'-0" south**, measured from **the pit's S string line**.
+
+Lesson: on 2026-12-13 an extra foot of slab to the south was talked about in east-west terms, and the slab question went back and forth for days until a labeled plan and this rule sorted it out.
 
 Where the new position is easier to give than the move, say where it ends up instead, still with all four parts:
 
@@ -61,4 +68,4 @@ A change always comes with its plan drawing (next section). A change that says "
 
 | Version | Date | Change | PR |
 |---|---|---|---|
-| v0.1 | 2026-12-13 | First version: sides, form board, board line, references, benchmark, heights, distances, four-part change statement (approved by Chris 2026-12-13), plan drawing conventions | This PR |
+| v0.1 | 2026-12-13 | First version: sides, form board, board line, references, benchmark, heights, distances, four-part change statement (approved by Chris 2026-12-13), extend/trim named by the direction the area grows (Chris 2026-12-13), plan drawing conventions | This PR |

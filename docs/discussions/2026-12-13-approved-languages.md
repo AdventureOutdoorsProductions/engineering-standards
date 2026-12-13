@@ -29,12 +29,13 @@ A slab question in the climate battery thread went back and forth because "the 5
 | Extend Naming conventions | Dropped | That standard is about identifiers; terms and change patterns are a different thing. Rule 6 of the new standard says so. |
 | Languages in each project repo | Dropped | Chris: engineering-standards is the place; projects like greenhouse link to them. |
 | Make a language a gate before work starts | Dropped | Chris: not a show-stopper. Start small, from words that caused confusion; use plain words until a term exists. |
+| Name an extend or trim by the direction the added area grows (the way the edge slides, like a CAD slider) | Chosen | Chris, 2026-12-13: the slab change was really "1 ft more concrete to the south", but was talked about as east-west, which caused the back and forth. Added to the site and formwork language. |
 | Board line = inside face of the form board | Proposed | Without it, "1'-0" from the string line" could be to either face of the board. Awaiting Chris's review in this PR. |
 | Compass sides only, from the project's site-plan north arrow | Proposed | Left/right and "this end" caused the slab mix-up. Awaiting Chris's review in this PR. |
 
 ## Where we landed
 
-AOP Way principle 13, "Every capability has an approved language"; the [Approved Languages](../../approved-languages.md) standard; a [language template](../../templates/language-template.md); a [language index](../../languages/README.md); and the first language, [Site and formwork](../../languages/site-and-formwork.md), with the four-part change statement Chris approved on 2026-12-13. The fit spec language is listed in the index where it lives now. Cheat sheets link to their language. No ADR: this is a principle, not a technical choice.
+AOP Way principle 13, "Every capability has an approved language"; the [Approved Languages](../../approved-languages.md) standard; a [language template](../../templates/language-template.md); a [language index](../../languages/README.md); and the first language, [Site and formwork](../../languages/site-and-formwork.md), with the four-part change statement Chris approved on 2026-12-13 and his rule that an extend or trim is named by the direction the added area grows. The fit spec language is listed in the index where it lives now. Cheat sheets link to their language. No ADR: this is a principle, not a technical choice.
 
 ## Open questions and parked ideas
 
@@ -77,3 +78,9 @@ The proposal that started this was made in the climate battery thread (its full 
 > 2) to answer your question, those sound like a good start.  I'm thinking engineering-standards is probably the right place for those to be kept, those various projects like "Greenhouse" should likely refer to those with links.   If we don't already have an AOP Way for creating this approved language, we probably should.  I don't want it to be a show stopper thing that has to be done, but establishing the language for a given capability should be done asap, because documents, diagrams, our conversations, should all use those "languages" with definitions.  I would see those definitions being adjusted over time (after review and approval) and new ones being added...
 
 *(Point 1 was answered in the climate battery thread.)*
+
+**Chris**, 2026-12-13 16:53 ET (climate battery thread, replying to a re-asked check on the slab drawing)
+
+> you wrote "One check, on the drawing....."  did you not get where I said "1), crap, yes, sorry I had the wrong side, again, why a labeled diagram to talk to with established "language" is always superior. The west side of the slab, is going like 14 to 15 foot to the edge of the slope for the solar panels, so yeah, that 1 foot is already in there"
+>
+> I was mixed up on east and west.  Correct the Pergola is west side, and the east side has a substantial slab area for the solar panels (already goes 15.3 feet).  Case in point though, turns out I think you have been meaning to extend the slab South 1 foot, this whole time.  VERY simple way for you think about this, what is the direction that the majority of what you are asking to add go?  In this case, you really want another foot of concrete heading south, not east, and thus the confusion here.  Same thing if you were to "grab" a slider in a 3D modeling tool and add 1 foot, which direction are you sliding the line, answer is south.  Hopefully with diagrams, established language, etc we will get this kind of misunderstanding ironed out quick
