@@ -26,3 +26,13 @@ Also carried over (owed from 2026-12-13): Chris's note on "board line", to the [
 **Claude**, 2026-12-14 17:20 ET (summary)
 
 > For tonight: write the riser name on each header's tape (CB4-HN gets CB4I, CB4-HS gets CB4R, CB2-HN gets CB2I, CB2-HS gets CB2R). Greenhouse docs updated for this build. Proposed the general rule here as naming-conventions section 7, for your review.
+
+**Chris**, 2026-12-14 17:15 ET
+
+> to me the real names of those 4 finished headers are:
+> CB4R
+> CB4I
+> CB2R
+> CB2I
+> 
+> So i will just quickly add a 4 digit version, double check it and then at weld time i just match up
