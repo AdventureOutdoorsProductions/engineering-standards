@@ -6,6 +6,7 @@ Newest first.
 
 | Date | Discussion | Part path | Status | Produced |
 |---|---|---|---|---|
+| 2026-12-14 | [Name assemblies by the part you see every day](2026-12-14-name-assemblies-by-visible-part.md) | `/` | Open | Proposed naming-conventions section 7 (physical parts and assemblies) |
 | 2026-12-13 | [Approved languages for each capability](2026-12-13-approved-languages.md) | `/` | Open | AOP Way principle 13, Approved Languages v0.1, language template and index, Site and formwork language v0.1 |
 | 2026-12-12 | [Keep every Claude on the AOP Way](2026-12-12-keep-every-claude-on-the-aop-way.md) | `/` | Open | AI Sessions and Handover v0.1, CLAUDE.md and handover templates, Working Agreement section 7, LL-0002 |
 | 2026-12-12 | [Pilot one end to end, then run the batch by step](2026-12-12-pilot-then-batch.md) | `/` | Open | AOP Way principle 12, Pilot and Production Runs v0.1 |
