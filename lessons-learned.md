@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Status | Draft v0.1 |
-| Last reviewed | 2026-12-12 |
+| Last reviewed | 2026-12-17 |
 | Applies to | Every repository in the AdventureOutdoorsProductions GitHub org |
 
 ## Purpose
@@ -58,3 +58,13 @@ A lesson is done when its prevention is merged: the doc or standard is corrected
 | Expected | That what Chris tells one Claude is known to every Claude. It isn't: chat history and project memory stay on the surface where they were said. Only the repo is shared. |
 | Fix | The project Claude wrote a paste-ready handover block for Claude Code the same morning. The probe label docs got their own fix PR. |
 | Prevention | [AI Sessions and Handover](ai-sessions-and-handover.md) v0.1: a `CLAUDE.md` in every repo (rule 1), decisions merged in the same thread's PR (rule 2), handover blocks from the [handover template](templates/handover-template.md) (rule 3). [Working Agreement](working-agreement.md) section 7 and a Definition of Done check. |
+
+### LL-0003: A joint that passed a small pilot failed under real install conditions
+
+| Field | |
+|---|---|
+| Date, where | 2026-12-16, greenhouse climate battery (CB1), in the pit on install day, with the excavator and helpers on site. |
+| What happened | The 4" lateral to 8" header joint (press-fit plus screws) failed in the pit. The cold 4" pipe was under real tension between two placed 8" headers, which the bench pilot never had. |
+| Expected | The joint had passed a small bench pilot (greenhouse PR 39), so it was expected to work at full scale. A full-scale pilot wasn't practical: the 8" pipe is about $200 a stick. Universal adapters that would work had been ruled out on price ($400 for parts that get buried). |
+| Fix | Chris drove to 4 stores that night for NDS H1241 universal adapters (about $10 each) and fitted them late into the night, so the crew was ready the next morning. About 2 minutes per lateral, against 30 to 40 for the press-fit. It saved an extra day of excavator and labor. |
+| Prevention | [Pilot and Production Runs](pilot-and-production-runs.md) v0.2: rule 8 (compare total cost: time per item times count, quality and performance, price) and rule 9 (when the pilot can't match the install, plan 1 or 2 backups, have them bought and on hand when timing, rentals or labor are involved, test early on site and decide fast). [The AOP Way](the-aop-way.md) principle 12. [Build sheet template](templates/build-sheet-template.md) preflight row 5. |

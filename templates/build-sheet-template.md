@@ -37,6 +37,7 @@ PPE: <safety glasses, hearing protection, respirator, gloves, laser goggles for 
 | 2 | <Materials and stock: type, thickness, quantity> | <exact state> | **STOP** or **Fix.** <how> |
 | 3 | <Tools, bits, settings, machine profile> | <exact state> | **Fix.** <how> |
 | 4 | <More than one item: process piloted end to end since its last significant change ([Pilot and Production Runs](../pilot-and-production-runs.md))> | <Yes, on YYYY-MM-DD> | **STOP.** Pilot one item first. |
+| 5 | <Pilot couldn't match the real install: backup method chosen, on hand, and its quick test planned at the first setup ([Pilot and Production Runs](../pilot-and-production-runs.md) rule 9)> | <Backup: what, where it is> | **STOP.** Get the backup on hand first. |
 
 Machine preflight: <link to the machine's preflight, if it has one>.
 
