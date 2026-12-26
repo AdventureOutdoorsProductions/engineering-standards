@@ -2,8 +2,8 @@
 
 | | |
 |---|---|
-| Status | Draft v0.1 |
-| Last reviewed | 2026-12-12 |
+| Status | Draft v0.2 |
+| Last reviewed | 2026-12-26 |
 | Applies to | Every repository in the AdventureOutdoorsProductions GitHub org |
 
 ## Purpose
@@ -85,3 +85,13 @@ Each physical device or firmware project uses the same subfolders. This is the `
 - The hub never links to something that does not exist yet or has no entries. It shows **Coming soon** with no link, and the PR that adds the first entry adds the link.
 - The org's member-only front page on GitHub links to the hub, so it is one click from the org page.
 - **Lists may be public; what they point to stays private.** This repository is public, so anyone can read the hub and the lists, but links into private repositories open only for people Chris has given access. Keep the files themselves in private repositories, and write link text and descriptions so they reveal no secrets: no design details, settings, personal information or anything Chris calls secret sauce. Name the thing; the details stay behind the link.
+
+### 8. A place for every capability, a repository when it has files
+
+*(Proposed 2026-12-26. Problem it solves: a new thought about a capability had nowhere to go until a project and its repositories were set up first.)*
+
+- Each capability of the shop gets its own **Claude project** up front, named `<Capability> Forge Bench`, with a one-line description. Keep them broad enough that it is obvious where a thought belongs. Related machines and crafts share one.
+- The main AOP project is the **front desk**: it takes ideas that span capabilities or have no obvious home, and passes them on.
+- A capability gets its **own repository** when it has a first file to keep that has no home in an existing repo. Until then its plans live with the other capability pages. Rule 1 still decides what a repository holds.
+- Google Drive and DAS folders come with the first file that belongs there ([Design and Output Files](output-files.md) rule 1).
+- Steps, script and templates: [Set Up a New Project](processes-and-procedures/new-project-setup.md).

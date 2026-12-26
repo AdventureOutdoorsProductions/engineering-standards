@@ -45,7 +45,7 @@ Templates (idea brief, decision record, test plan, README, issues, PR) live in t
 - [AI sessions and handover](ai-sessions-and-handover.md) (draft): a `CLAUDE.md` in every repo, decisions merged before other Claudes can know them, and a paste-ready handover block when work moves between Claude surfaces
 - Project lifecycle management (summarized in [The AOP Way](the-aop-way.md) principle 1)
 
-Procedures: [XIAO ESP32-C5 Zigbee Workflow](processes-and-procedures/XIAO-ESP32C5-Zigbee-Workflow.md), [GitHub repository settings](processes-and-procedures/github-repo-settings.md) (owner-only steps)
+Procedures: [XIAO ESP32-C5 Zigbee Workflow](processes-and-procedures/XIAO-ESP32C5-Zigbee-Workflow.md), [GitHub repository settings](processes-and-procedures/github-repo-settings.md) (owner-only steps), [Set up a new project](processes-and-procedures/new-project-setup.md)
 
 ---
 
@@ -63,6 +63,20 @@ Procedures: [XIAO ESP32-C5 Zigbee Workflow](processes-and-procedures/XIAO-ESP32C
 - An approved language for every capability
 
 How these become day-to-day practice: [The AOP Way](the-aop-way.md).
+
+---
+
+## Local setup
+
+Only needed to run the scripts in [tools/](tools/). Nothing machine-specific is committed.
+
+| Setting | Where it lives | Template | What it is |
+|---|---|---|---|
+| `GitHubLogin` | `config.local.psd1` (git-ignored) | [`config.example.psd1`](config.example.psd1) | The personal GitHub account the scripts may use |
+| `DasRoot` | `config.local.psd1` | same | The `AOP-Engineering` folder on the DAS, as this PC sees it (optional) |
+
+1. **In File Explorer**, copy `config.example.psd1` to `config.local.psd1` in the repo root.
+2. **In VS Code**, open `config.local.psd1` and fill in the values.
 
 ---
 

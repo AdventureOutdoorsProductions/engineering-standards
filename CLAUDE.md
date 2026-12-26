@@ -41,7 +41,7 @@ The AOP standards, templates, org-wide decisions and central indexes (the [hub](
 - Standards: the `*.md` files at the root, listed in [README.md](README.md#standards). Principles: [the-aop-way.md](the-aop-way.md).
 - Templates: [templates/](templates/) (more in the [.github repo](https://github.com/AdventureOutdoorsProductions/.github/tree/main/templates)).
 - Org-wide ADRs: [decisions/](decisions/README.md). Lessons: [lessons-learned.md](lessons-learned.md#log). Discussion records: [docs/discussions/](docs/discussions/README.md).
-- Indexes: [hub.md](hub.md), [outputs/](outputs/README.md), [cheat-sheets/](cheat-sheets/README.md). Procedures: [processes-and-procedures/](processes-and-procedures/).
+- Indexes: [hub.md](hub.md), [outputs/](outputs/README.md), [cheat-sheets/](cheat-sheets/README.md). Procedures: [processes-and-procedures/](processes-and-procedures/). Scripts: [tools/](tools/).
 
 ### Repo rules
 
