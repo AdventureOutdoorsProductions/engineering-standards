@@ -1,0 +1,64 @@
+# Automate setting up new projects
+
+| | |
+|---|---|
+| Started | 2026-12-26 |
+| Last updated | 2026-12-26 |
+| Repo and part path | engineering-standards/ |
+| Status | Open |
+| PRs | [26](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/26) |
+| Thread | Automate setting up new AOP projects |
+
+Summary only. The transcript is mostly about private work, so it is in the private repo's record (rule 5 of [Knowledge Preservation](../../knowledge-preservation.md)).
+
+## What started it
+
+Chris wants a separate, ready place for each capability of the shop, and saw many repeated setup steps that are easy to get wrong. He asked to do one together and automate the rest.
+
+## Context at the time
+
+- Two Claude projects existed, both made by hand. Setup text for the second was written specially for it.
+- Claude had not been able to create repositories in the org, so Chris made each one on the GitHub website.
+- Templates existed for the README, `CLAUDE.md`, idea brief, handover and discussion record. None covered a Claude project's instructions, and the Forge Bench template named elsewhere had never been added.
+
+## What we considered
+
+| Idea or option | Outcome | Why |
+|---|---|---|
+| Keep every capability in the one AOP project | Dropped | Contexts mix, and Chris finds it hard to know where a thought goes |
+| A project only once a capability has active work | Dropped the same morning | A thought needs somewhere to land the moment he has it, and an idle project uses almost none of the plan |
+| A project per capability up front, with a clear name and description | Proposed | Chris: "I would just click on that context (project) and keep going" |
+| One project per machine | Dropped | Too many places again. The test for sharing one: would one job normally use both? |
+| A repository per capability up front | Dropped | Empty repos to look after. One is made with its first file |
+| Empty Drive and DAS folders up front | Dropped | The output files standard says no empty mirrors |
+| Create Claude projects by script | Not possible today | Anthropic's guide gives only the dialog; no API or command |
+| Script that also writes the starter files | Dropped | Claude writes them by PR, so the first change is reviewed |
+
+## Where we landed
+
+Proposed, for Chris to approve: a Claude project per capability up front, a repository with its first file, one setup sheet per project, and one script for the repository. [Project Organization](../../project-organization.md) rule 8 holds the rule and [Set Up a New Project](../../processes-and-procedures/new-project-setup.md) the steps.
+
+## Open questions and parked ideas
+
+- Can Claude now create private repositories in the org itself? Its current tools say so, but it was not tried, because nothing was to be created yet. If it works in the pilot, the script becomes the fallback.
+- The script has not run on Windows or against the real GitHub. The pilot does that.
+
+## What it produced
+
+- [Set Up a New Project](../../processes-and-procedures/new-project-setup.md), with its preflight
+- [`tools/New-AopRepo.ps1`](../../tools/New-AopRepo.ps1) and [`config.example.psd1`](../../config.example.psd1)
+- Templates: [Claude project setup sheet](../../templates/claude-project-template.md), [Forge Bench](../../templates/forge-bench-template.md), [gitignore](../../templates/gitignore-template)
+- [Project Organization](../../project-organization.md) v0.2, rule 8
+
+## Related records
+
+- Full record with transcript (private): [imagination-forge](https://github.com/AdventureOutdoorsProductions/imagination-forge/blob/main/docs/discussions/2026-12-26-a-place-for-every-bench.md)
+- [Keep every Claude on the AOP Way](2026-12-12-keep-every-claude-on-the-aop-way.md)
+
+## Looking back
+
+None yet.
+
+## Transcript
+
+Not applicable: it is in the private record linked above.

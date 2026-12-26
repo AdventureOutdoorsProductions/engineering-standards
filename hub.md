@@ -24,7 +24,8 @@ Then, if you are about to make something: the [output index](outputs/README.md) 
 | **Approved languages** | What does this word mean? How do I say a change? | [languages/README.md](languages/README.md) |
 | Capabilities | Which technologies and tools do we use, and their cheat sheets? | Coming soon |
 | Processes and procedures | What are the steps for a repeatable process? | [Processes](cheat-sheets/README.md#processes-and-procedures) and the [procedures folder](processes-and-procedures/) |
-| Preflights | Am I ready to start? | Coming soon |
+| Preflights | Am I ready to start? | [Preflights](cheat-sheets/README.md#preflights) |
+| Setting up a new project | How do I give a capability its own Claude project and repo? | [Set Up a New Project](processes-and-procedures/new-project-setup.md) |
 | Troubleshooting | Something is broken; what usually causes it? | Coming soon |
 | Decisions (org-wide ADRs) | Why is it done this way? | [decisions/README.md](decisions/README.md); each repo also has its own `decisions/` |
 | Discussion records | What were we thinking, and what led to this? | [This repo's records](docs/discussions/README.md); each repo also has its own `docs/discussions/` ([standard](knowledge-preservation.md)) |
