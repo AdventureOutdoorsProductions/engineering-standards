@@ -2,8 +2,8 @@
 
 | | |
 |---|---|
-| Status | Draft v0.1 |
-| Last reviewed | 2026-12-07 |
+| Status | Draft v0.2 |
+| Last reviewed | 2026-12-26 |
 | Applies to | Every document used at the bench or a machine to make something: cut lists, fabrication sheets, build lists, assembly steps, wiring and print sheets |
 
 ## Purpose
@@ -28,7 +28,7 @@ Cut lists, fabrication sheets, build lists, bills of materials used at the bench
 
 Use the [build sheet template](templates/build-sheet-template.md). Every section is always present, with its heading in this order; an empty one says `None yet.` or `Not applicable: <reason>.` ([Documentation](documentation.md) rule 1).
 
-1. **At a glance:** what it makes, status, version, time, and links to the part folder and files ([Design and Output Files](output-files.md)).
+1. **At a glance:** what it makes, status, version, time, and links to the part folder and directly to each file the build needs, and only those ([Documentation](documentation.md) rule 2).
 2. **Safety:** the hazards, the PPE and the rules that apply **during** the work. Check for: power tools or machines (CNC, mill, plasma, laser, saws), heat (soldering, hot glue, printers), fumes or dust, mains voltage, LiPo cells, RF, chemicals (resin, finishes, solvents), sharp edges or heavy parts. If none apply, the section says `Not applicable: <reason>.`
 3. **Preflight:** the checklist from the [preflight template](templates/preflight-template.md), or a link to the machine's or process's own preflight plus any checks specific to this build. Safety items in the preflight are **STOP** items ([Preflights](preflights.md)).
 4. **The list or steps:** cut list, parts list, steps, settings, whatever the sheet is for.
@@ -66,6 +66,7 @@ Next to what they build, in the part or device folder: `<part path>/docs/build-s
 
 - [ ] Made from the [template](templates/build-sheet-template.md), in the part or device folder
 - [ ] Every section present, in order; empty ones say `None yet.` or `Not applicable: <reason>.`
+- [ ] Every file the build needs is linked directly, with no picking from a longer list ([Documentation](documentation.md) rule 2)
 - [ ] Safety checked against every hazard in rule 2
 - [ ] Preflight (or a link to the machine preflight plus build-specific checks)
 - [ ] Pro Tips, with at least the tips known now
