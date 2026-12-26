@@ -26,7 +26,7 @@ Templates (idea brief, decision record, test plan, README, issues, PR) live in t
 
 - [Naming conventions](naming-conventions.md) (draft)
 - [Project organization](project-organization.md) (draft)
-- [Documentation](documentation.md) (draft): patterned documents keep every section, in order, even when empty
+- [Documentation](documentation.md) (draft): patterned documents keep every section, in order, even when empty; guides link straight to the exact files they mention
 - [Hardware documentation and BOM](hardware-documentation.md) (draft)
 - CAD and design files
 - [Firmware and software](firmware-and-software.md) (draft)
