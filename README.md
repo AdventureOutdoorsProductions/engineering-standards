@@ -39,7 +39,7 @@ Templates (idea brief, decision record, test plan, README, issues, PR) live in t
 - [Preflights](preflights.md) (draft): a short checklist before every repeatable process
 - [Photos and drawings from Chris](photo-intake.md) (draft): how "for Claude" email photos and hand drawings get into the right repo folder, named, and linked to what they drove
 - [Build sheets](build-sheets.md) (draft): every cut list, fabrication sheet and build list has Safety, Preflight and Pro Tips sections
-- [Pilot and production runs](pilot-and-production-runs.md) (draft): pilot one item end to end, tune, pilot again if needed, then run the batch one step at a time
+- [Pilot and production runs](pilot-and-production-runs.md) (draft): pilot one item end to end, tune, pilot again if needed, then run the batch one step at a time; compare total cost, and keep backups ready when the pilot can't match the install
 - [Cheat sheets](cheat-sheets.md) (draft): a one-page quick reference for every capability
 - [Approved languages](approved-languages.md) (draft): one agreed vocabulary per capability, used in docs, diagrams and conversation; languages in [languages/](languages/README.md)
 - [AI sessions and handover](ai-sessions-and-handover.md) (draft): a `CLAUDE.md` in every repo, decisions merged before other Claudes can know them, and a paste-ready handover block when work moves between Claude surfaces
