@@ -32,6 +32,8 @@ Chris wants a separate, ready place for each capability of the shop, and saw man
 | A repository per capability up front | Dropped | Empty repos to look after. One is made with its first file |
 | Empty Drive and DAS folders up front | Dropped | The output files standard says no empty mirrors |
 | Named project types, so every project of a type is set up the same way | Proposed | Chris asked for it the same day: all bench projects get "the same hooks" |
+| Front desk access to every Forge Bench project | Added | Chris: the front desk should have access to any project of that type |
+| Access for the front desk only | Not possible today | The setting opens a project to all of Chris's projects, so a bench can opt out |
 | Many types from the start | Dropped | Two cover what exists. A new one waits for a real project that fits neither |
 | Create Claude projects by script | Not possible today | Anthropic's guide gives only the dialog; no API or command |
 | Script that also writes the starter files | Dropped | Claude writes them by PR, so the first change is reviewed |
@@ -45,6 +47,7 @@ Proposed, for Chris to approve: a Claude project per capability up front, a repo
 ## Open questions and parked ideas
 
 - The first pilot's sheet was written before the core block. It is brought in line after the pilot, together with what the pilot teaches.
+- Which benches, if any, opt out of front desk access? Chris decides on the bench list.
 - A product that combines several benches may need a third type.
 
 - Can Claude now create private repositories in the org itself? Its current tools say so, but it was not tried, because nothing was to be created yet. If it works in the pilot, the script becomes the fallback.

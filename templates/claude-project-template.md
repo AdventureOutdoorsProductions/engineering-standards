@@ -29,6 +29,7 @@ that repo's CLAUDE.md, not here. Delete this comment.
 | Goal | <One line: what this project is for> |
 | Repositories | `engineering-standards`, <the others its type lists> |
 | Project coordinator | On |
+| Front desk access | <On / Off: reason. A Forge Bench is On unless its content should stay put> |
 
 ## Project instructions
 

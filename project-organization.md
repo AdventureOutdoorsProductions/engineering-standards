@@ -92,7 +92,7 @@ Each physical device or firmware project uses the same subfolders. This is the `
 
 - Every Claude project has a **type**, and all projects of a type are set up the same way. There are two: **Forge Bench** (a capability of the shop) and **Program** (a long-running effort with its own goals). A new type is added only when a real project fits neither. The types are defined in [Set Up a New Project](processes-and-procedures/new-project-setup.md#project-types).
 - Each capability of the shop gets its own **Claude project** up front, named `<Capability> Forge Bench`, with a one-line description. Keep them broad enough that it is obvious where a thought belongs. The test for sharing one: would one job normally use both?
-- The main AOP project is the **front desk**: it takes ideas that span capabilities or have no obvious home, and passes them on.
+- The main AOP project is the **front desk**: it takes ideas that span capabilities or have no obvious home, and passes them on. It has access to every Forge Bench project, except one whose setup sheet turns access off with a reason.
 - A capability gets its **own repository** when it has a first file to keep that has no home in an existing repo. Until then its plans live with the other capability pages. Rule 1 still decides what a repository holds.
 - Google Drive and DAS folders come with the first file that belongs there ([Design and Output Files](output-files.md) rule 1).
 - Steps, script and templates: [Set Up a New Project](processes-and-procedures/new-project-setup.md).

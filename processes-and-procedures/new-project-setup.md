@@ -35,6 +35,7 @@ Every project has a **type**, so projects of one type are all set up the same wa
 | Starting repos | `engineering-standards` and the private repo that holds the bench pages | `engineering-standards` and the effort's own repos |
 | Starting documents | A bench page from the [Forge Bench template](../templates/forge-bench-template.md) and a row in the capability list | An idea brief that Chris has approved, or a [handover](../templates/handover-template.md) when the work moves from another project |
 | Where files go | `benches/<bench>/` beside the bench page, until the first file with no home there. Then its own repo (Part B) | Its own repos from the start (Part B first, if they don't exist) |
+| Front desk access (step A7) | **On**, unless the setup sheet says Off with a reason | **Off**, unless the setup sheet says On |
 | Setup sheet | Beside the bench pages | `docs/handover/` in the effort's main private repo |
 | Example | Any bench in the capability list | WR4VR MeshCore |
 
@@ -105,6 +106,11 @@ Claude gives these to Chris one at a time, with the values from the setup sheet 
 **A6. Send the first message.** Paste the sheet's **First message** into the message box and send it. It asks Claude to set the project's instructions from the sheet, so they don't have to be pasted by hand.
 - Fail: Claude says it can't change the instructions. Recover: click the gear in the project header, open **General > Project instructions**, and paste the block from the sheet.
 
+**A7. Set the front desk's access.** In the new project, click the gear in the project header, open **General**, and set **Let Claude access this project from elsewhere** to what the sheet says.
+- Expect: the front desk (the main AOP project) can answer a question about this project.
+- Know what it opens. There is no setting for the front desk alone: **On** lets Claude in **all** of Chris's projects, and in Claude Duet, read this project's conversation, threads, files and instructions, and sometimes its memory. It can also stop, rename, archive or restore its threads ([Anthropic's guide](https://code.claude.com/docs/en/claude-projects), checked 2026-12-26). A bench whose content should stay put is set to Off on its sheet.
+- With it Off, the front desk can still pass messages to the project, because **Let this project and other projects message each other** is a separate setting. Leave that one on.
+
 ## Part B. Create the repository
 
 Start when there is a first file to keep. Until then the project works in the repositories it already has.
@@ -143,9 +149,10 @@ Claude also opens a one-line PR here that adds the repo to the table in [GitHub 
 |---|---|---|---|---|
 | CP1 | After A6, open **Project settings > General** in the new project | The instructions match the sheet | Empty or shortened | Paste the block by hand (A6) |
 | CP2 | Read the [pickup check](#pickup-check) in Claude's answer to the first message | Every row says Yes | It asks for something the sheet or repo already says | Fix the sheet or the template |
-| CP3 | After B2, open the repo on the **GitHub website** | Marked **Private**, with a README on `main` | Public, or no `main` | Fix it in the repo's **Settings** before anything else goes in |
-| CP4 | Run the B2 command a second time | Every line says `[exists]` | Something is created again | Stop and report it |
-| CP5 | After B3, ask the project to read the new repo's README | It quotes the README | "Unable to access your repository" | Recovery in A4 |
+| CP3 | After A7, ask the front desk what the new project is working on | It answers when access is On, and asks for access when it is Off | The answer doesn't match the sheet | Check the switch in the new project's **Project settings > General**. If the front desk asks for access to an Off project, choose no: **Always allow** turns the switch on |
+| CP4 | After B2, open the repo on the **GitHub website** | Marked **Private**, with a README on `main` | Public, or no `main` | Fix it in the repo's **Settings** before anything else goes in |
+| CP5 | Run the B2 command a second time | Every line says `[exists]` | Something is created again | Stop and report it |
+| CP6 | After B3, ask the project to read the new repo's README | It quotes the README | "Unable to access your repository" | Recovery in A4 |
 
 ## Doing several
 
