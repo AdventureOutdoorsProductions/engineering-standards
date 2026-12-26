@@ -88,7 +88,7 @@ SOURCES OF TRUTH
 ## First message
 
 ```text
-Read <path to this sheet> in the <repo> repo. Set this project's instructions to the exact text in its "Project instructions" block, and save its "What to know on day one" section to project memory. Then run the pickup check in processes-and-procedures/new-project-setup.md in the engineering-standards repo and show me the result as a table. End with the first question you have for me. Don't start any work yet.
+Read <path to this sheet> in the <repo> repo. Set this project's instructions to the exact text in its "Project instructions" block, and save its "What to know on day one" section to project memory. Then run the pickup check in processes-and-procedures/new-project-setup.md in the engineering-standards repo and show me the result as a table. Tell me I can start typing in this message box, with nothing else to start first, and ask me your first question. Don't start any work yet.
 ```
 
 ## What to know on day one

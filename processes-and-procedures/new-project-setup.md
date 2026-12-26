@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Status | Draft v0.2, first pilot under way |
+| Status | Draft v0.2. Part A piloted once (Forge Bench, 2026-12-26). Part B not yet run. |
 | Last reviewed | 2026-12-26 |
 | Applies to | Giving a capability or a long-lived system its own Claude project and, once it has files to keep, its own repository |
 | Standards | [Project Organization](../project-organization.md) rules 1 and 8, [Design and Output Files](../output-files.md) rule 1, [AI Sessions and Handover](../ai-sessions-and-handover.md) |
@@ -70,7 +70,7 @@ Confirms the names are settled and the script can only touch the right account, 
 | When to run | Checks 1 to 3 before Part A. All of them before Part B. |
 | Time | About 3 minutes |
 | Safety-critical | No |
-| Last verified | None yet. The first pilot fills this in. |
+| Last verified | 2026-12-26, Part A for the first Forge Bench project. Part B: none yet. |
 
 Look, don't touch: a check observes and changes nothing. Do not start until every **STOP** item passes.
 
@@ -110,6 +110,8 @@ Claude gives these to Chris one at a time, with the values from the setup sheet 
 - Expect: the front desk (the main AOP project) can answer a question about this project.
 - Know what it opens. There is no setting for the front desk alone: **On** lets Claude in **all** of Chris's projects, and in Claude Duet, read this project's conversation, threads, files and instructions, and sometimes its memory. It can also stop, rename, archive or restore its threads ([Anthropic's guide](https://code.claude.com/docs/en/claude-projects), checked 2026-12-26). A bench whose content should stay put is set to Off on its sheet.
 - With it Off, the front desk can still pass messages to the project, because **Let this project and other projects message each other** is a separate setting. Leave that one on.
+
+**A8. Tell Chris it is ready.** End the setup with these words: "You're ready. Type in the message box of the <Name> project in Claude. There is no need to start anything first."
 
 ## Part B. Create the repository
 
@@ -160,4 +162,5 @@ Pilot **one of each type** end to end, fix this page and the template, bring the
 
 ## Pro Tips
 
-None yet.
+- Always name the thing you ask about. "Have you created the Kitchen Forge Bench project in Claude?" is clear. "Have you created it yet?" could mean the project, the repo or the page. (First pilot)
+- After the last step, say that setup is over and where to type. In the first pilot it wasn't clear whether a session had to be started inside the project first. That is now step A8.
