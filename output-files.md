@@ -2,8 +2,8 @@
 
 | | |
 |---|---|
-| Status | Draft v0.2 |
-| Last reviewed | 2026-12-11 |
+| Status | Draft v0.3 |
+| Last reviewed | 2026-12-26 |
 | Applies to | Every design file and every output: models, CAD source, machine files, firmware, documents, images |
 
 ## Purpose
@@ -116,7 +116,9 @@ Keep every released version in `release/`; they are small, and an older version 
 
 ### 6. Licences and privacy
 
-- A remix or download of someone else's model lives in a **private** repo until every source licence is checked and recorded in its README. Never put an unverified or NC (non-commercial) licensed file in a public repo such as `wr4vr-meshcore`.
+- A remix or download of someone else's model lives in a **private** repo until every source licence is checked and recorded in its README. Never put an unverified file in a public repo such as `wr4vr-meshcore`.
+- An **NC (non-commercial)** licensed file may go in a public repo only when all of these are true: its license allows sharing, our use is non-commercial, Chris has approved it, and the folder's README gives the credit and the license.
+- That README also says the folder is under the file's own license, not the repo's, and whether the files were changed or only renamed.
 - Credit the original authors by name in the README.
 - No personal details (home address, phone number, family names) in outputs that will be shared, unless the output is a personalized gift made for that person.
 
