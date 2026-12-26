@@ -6,7 +6,7 @@
 | Last updated | 2026-12-26 |
 | Repo and part path | engineering-standards/ |
 | Status | Open |
-| PRs | [26](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/26), [NEWPR](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/NEWPR) |
+| PRs | [26](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/26), [27](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/27) |
 | Thread | Automate setting up new AOP projects |
 
 Summary only. The transcript is mostly about private work, so it is in the private repo's record (rule 5 of [Knowledge Preservation](../../knowledge-preservation.md)).
@@ -40,7 +40,7 @@ Chris wants a separate, ready place for each capability of the shop, and saw man
 
 Proposed, for Chris to approve: a Claude project per capability up front, a repository with its first file, one setup sheet per project, and one script for the repository. [Project Organization](../../project-organization.md) rule 8 holds the rule and [Set Up a New Project](../../processes-and-procedures/new-project-setup.md) the steps.
 
-**Later the same day**, after PR 26 merged: Chris asked whether the kit has project types. It gave every bench the same template, but named no types. PR NEWPR proposes two, Forge Bench and Program, with one versioned core block shared by both and a pickup check that shows the core arrived.
+**Later the same day**, after PR 26 merged: Chris asked whether the kit has project types. It gave every bench the same template, but named no types. PR 27 proposes two, Forge Bench and Program, with one versioned core block shared by both and a pickup check that shows the core arrived.
 
 ## Open questions and parked ideas
 
