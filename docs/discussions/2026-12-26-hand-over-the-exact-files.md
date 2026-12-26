@@ -28,6 +28,7 @@ The Starter handheld build sheet sent club members to a designer's page with 13 
 | Keep the ban on non-commercial files and only link | Dropped | The license allows sharing with credit; our own rule was stricter than it |
 | Allow non-commercial files in public repos under conditions | Chosen | Approved by Chris with the case files brief |
 | Make "link the exact files" a rule everywhere | Chosen by Chris; wording for review in this PR | "this should be standard operating procedure" |
+| Direct link to each file when it is somewhere we don't control | Added at Chris's request | A page with many similar files is where he picked the wrong one |
 | Put the rule in Build Sheets only | Dropped | Chris named guides, standards and processes, so it goes in Documentation, and Build Sheets points to it |
 
 ## Where we landed
@@ -98,3 +99,20 @@ Only the messages about this topic are here. The same chat also covered unrelate
 > Got it: "just print these 3 files" becomes the rule for the club and for AOP. I'm writing it into the engineering standards for your review, with exceptions for licensing, file size and similar reasons.
 >
 > I'm also taking your yes as approval of the case files brief, and I'll look at adding one starting file each for customizing the front and the back. [redacted: personal plans]
+
+**Claude**, 2026-12-26 15:15 ET
+
+> The new rule is written up, and nothing here is urgent. Two pull requests wait on you, both on the GitHub website:
+>
+> 1. Review and merge [engineering-standards PR 28](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/28). It makes "hand over the exact files" the rule for AOP and the club, and lets approved non-commercial files like this case go in a public repo. The new wording to read is Documentation rule 2.
+> 2. [redacted: unrelated pull request]
+>
+> The case files stay at three. To customize the front or the rear, members start with that same file and add their text in the slicer. After you merge PR 28, I'll need you to check the license on Printables and get me the three original files.
+
+**Chris**, 2026-12-26 15:15 ET
+
+> In the event we have to point them to an uncontrolled location, we should always try to provide them with a direct link to a file, and if multiple a link to each one (especially when there are many others that might accidentally get used (as I accidentally did)
+
+**Claude**, 2026-12-26 15:15 ET
+
+> Agreed. When the files live somewhere we don't control, the rule will call for a direct link to each file, not just the project page. Please hold off merging [engineering-standards PR 28](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/28) until I confirm that's in the wording.
