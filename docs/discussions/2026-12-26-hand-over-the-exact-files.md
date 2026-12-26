@@ -6,7 +6,7 @@
 | Last updated | 2026-12-26 |
 | Repo and part path | engineering-standards/ |
 | Status | Open |
-| PRs | PRNUM |
+| PRs | [28](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/28) |
 | Thread | Give club ready-to-print case files (WR4VR MeshCore project) |
 
 ## What started it
