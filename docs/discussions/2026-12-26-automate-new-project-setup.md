@@ -6,7 +6,7 @@
 | Last updated | 2026-12-26 |
 | Repo and part path | engineering-standards/ |
 | Status | Open |
-| PRs | [26](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/26) |
+| PRs | [26](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/26), [NEWPR](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/NEWPR) |
 | Thread | Automate setting up new AOP projects |
 
 Summary only. The transcript is mostly about private work, so it is in the private repo's record (rule 5 of [Knowledge Preservation](../../knowledge-preservation.md)).
@@ -31,6 +31,8 @@ Chris wants a separate, ready place for each capability of the shop, and saw man
 | One project per machine | Dropped | Too many places again. The test for sharing one: would one job normally use both? |
 | A repository per capability up front | Dropped | Empty repos to look after. One is made with its first file |
 | Empty Drive and DAS folders up front | Dropped | The output files standard says no empty mirrors |
+| Named project types, so every project of a type is set up the same way | Proposed | Chris asked for it the same day: all bench projects get "the same hooks" |
+| Many types from the start | Dropped | Two cover what exists. A new one waits for a real project that fits neither |
 | Create Claude projects by script | Not possible today | Anthropic's guide gives only the dialog; no API or command |
 | Script that also writes the starter files | Dropped | Claude writes them by PR, so the first change is reviewed |
 
@@ -38,7 +40,12 @@ Chris wants a separate, ready place for each capability of the shop, and saw man
 
 Proposed, for Chris to approve: a Claude project per capability up front, a repository with its first file, one setup sheet per project, and one script for the repository. [Project Organization](../../project-organization.md) rule 8 holds the rule and [Set Up a New Project](../../processes-and-procedures/new-project-setup.md) the steps.
 
+**Later the same day**, after PR 26 merged: Chris asked whether the kit has project types. It gave every bench the same template, but named no types. PR NEWPR proposes two, Forge Bench and Program, with one versioned core block shared by both and a pickup check that shows the core arrived.
+
 ## Open questions and parked ideas
+
+- The first pilot's sheet was written before the core block. It is brought in line after the pilot, together with what the pilot teaches.
+- A product that combines several benches may need a third type.
 
 - Can Claude now create private repositories in the org itself? Its current tools say so, but it was not tried, because nothing was to be created yet. If it works in the pilot, the script becomes the fallback.
 - The script has not run on Windows or against the real GitHub. The pilot does that.
@@ -48,7 +55,8 @@ Proposed, for Chris to approve: a Claude project per capability up front, a repo
 - [Set Up a New Project](../../processes-and-procedures/new-project-setup.md), with its preflight
 - [`tools/New-AopRepo.ps1`](../../tools/New-AopRepo.ps1) and [`config.example.psd1`](../../config.example.psd1)
 - Templates: [Claude project setup sheet](../../templates/claude-project-template.md), [Forge Bench](../../templates/forge-bench-template.md), [gitignore](../../templates/gitignore-template)
-- [Project Organization](../../project-organization.md) v0.2, rule 8
+- [Project Organization](../../project-organization.md) v0.2 and v0.3, rule 8
+- [Project types](../../processes-and-procedures/new-project-setup.md#project-types) and the [pickup check](../../processes-and-procedures/new-project-setup.md#pickup-check)
 
 ## Related records
 

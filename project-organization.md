@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Status | Draft v0.2 |
+| Status | Draft v0.3 |
 | Last reviewed | 2026-12-26 |
 | Applies to | Every repository in the AdventureOutdoorsProductions GitHub org |
 
@@ -88,8 +88,9 @@ Each physical device or firmware project uses the same subfolders. This is the `
 
 ### 8. A place for every capability, a repository when it has files
 
-*(Proposed 2026-12-26. Problem it solves: a new thought about a capability had nowhere to go until a project and its repositories were set up first.)*
+*(Added 2026-12-26. Problem it solves: a new thought about a capability had nowhere to go until a project and its repositories were set up first.)*
 
+- Every Claude project has a **type**, and all projects of a type are set up the same way. There are two: **Forge Bench** (a capability of the shop) and **Program** (a long-running effort with its own goals). A new type is added only when a real project fits neither. The types are defined in [Set Up a New Project](processes-and-procedures/new-project-setup.md#project-types).
 - Each capability of the shop gets its own **Claude project** up front, named `<Capability> Forge Bench`, with a one-line description. Keep them broad enough that it is obvious where a thought belongs. The test for sharing one: would one job normally use both?
 - The main AOP project is the **front desk**: it takes ideas that span capabilities or have no obvious home, and passes them on.
 - A capability gets its **own repository** when it has a first file to keep that has no home in an existing repo. Until then its plans live with the other capability pages. Rule 1 still decides what a repository holds.

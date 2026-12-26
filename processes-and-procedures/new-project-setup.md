@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Status | Draft v0.1, not yet run for real |
+| Status | Draft v0.2, first pilot under way |
 | Last reviewed | 2026-12-26 |
 | Applies to | Giving a capability or a long-lived system its own Claude project and, once it has files to keep, its own repository |
 | Standards | [Project Organization](../project-organization.md) rules 1 and 8, [Design and Output Files](../output-files.md) rule 1, [AI Sessions and Handover](../ai-sessions-and-handover.md) |
@@ -23,6 +23,42 @@ Two parts, done at different times:
 | DAS folder | The same script with `-IncludeDasFolder` | With the first file that belongs on the DAS |
 
 **Why the project is made by hand.** [Anthropic's Projects guide](https://code.claude.com/docs/en/claude-projects) (checked 2026-12-26) describes creating one only in the browser, the desktop app or the mobile app. It says projects aren't available in the terminal CLI, and it names no API or command that creates one. Check again before each big batch.
+
+## Project types
+
+Every project has a **type**, so projects of one type are all set up the same way. Pick the type before writing the setup sheet.
+
+| | Forge Bench | Program |
+|---|---|---|
+| For | A capability of the shop | A long-running effort with its own goals |
+| Name | `<Capability> Forge Bench` | The effort's own name |
+| Starting repos | `engineering-standards` and the private repo that holds the bench pages | `engineering-standards` and the effort's own repos |
+| Starting documents | A bench page from the [Forge Bench template](../templates/forge-bench-template.md) and a row in the capability list | An idea brief that Chris has approved, or a [handover](../templates/handover-template.md) when the work moves from another project |
+| Where files go | `benches/<bench>/` beside the bench page, until the first file with no home there. Then its own repo (Part B) | Its own repos from the start (Part B first, if they don't exist) |
+| Setup sheet | Beside the bench pages | `docs/handover/` in the effort's main private repo |
+| Example | Any bench in the capability list | WR4VR MeshCore |
+
+**The same for every type:** the `AOP PROJECT CORE` block in the [setup sheet template](../templates/claude-project-template.md), which links the project to the AOP Way, the standards, the PR rules and how Chris works. It is copied word for word and carries a version, like the core block in `CLAUDE.md`.
+
+**What does the linking.** The project's instructions do, loaded by its first message in step A6. The script only makes the repository, its labels and its DAS folder. The pickup check shows that the instructions arrived.
+
+**A new type** is added only when a real project fits neither: propose it, Chris approves, add a column here. The main AOP project is the front desk. There is only one, so it is not a type.
+
+**Projects made before types existed** keep working. They move to the core block the next time their instructions change.
+
+### Pickup check
+
+The new project's Claude runs this from its first message and shows Chris the result. Every row must say Yes before work starts.
+
+| # | Question | How to answer |
+|---|---|---|
+| 1 | Do the project's instructions match the sheet, including the `AOP PROJECT CORE` version? | Compare the two texts. Name any line that differs. |
+| 2 | Can you read every repository on the sheet? | Quote the first line of each `CLAUDE.md` section called "Purpose". |
+| 3 | Have you read The AOP Way and the Working Agreement? | Name the principle this project will lean on first, and why. |
+| 4 | Is the sheet's "What to know on day one" in project memory? | Name the memory files. |
+| 5 | Do you know what stays out, and what is private? | State both in one line each. |
+
+A row that says No is fixed first: load the instructions by hand (A6), or fix the repository access (A4).
 
 ## Preflight
 
@@ -106,14 +142,14 @@ Claude also opens a one-line PR here that adds the repo to the table in [GitHub 
 | | Do | Expected | Failure | Recovery |
 |---|---|---|---|---|
 | CP1 | After A6, open **Project settings > General** in the new project | The instructions match the sheet | Empty or shortened | Paste the block by hand (A6) |
-| CP2 | Read Claude's answer to the first message | It names the scope, the public and private rules and the next step without help | It asks for something the sheet or repo already says | Fix the sheet or the template |
+| CP2 | Read the [pickup check](#pickup-check) in Claude's answer to the first message | Every row says Yes | It asks for something the sheet or repo already says | Fix the sheet or the template |
 | CP3 | After B2, open the repo on the **GitHub website** | Marked **Private**, with a README on `main` | Public, or no `main` | Fix it in the repo's **Settings** before anything else goes in |
 | CP4 | Run the B2 command a second time | Every line says `[exists]` | Something is created again | Stop and report it |
 | CP5 | After B3, ask the project to read the new repo's README | It quotes the README | "Unable to access your repository" | Recovery in A4 |
 
 ## Doing several
 
-Pilot **one** end to end, fix this page and the template, then run the rest one step at a time: all the setup sheets in one PR, then all the projects ([Pilot and Production Runs](../pilot-and-production-runs.md)).
+Pilot **one of each type** end to end, fix this page and the template, bring the pilot's sheet up to date, then run the rest of that type one step at a time: all the setup sheets in one PR, then all the projects ([Pilot and Production Runs](../pilot-and-production-runs.md)).
 
 ## Pro Tips
 
