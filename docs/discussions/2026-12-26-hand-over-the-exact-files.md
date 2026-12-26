@@ -37,7 +37,7 @@ The Starter handheld build sheet sent club members to a designer's page with 13 
 
 ## Open questions and parked ideas
 
-- Confirm the case's license on its Printables page before any file goes into `wr4vr-meshcore`.
+- Confirm the case's license on its Printables page before any file goes into `wr4vr-meshcore`. Done 2026-12-26: CC BY-NC-SA 4.0.
 - Existing documents that send readers to pick from a longer list are fixed when they are next edited.
 
 ## What it produced
@@ -46,6 +46,7 @@ The Starter handheld build sheet sent club members to a designer's page with 13 
 
 ## Related records
 
+- [Ready-to-print case files for the club](https://github.com/AdventureOutdoorsProductions/wr4vr-meshcore/blob/main/docs/discussions/2026-12-26-ready-to-print-case-files.md): the rest of this discussion, with its transcript ([PR 10](https://github.com/AdventureOutdoorsProductions/wr4vr-meshcore/pull/10))
 - [Heltec V4 Starter build sheet](https://github.com/AdventureOutdoorsProductions/wr4vr-meshcore/blob/main/docs/discussions/2026-12-23-heltec-v4-starter-build-sheet.md)
 - The wrong-front mix-up (private): [Form for changing an existing part](https://github.com/AdventureOutdoorsProductions/fabrication/blob/main/docs/discussions/2026-12-23-form-for-changing-an-existing-part.md)
 
