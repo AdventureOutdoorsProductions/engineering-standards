@@ -6,7 +6,7 @@
 | Last updated | 2026-12-27 |
 | Repo and part path | engineering-standards/hub.md |
 | Status | Open |
-| PRs | PRLINK, [imagination-forge 5](https://github.com/AdventureOutdoorsProductions/imagination-forge/pull/5) |
+| PRs | [31](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/31), [imagination-forge 5](https://github.com/AdventureOutdoorsProductions/imagination-forge/pull/5) |
 | Thread | Start a forge-wide hardware inventory |
 
 ## What started it
