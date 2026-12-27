@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Started | 2026-12-26 |
-| Last updated | 2026-12-26 |
+| Last updated | 2026-12-27 |
 | Repo and part path | engineering-standards/ |
 | Status | Open |
 | PRs | [26](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/26), [27](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/27) |
@@ -45,6 +45,8 @@ Proposed, for Chris to approve: a Claude project per capability up front, a repo
 **Later the same day**, after PR 26 merged: Chris asked whether the kit has project types. It gave every bench the same template, but named no types. PR 27 proposes two, Forge Bench and Program, with one versioned core block shared by both and a pickup check that shows the core arrived.
 
 **First pilot, 2026-12-26:** Part A worked. The new Forge Bench project loaded its instructions from its sheet and saved its day-one notes, and the front desk could read it. Two things were unclear to Chris: which thing a question meant, and whether he had to start something inside the project before typing. Both are fixed in the procedure and the first message.
+
+**First Program, 2026-12-27:** preparing the first Program that needs its repository from day one showed that the steps assumed the Claude project already exists. The repository-first order is now written down: the thread that prepared the sheet opens the starter pull request, and Chris merges it before the project is created. This is from reading the steps through, not from a run.
 
 ## Open questions and parked ideas
 
