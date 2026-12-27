@@ -4,8 +4,8 @@
 
 | | |
 |---|---|
-| Status | Draft v0.6 |
-| Last reviewed | 2026-12-13 |
+| Status | Draft v0.7 |
+| Last reviewed | 2026-12-17 |
 | Applies to | Every AOP project, repository and AI-agent session |
 
 Thirteen principles. Every other standard in this repository applies one of them.
@@ -104,9 +104,13 @@ See [Cheat Sheets](cheat-sheets.md) and the [cheat sheet template](templates/che
 - **Scale the pilots to the stakes.** The more items in the run, and the more quality, cost or time that could be lost, the more end-to-end refinement pilots may be warranted before the production run.
 - **Don't commit the batch's materials before the pilot proves the process.** Don't cut all the heat-shrink, print all the labels or cut all the stock until a pilot has shown the steps, sizes and order are right.
 - **Then run production batched by step.** Do the same step for every item, then move the whole batch to the next step. That gives flow and no context switching.
+- **Compare total cost before choosing a method.** Don't drop a pricier method just because a cheaper way exists. Quickly estimate time per item times the count, plus quality and performance, for each option before deciding.
+- **When the pilot can't match the install, have a backup or two ready.** Pick the best method you can pilot, and plan 1 or 2 backups. When timing, rentals or labor are involved, have the backups bought and on hand (ideally from a store that takes returns). As soon as the install has something set up to test on, quickly test the primary and the backup there, and decide fast whether to pivot.
 - **Receiving QC is its own process.** Checking incoming parts is separate from production processing, and is done separately when it is warranted.
 
 Example: preparing 20 DS18B20 probes. Pilot one probe through shrink, print its label from the list, label it by matching length, and register its ROM ID. Tune, then do the shrink step for all 20, then labels for all 20, and so on.
+
+Example of the backup rule: the climate battery lateral joint (2026-12-16) passed a small bench pilot, then failed in the pit under real pipe tension. Universal adapters, rejected earlier on price, took about 2 minutes per joint against 30 to 40.
 
 See [Pilot and Production Runs](pilot-and-production-runs.md).
 
