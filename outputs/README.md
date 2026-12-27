@@ -14,7 +14,7 @@ GitHub search covers the `main` branch, so a file shows up once its PR is merged
 
 | Year | Page | Outputs |
 |---|---|---|
-| 2026 | [2026.md](2026.md) | 11 |
+| 2026 | [2026.md](2026.md) | 16 |
 
 ## Adding a row
 
