@@ -41,6 +41,7 @@ Then, if you are about to make something: the [output index](outputs/README.md) 
 |---|---|
 | Zigbee devices (XIAO ESP32-C5) | [zigbee-devices folders](https://github.com/AdventureOutdoorsProductions/zigbee-devices) (one folder per device) |
 | ESPHome nodes (ESP32-WROOM) | [esphome-devices projects](https://github.com/AdventureOutdoorsProductions/esphome-devices/tree/main/projects) |
+| Shared hardware, by spec | [imagination-forge/inventory](https://github.com/AdventureOutdoorsProductions/imagination-forge/blob/main/inventory/README.md) (private) |
 | Greenhouse systems | [greenhouse README](https://github.com/AdventureOutdoorsProductions/greenhouse#major-systems) |
 | Fabrication: remixes | [fabrication/remixes](https://github.com/AdventureOutdoorsProductions/fabrication/tree/main/remixes) |
 | Fabrication: machine profiles | [fabrication/profiles](https://github.com/AdventureOutdoorsProductions/fabrication/tree/main/profiles) |
