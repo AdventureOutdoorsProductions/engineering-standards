@@ -112,3 +112,7 @@ The proposal that started this was made in the climate battery thread (its full 
 **Chris**, 2026-12-13 17:15 ET (climate battery thread)
 
 > ahhhhh, the dark grey was already there, you are saying that dark part is a beam.  GOTCHA.  Had your extension request been 18" or 2 feet, it wouldn't have matched up perfectly with the dark grey 1 foot, which added to the confusion, since it matched up perfectly, and in trying to understand I assumed incorreclty.  We will fix these kind of things with establishing the language standard.  This is something I do on all of my projects at work, because it always pays off to have everyone on the same foot when talking about a system (troubleshooting, implementing, scaling, changing, etc).  I use the "community" (aka the people/stakeholders of that project and/or system) to establish what the agreed version of definitions are, acronyms, etc.  ALWAYS pays off in dividends, so we will do it here as well.  The AOP Way
+
+**Chris**, 2026-12-13 17:19 ET (climate battery thread)
+
+> ok, will do.  btw,  "board line" is good to start with, I don't want to spend time on language right now, so it might change when we work on that stuff.  But I agree, I do like to know where the "board lines" are, since they represent the edges of the concrete, that will be there after you remove the form boards...
