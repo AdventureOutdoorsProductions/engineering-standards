@@ -6,7 +6,7 @@
 | Last updated | 2026-12-28 |
 | Repo and part path | engineering-standards/ |
 | Status | Open |
-| PRs | [26](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/26), [27](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/27), [32](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/32) |
+| PRs | [26](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/26), [27](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/27), [32](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/32), [35](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/35) |
 | Thread | Automate setting up new AOP projects |
 
 Summary only. The transcript is mostly about private work, so it is in the private repo's record (rule 5 of [Knowledge Preservation](../../knowledge-preservation.md)).
