@@ -18,7 +18,7 @@ Add a row in the same PR as each new cheat sheet or preflight.
 
 | Capability | Cheat sheet | Repo | Last verified |
 |---|---|---|---|
-| *None yet* | | | |
+| Shop button switches (Home Assistant) | [Shop buttons](https://github.com/AdventureOutdoorsProductions/ha-config/blob/main/cheat-sheets/shop-buttons.md) | `ha-config` | 2026-12-28 (read from the server, buttons not yet pressed) |
 
 ## Processes and procedures
 
