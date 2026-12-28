@@ -4,11 +4,11 @@
 
 | | |
 |---|---|
-| Status | Draft v0.7 |
-| Last reviewed | 2026-12-17 |
+| Status | Draft v0.8 |
+| Last reviewed | 2026-12-28 |
 | Applies to | Every AOP project, repository and AI-agent session |
 
-Thirteen principles. Every other standard in this repository applies one of them.
+Fourteen principles. Every other standard in this repository applies one of them.
 
 ## 1. A light lifecycle, scaled to the project
 
@@ -128,6 +128,23 @@ Why, in Chris's words (2026-12-13): it "always pays off to have everyone on the 
 Example: a form change is always said as board, direction, distance and on-site reference ("Move the S form board 1'-0" south, measured from the pit's S string line"), with a plan showing before (dashed) and after (solid).
 
 See [Approved Languages](approved-languages.md) and the [language index](languages/README.md).
+
+## 14. Easy to find, safe to change
+
+> Make it easy to find and safe to change. Build in flexibility only where change is expensive.
+
+Tools, requirements and goals change, so nothing should lock us into one way. But Claude makes most changes cheap, so flexibility built in "just in case" often costs more than making the change later. What stays expensive is **finding** every place to change and **proving** nothing broke. Four habits cover most of it:
+
+1. **Name the job, not the tool.** Procedures name the role, such as "the everyday assistant", and one table says which tool fills it today.
+2. **Say it once.** Everything else links to that one place.
+3. **Record what's connected.** Each tool gets a short entry: what we use it for, what touches it, and how we'd leave. That is the list of things to change.
+4. **Keep what we own in open formats,** such as Markdown, YAML and STEP, so the work outlives any tool.
+
+**Design flexibility in up front where a choice is hard to undo:** concrete, buried conduit, purchased hardware, wiring, and data locked in someone's cloud. Running spare conduit is worth it. Building a layer to support three assistants when we use one isn't.
+
+This makes change easier; it isn't a reason to change. Principle 9 still asks for a stated need. Existing docs and tools pick up the habits the next time they change.
+
+First example: which Claude does which work, and how to move a role to another tool, in [AI Sessions and Handover](ai-sessions-and-handover.md) rules 5 and 6.
 
 [idea-brief]: https://github.com/AdventureOutdoorsProductions/.github/blob/main/templates/idea-brief.md
 [test-plan]: https://github.com/AdventureOutdoorsProductions/.github/blob/main/templates/test-plan.md
