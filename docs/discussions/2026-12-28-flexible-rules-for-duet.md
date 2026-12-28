@@ -6,7 +6,7 @@
 | Last updated | 2026-12-28 |
 | Repo and part path | engineering-standards/ai-sessions-and-handover.md |
 | Status | Open |
-| PRs | PRLINK |
+| PRs | [34](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/34) |
 | Thread | Set flexible rules for using Duet |
 
 ## What started it
