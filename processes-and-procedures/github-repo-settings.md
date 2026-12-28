@@ -3,13 +3,13 @@
 | | |
 |---|---|
 | Status | Draft v0.1 |
-| Last reviewed | 2026-12-07 |
+| Last reviewed | 2026-12-28 |
 | Who | Chris (org owner). Claude cannot change these settings. |
 | Standard | [CI and repository security](../ci-and-repo-security.md) |
 
 Every step happens on the **GitHub website** (github.com), signed in as the org owner. Do one step, check the result, then go to the next. GitHub moves buttons now and then; if a name below does not match, look for the closest match on the same page.
 
-All nine org repos, checked 2026-12-07. Use this table to know which parts apply to each repo.
+Org repos, checked 2026-12-07. `ha-config` was added 2026-12-28. Use this table to know which parts apply to each repo.
 
 | Repo | Visibility | Part B3: secret scanning | Part C: ruleset on `main` | Part C5: checks to require |
 |---|---|---|---|---|
@@ -22,6 +22,7 @@ All nine org repos, checked 2026-12-07. Use this table to know which parts apply
 | meshcore | Private | Not available; no CI scan yet | Create it; not enforced on Free | None (no CI yet) |
 | ham-shack | Private | Not available; no CI scan yet | Create it; not enforced on Free | None (no CI yet) |
 | aop-ai | Private | Not available; no CI scan yet | Create it; not enforced on Free | None (no CI yet) |
+| ha-config | Private | Not available; CI scan instead | Create it; not enforced on Free | `trufflehog` |
 
 Parts A, B2 (Dependabot) and D apply to every repo. For a repo with "None" in the last column, skip step C5.
 
