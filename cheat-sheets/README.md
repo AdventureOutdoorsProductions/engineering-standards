@@ -36,7 +36,7 @@ Add a row in the same PR as each new cheat sheet or preflight.
 
 | Process | Preflight | Safety-critical | Last verified |
 |---|---|---|---|
-| Set up a new project | [Preflight](../processes-and-procedures/new-project-setup.md#preflight) | No | 2026-12-26 (Part A only) |
+| Set up a new project | [Preflight](../processes-and-procedures/new-project-setup.md#preflight) | No | 2026-12-28 (B3 to B6 not yet run) |
 
 ## Planned
 
