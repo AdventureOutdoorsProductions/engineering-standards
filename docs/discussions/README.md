@@ -6,7 +6,7 @@ Newest first.
 
 | Date | Discussion | Part path | Status | Produced |
 |---|---|---|---|---|
-| 2026-12-28 | [Flexible rules for using Duet](2026-12-28-flexible-rules-for-duet.md) | `/` | Open | AI Sessions and Handover v0.2 rules 5 and 6, roles table, settings table, Working Agreement v0.3 |
+| 2026-12-28 | [Flexible rules for using Duet](2026-12-28-flexible-rules-for-duet.md) | `/` | Open | AI Sessions and Handover v0.2 rules 5 and 6, AOP Way principle 14, Working Agreement v0.3 |
 | 2026-12-27 | [A forge-wide hardware inventory](2026-12-27-forge-wide-hardware-inventory.md) | `/` | Open | AOP Hub row |
 | 2026-12-26 | [Hand over the exact files](2026-12-26-hand-over-the-exact-files.md) | `/` | Open | Documentation v0.2 rule 2, Design and Output Files v0.3 rule 6, Build Sheets v0.2 |
 | 2026-12-26 | [Automate setting up new projects](2026-12-26-automate-new-project-setup.md) | `/` | Open | Project Organization rule 8, new project procedure, `New-AopRepo.ps1`, setup sheet and Forge Bench templates, project types |

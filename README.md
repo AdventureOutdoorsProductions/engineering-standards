@@ -11,7 +11,7 @@ The goal is not bureaucracy, but consistency. Standards help projects remain und
 ## Start here
 
 - **[AOP Hub](hub.md)**: the list of lists. Bookmark this one.
-- **[The AOP Way](the-aop-way.md)**: the thirteen guiding principles (draft)
+- **[The AOP Way](the-aop-way.md)**: the fourteen guiding principles (draft)
 - **[Working Agreement](working-agreement.md)**: how Chris and Claude work together (draft)
 - **[Decision records](decisions/README.md)**: ADRs for org-wide decisions
 - **[Cheat sheet index](cheat-sheets/README.md)**: every AOP cheat sheet, with search
@@ -61,6 +61,7 @@ Procedures: [XIAO ESP32-C5 Zigbee Workflow](processes-and-procedures/XIAO-ESP32C
 - A preflight before every repeatable process
 - A cheat sheet for every capability
 - An approved language for every capability
+- Easy to find, safe to change
 
 How these become day-to-day practice: [The AOP Way](the-aop-way.md).
 

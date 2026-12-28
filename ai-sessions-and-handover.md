@@ -84,18 +84,18 @@ Repo-specific parts change with the repo's own PRs, any time.
 - Claude suggests the hand-off and sends it once Chris says yes.
 - An idea the everyday assistant catches goes to the project it belongs to, or to the [front desk](project-organization.md#8-a-place-for-every-capability-a-repository-when-it-has-files) if that isn't obvious.
 
-**Keeping it easy to change**
+**Keeping it easy to change** ([The AOP Way](the-aop-way.md) principle 14)
 
 - The [roles table](#roles-and-todays-tools) below is the only place that says which tool fills which role. Other docs name the role and link here.
 - A doc names a tool only when a step or setting needs it, for example "in the Claude desktop app, click ...".
-- Nothing more is built in advance. Claude can search every repo and update what it finds, so the only thing worth recording ahead of time is what a search can't see: the [settings outside the repos](#settings-outside-the-repos).
+- Nothing more is built in advance. Claude can search every repo and update what it finds, so the only thing worth recording ahead of time is what a search can't see: [what's connected](#whats-connected).
 
 ### 6. Moving a role to another tool
 
 Use this to replace a tool, or to fold a role into another one (for example, everything back into the project workspace).
 
 1. **Say why.** Chris names the problem with the current tool, or what the new one does better ([The AOP Way](the-aop-way.md) principle 9), and approves the move.
-2. **Find everything.** Claude searches all AOP repos for the old tool's name, adds the settings table below, and shows Chris one list: what Claude will change, and what only Chris can change.
+2. **Find everything.** Claude searches all AOP repos for the old tool's name, adds the tool's [What's connected](#whats-connected) entry, and shows Chris one list: what Claude will change, and what only Chris can change.
 3. **Pilot.** Do one real job in the new tool and compare the result with the old one. Keep the old tool running until it passes.
 4. **Switch.** Claude updates the roles table and every working doc on the list, in PRs. Chris gets his settings changes one at a time.
 5. **Check.** Search again. The old name should appear only in history: discussion records, decision records and lessons learned are never rewritten.
@@ -112,15 +112,15 @@ Last checked 2026-12-28.
 | Code session | Claude Code (VS Code, terminal, cloud) | The repo's `CLAUDE.md`, and `CLAUDE.md` files in parent folders | Nothing more. Paste a handover block if the work started elsewhere. |
 | None: any other Claude app or chat | Not applicable | Nothing about AOP | Paste a handover block as the first message. |
 
-## Settings outside the repos
+## What's connected
 
-What a search of the repos can't find. Add a row when a tool is set up in a way that would have to be undone or repeated elsewhere. Name the setting only, never a private value.
+One short entry per tool ([The AOP Way](the-aop-way.md) principle 14, habit 3). Record what a search of the repos can't find. Name the setting only, never a private value.
 
-| Tool | Setting | Where |
-|---|---|---|
-| Claude Duet | Which projects it can read | Each project: gear > **General** > **Let Claude access this project from elsewhere** ([step A7](processes-and-procedures/new-project-setup.md#part-a-create-the-claude-project)). The switch also covers Chris's other projects, so don't turn it off just to remove Duet. |
-| Claude Duet | Connected apps, standing rules, scheduled tasks | Claude Duet's own settings. Not listed here yet: check them at step 2 of a move. |
-| Claude projects | Project instructions and project memory | Each project: gear > **General**, and by asking Claude in that project |
+| Tool | What we use it for | What touches it | How we'd leave |
+|---|---|---|---|
+| Claude Duet | Everyday assistant | Its own connected apps, standing rules and scheduled tasks (not listed here yet). Each project's **Let Claude access this project from elsewhere** setting ([step A7](processes-and-procedures/new-project-setup.md#part-a-create-the-claude-project)). | Move its reminders and scheduled tasks, then turn it off. Leave the project setting alone: it also covers Chris's other projects. |
+| Claude projects | Project workspace | Each project's instructions, memory and coordinator settings | The setup sheets and standards are Markdown in the repos. Save anything held only in project memory to a repo first. |
+| Claude Code | Code session | Each repo's `CLAUDE.md`, and any gitignored `CLAUDE.local.md` on Chris's computer | The files are plain Markdown. Point the new tool at them. |
 
 ## Checkpoints
 
@@ -134,5 +134,5 @@ What a search of the repos can't find. Add a row when a tool is set up in a way 
 ## Adoption
 
 - 2026-12-12: v0.1 drafted, with the [CLAUDE.md template](templates/claude-md-template.md) (`AOP core v1`), the [handover template](templates/handover-template.md), and a pilot `CLAUDE.md` in this repo. Rollout to the other repos follows once Chris approves the pilot.
-- 2026-12-28: v0.2 adds rules 5 and 6, the roles table and the settings table ([discussion record](docs/discussions/2026-12-28-flexible-rules-for-duet.md)). The AOP core blocks don't change: they already send every session to the Working Agreement, which links here.
+- 2026-12-28: v0.2 adds rules 5 and 6, the roles table and the What's connected table, as the first example of AOP Way principle 14 ([discussion record](docs/discussions/2026-12-28-flexible-rules-for-duet.md)). The AOP core blocks don't change: they already send every session to the Working Agreement, which links here.
 - Open questions for the deeper discussion Chris asked for are in the [discussion record](docs/discussions/2026-12-12-keep-every-claude-on-the-aop-way.md).
