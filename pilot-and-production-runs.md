@@ -2,8 +2,8 @@
 
 | | |
 |---|---|
-| Status | Draft v0.1 |
-| Last reviewed | 2026-12-12 |
+| Status | Draft v0.2 |
+| Last reviewed | 2026-12-17 |
 | Applies to | Every process done to more than one item: probe and cable prep, board flashing and registering, printing, cutting, machining, labeling, assembly, installs |
 | Works with | [Preflights](preflights.md), [Build sheets](build-sheets.md), [Lessons learned](lessons-learned.md), [Cheat sheets](cheat-sheets.md) |
 
@@ -76,6 +76,34 @@ The process document (build sheet, procedure or README) records its pilots so th
 - In **Pro Tips**, what the pilot taught, one or two lines each.
 - If a pilot exposed a gap that would have cost time, material or a tool across the batch, also write a [lessons-learned](lessons-learned.md) entry.
 
+### 8. Compare total cost before choosing a method
+
+Don't drop a method just because it costs more and a cheaper way exists. In Chris's words (2026-12-17, typos fixed):
+
+> dont just discount a method or solution, just because it is pricy and I "can" do it another way much cheaper. but do a quick estimation of time at task and quality/performance of results with both methods before deciding.
+
+For each option, quickly estimate:
+
+- **Time:** time per item times the number of items, plus any extra day of rentals, machines or helpers it could cost.
+- **Quality and performance:** how well the result works, and how sure we are it will work in the real install.
+- **Price:** parts and materials.
+
+Pick on the total, not on the price of the parts alone.
+
+### 9. When the pilot can't match the install, have a backup or two ready
+
+Sometimes a pilot can't be run the way the item will really be installed: the parts are too expensive to tie up, or the real conditions (tension, fit-up at final spacing, weather, depth) only exist on site. Then a passing pilot proves less than it seems. In Chris's words (2026-12-17, typos fixed):
+
+> if we cant pre validate a process to its entirety like what will be installed, then we need a backup or two. And if timing and rentals/labor are involved, I would say to even have the backups bought and on hand, and be ready to shift to the backup option.
+
+1. **Say what the pilot can't match.** Write down where the pilot differs from the real install.
+2. **Pick the best method you can pilot,** and pilot it as far as you can.
+3. **Plan 1 or 2 backup methods.** Compare them the same way (rule 8).
+4. **When timing, rentals or labor are involved, have the backups bought and on hand.** Buy them where unused parts can be returned.
+5. **Test early, decide fast.** As soon as the install has something set up to test on, quickly test the primary method and the planned backup there. If the primary doesn't work, make a quick decision on whether to pivot to the backup.
+
+Record the backup in the process document: a preflight check that it is on hand (the [build sheet template](templates/build-sheet-template.md) row 5), and what the on-site test showed in **Pro Tips**.
+
 ## Examples
 
 ### Preparing 20 DS18B20 probes (climate battery, 2026-12-12)
@@ -87,12 +115,24 @@ The process: shrink, print labels from the list, label by matching length, then 
 3. **Production run, by step:** shrink all 20, then print all labels, then label all 20 by matching length, then register all 20 ROM IDs.
 4. **Receiving QC** of the probes (do they all read, is each the length it says), when warranted, is done separately and is not part of this run.
 
+### Climate battery lateral joints (2026-12-16)
+
+The method: press-fit each 4" lateral into a hole in the 8" header, plus screws.
+
+1. **Pilot:** the joint passed a small bench pilot (greenhouse PR 39).
+2. **What the pilot couldn't match:** the 8" pipe is about $200 a stick, so the pilot couldn't set two headers at their final spacing. In the pit, the cold 4" pipe was under real tension between the two placed headers, and the press-fit didn't hold. The conclusions from the small pilot were false for the real install.
+3. **Recovery:** universal adapters (NDS H1241, about $10 each, $400 in all) had been ruled out on price. Chris drove to 4 stores at night to buy them and fitted them late into the night. They took about 2 minutes per lateral, against 30 to 40 minutes for the press-fit, and saved an extra day of excavator and labor.
+4. **What rules 8 and 9 would have changed:** comparing total time would have favored the adapters; failing that, having them on hand as the planned backup and testing one joint as soon as the first headers were placed would have made the pivot a quick decision on site, not a night drive.
+
 ## Checklist for a run of more than one item
 
 - [ ] Receiving QC done separately, if warranted
+- [ ] Methods compared on total cost: time per item times count, quality and performance, price
+- [ ] If the pilot can't match the install: what differs is written down, 1 or 2 backups planned, and bought and on hand when timing, rentals or labor are involved
 - [ ] Materials prepared for one item only
 - [ ] Pilot: one item through every step, end to end
 - [ ] Process updated from the pilot
 - [ ] Another pilot run if the tuning was significant (repeat as the stakes warrant)
+- [ ] If the pilot couldn't match the install: primary and backup tested quickly at the first setup, pivot decided
 - [ ] Production run, batched by step, checking the batch at the end of each step
 - [ ] Process document, Pro Tips and preflight updated with what the run taught

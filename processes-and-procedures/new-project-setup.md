@@ -2,8 +2,8 @@
 
 | | |
 |---|---|
-| Status | Draft v0.2. Part A piloted once (Forge Bench, 2026-12-26). Part B not yet run. |
-| Last reviewed | 2026-12-26 |
+| Status | Draft v0.3. Part A piloted once (Forge Bench, 2026-12-26). Part B not yet run. |
+| Last reviewed | 2026-12-27 |
 | Applies to | Giving a capability or a long-lived system its own Claude project and, once it has files to keep, its own repository |
 | Standards | [Project Organization](../project-organization.md) rules 1 and 8, [Design and Output Files](../output-files.md) rule 1, [AI Sessions and Handover](../ai-sessions-and-handover.md) |
 
@@ -11,6 +11,8 @@ Two parts, done at different times:
 
 - **Part A, the Claude project.** Done up front, so an idea has a place to land. About two minutes by hand.
 - **Part B, the repository.** Done when there is a first file to keep. One script, then a pull request from Claude.
+
+A Program often needs its own repository from the start. Then the order changes: see [When the repository comes first](#when-the-repository-comes-first).
 
 | Piece | Who or what makes it | When |
 |---|---|---|
@@ -34,9 +36,9 @@ Every project has a **type**, so projects of one type are all set up the same wa
 | Name | `<Capability> Forge Bench` | The effort's own name |
 | Starting repos | `engineering-standards` and the private repo that holds the bench pages | `engineering-standards` and the effort's own repos |
 | Starting documents | A bench page from the [Forge Bench template](../templates/forge-bench-template.md) and a row in the capability list | An idea brief that Chris has approved, or a [handover](../templates/handover-template.md) when the work moves from another project |
-| Where files go | `benches/<bench>/` beside the bench page, until the first file with no home there. Then its own repo (Part B) | Its own repos from the start (Part B first, if they don't exist) |
+| Where files go | `benches/<bench>/` beside the bench page, until the first file with no home there. Then its own repo (Part B) | Its own repos from the start. If one doesn't exist yet, [the repository comes first](#when-the-repository-comes-first) |
 | Front desk access (step A7) | **On**, unless the setup sheet says Off with a reason | **Off**, unless the setup sheet says On |
-| Setup sheet | Beside the bench pages | `docs/handover/` in the effort's main private repo |
+| Setup sheet | Beside the bench pages | `docs/handover/` in the effort's main private repo. If that doesn't exist yet, `docs/handover/` in the private repo closest to the work |
 | Example | Any bench in the capability list | WR4VR MeshCore |
 
 **The same for every type:** the `AOP PROJECT CORE` block in the [setup sheet template](../templates/claude-project-template.md), which links the project to the AOP Way, the standards, the PR rules and how Chris works. It is copied word for word and carries a version, like the core block in `CLAUDE.md`.
@@ -67,7 +69,7 @@ Confirms the names are settled and the script can only touch the right account, 
 
 | | |
 |---|---|
-| When to run | Checks 1 to 3 before Part A. All of them before Part B. |
+| When to run | Checks 1 to 3 before Part A. All of them before Part B, so all of them at the start when the repository comes first. |
 | Time | About 3 minutes |
 | Safety-critical | No |
 | Last verified | 2026-12-26, Part A for the first Forge Bench project. Part B: none yet. |
@@ -87,6 +89,20 @@ Look, don't touch: a check observes and changes nothing. Do not start until ever
 **Recovery:** a Claude project made by mistake can be archived in its **Project settings > Advanced**. A script run that stops partway is safe to run again: it skips what exists. The script never deletes anything. Deleting a repository is Chris's decision, on the GitHub website.
 
 **After the run:** if this preflight missed something or said something wrong, fix it in the next PR and update **Last verified**.
+
+## When the repository comes first
+
+For a project, usually a Program, that needs a repository of its own from day one. The steps are the same; only the order and who does two of them change. "The preparing thread" is the thread that wrote the setup sheet.
+
+| Order | Step | What is different |
+|---|---|---|
+| 1 | B1 and B2 | Nothing |
+| 2 | B4 | The preparing thread opens the starter pull request, because the new project doesn't exist yet. Chris first adds the new repository to that thread's project, as in B3. |
+| 3 | Chris merges the starter pull request | Wait for this. The [pickup check](#pickup-check) reads the new repository's `CLAUDE.md`, which arrives with it. |
+| 4 | B5 | Nothing |
+| 5 | A1 to A8 | A4 adds the new repository with the others, so B3 is not needed for the new project. |
+
+The setup sheet stays where it was written. The new repository's starter `README.md` links to it.
 
 ## Part A. Create the Claude project
 
@@ -115,7 +131,7 @@ Claude gives these to Chris one at a time, with the values from the setup sheet 
 
 ## Part B. Create the repository
 
-Start when there is a first file to keep. Until then the project works in the repositories it already has.
+Start when there is a first file to keep. Until then the project works in the repositories it already has. If the project itself doesn't exist yet, follow [When the repository comes first](#when-the-repository-comes-first).
 
 **B1. Preview.** In **PowerShell**, in this repo's folder, run the command below with the sheet's values. `-WhatIf` runs every check and creates nothing.
 
@@ -141,7 +157,7 @@ Start when there is a first file to keep. Until then the project works in the re
 
 Claude also opens a one-line PR here that adds the repo to the table in [GitHub repository settings](github-repo-settings.md).
 
-**B5. Settings.** Chris follows [GitHub repository settings](github-repo-settings.md) for the new repo. The script has already added the labels in step D6.
+**B5. Settings.** Chris follows [GitHub repository settings](github-repo-settings.md) for the new repo. Skip step D6 on that page: the script has already added those labels.
 
 **B6. Drive and DAS folders.** Not yet. Each is made with its first file, at the same path as the repo ([Design and Output Files](../output-files.md) rule 1). For the DAS, run the B2 command again with `-IncludeDasFolder`.
 
@@ -154,7 +170,7 @@ Claude also opens a one-line PR here that adds the repo to the table in [GitHub 
 | CP3 | After A7, ask the front desk what the new project is working on | It answers when access is On, and asks for access when it is Off | The answer doesn't match the sheet | Check the switch in the new project's **Project settings > General**. If the front desk asks for access to an Off project, choose no: **Always allow** turns the switch on |
 | CP4 | After B2, open the repo on the **GitHub website** | Marked **Private**, with a README on `main` | Public, or no `main` | Fix it in the repo's **Settings** before anything else goes in |
 | CP5 | Run the B2 command a second time | Every line says `[exists]` | Something is created again | Stop and report it |
-| CP6 | After B3, ask the project to read the new repo's README | It quotes the README | "Unable to access your repository" | Recovery in A4 |
+| CP6 | After B3 (or A6, when the repository comes first), ask the project to read the new repo's README | It quotes the README | "Unable to access your repository" | Recovery in A4 |
 
 ## Doing several
 

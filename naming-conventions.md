@@ -65,3 +65,23 @@ AI-agent branches may use the agent's own prefix (for example `claude/...`).
 `<role>-<location>`, lowercase kebab-case, letters, digits and hyphens only: `ha-greenhouse`, `nas-shop`, `ai-lab`.
 
 - Never put a person's name, an IP address or a secret in a hostname.
+
+### 7. Physical parts and assemblies (PROPOSED, not yet approved)
+
+> **Status: proposed 2026-12-14, awaiting Chris's review.** Not a rule until this PR is merged. Until then, follow the project's existing marks.
+
+**Name an assembly after the part you will see every day once it is installed**, and write that name on every piece of the assembly.
+
+- The everyday-visible part is the one that stays in sight after the build: for example, the riser that comes out of the ground, not the header buried under it.
+- Each piece keeps its own **part mark** (for example `CB4-HN`) for cut lists and hole tables. Its tape or label also carries the **assembly name** (for example `CB4I`). Then the halves match by name, with no lookup table.
+- Diagrams, cut lists and build cards show the assembly name first: "CB4I assembly: header CB4-HN + riser CB4I".
+- Why (Chris, 2026-12-14): "i would have just used the pipes name that comes out of the ground that I will see every day in the greenhouse and used the same name on both halves. then you jist match up the names, easy". The CB1 header and riser marks (`CB4-HN` + `CB4I`) only made sense with a pairing table.
+
+Example (greenhouse CB1). Chris: "to me the real names of those 4 finished headers are: CB4R CB4I CB2R CB2I". The header part marks are only part names inside them:
+
+| Finished part (assembly) | Pieces inside it | Where it shows |
+|---|---|---|
+| CB4I | header CB4-HN + riser CB4I | CB4 intake riser, NW corner |
+| CB4R | header CB4-HS + riser CB4R | CB4 return riser, SE corner |
+| CB2I | header CB2-HN + riser CB2I | CB2 intake riser, NE corner |
+| CB2R | header CB2-HS + riser CB2R | CB2 return riser, SW corner |

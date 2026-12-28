@@ -9,6 +9,7 @@ Project repos link here; they never copy a language.
 | Capability | Language | Version | Last reviewed |
 |---|---|---|---|
 | Site work and concrete formwork | [Site and formwork](site-and-formwork.md) | Draft v0.1 | 2026-12-13 |
+| Building with corrugated HDPE pipe | [Corrugated pipe build](corrugated-pipe-build.md) | Draft v0.1 | 2026-12-16 |
 | Fitted 3D-printed parts (CAD) | [Fit spec language](https://github.com/AdventureOutdoorsProductions/fabrication/blob/main/docs/fit-spec-language.md) (private, in fabrication) | Draft v0.1 | 2026-12-07 |
 
 ## Planned
