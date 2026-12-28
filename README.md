@@ -42,7 +42,7 @@ Templates (idea brief, decision record, test plan, README, issues, PR) live in t
 - [Pilot and production runs](pilot-and-production-runs.md) (draft): pilot one item end to end, tune, pilot again if needed, then run the batch one step at a time; compare total cost, and keep backups ready when the pilot can't match the install
 - [Cheat sheets](cheat-sheets.md) (draft): a one-page quick reference for every capability
 - [Approved languages](approved-languages.md) (draft): one agreed vocabulary per capability, used in docs, diagrams and conversation; languages in [languages/](languages/README.md)
-- [AI sessions and handover](ai-sessions-and-handover.md) (draft): a `CLAUDE.md` in every repo, decisions merged before other Claudes can know them, and a paste-ready handover block when work moves between Claude surfaces
+- [AI sessions and handover](ai-sessions-and-handover.md) (draft): a `CLAUDE.md` in every repo, decisions merged before other Claudes can know them, and a paste-ready handover block when work moves between Claude surfaces; which Claude role gets which work, today's tool for each, and how to switch tools
 - Project lifecycle management (summarized in [The AOP Way](the-aop-way.md) principle 1)
 
 Procedures: [XIAO ESP32-C5 Zigbee Workflow](processes-and-procedures/XIAO-ESP32C5-Zigbee-Workflow.md), [GitHub repository settings](processes-and-procedures/github-repo-settings.md) (owner-only steps), [Set up a new project](processes-and-procedures/new-project-setup.md)
