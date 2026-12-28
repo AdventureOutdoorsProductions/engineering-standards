@@ -6,7 +6,7 @@
 | Last updated | 2026-12-28 |
 | Repo and part path | engineering-standards/processes-and-procedures/ |
 | Status | Open |
-| PRs | PRLINK |
+| PRs | [36](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/36) |
 | Thread | Move Home Assistant into its own project |
 
 Summary only. The full record, with its transcript, is in a private repo: see Related records.
