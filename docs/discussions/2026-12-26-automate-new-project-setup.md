@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Started | 2026-12-26 |
-| Last updated | 2026-12-27 |
+| Last updated | 2026-12-28 |
 | Repo and part path | engineering-standards/ |
 | Status | Open |
 | PRs | [26](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/26), [27](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/27), [32](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/32) |
@@ -48,6 +48,8 @@ Proposed, for Chris to approve: a Claude project per capability up front, a repo
 
 **First Program, 2026-12-27:** preparing the first Program that needs its repository from day one showed that the steps assumed the Claude project already exists. The repository-first order is now written down: the thread that prepared the sheet opens the starter pull request, and Chris merges it before the project is created. This is from reading the steps through, not from a run.
 
+**First script run, 2026-12-28:** Chris ran the script on Windows PowerShell 5.1 for the first Program. The preview created nothing, and the real run made the private repository and both labels. The page had missed two things: this repo wasn't on the PC yet, and Windows blocks scripts by default. Both are now preflight checks. Allowing scripts for one window replaced the earlier advice to change the setting for good, because it leaves nothing behind on the PC.
+
 ## Open questions and parked ideas
 
 - The first pilot's sheet was written before the core block. It is brought in line after the pilot, together with what the pilot teaches.
@@ -55,7 +57,7 @@ Proposed, for Chris to approve: a Claude project per capability up front, a repo
 - A product that combines several benches may need a third type.
 
 - Can Claude now create private repositories in the org itself? Its current tools say so, but it was not tried, because nothing was to be created yet. If it works in the pilot, the script becomes the fallback.
-- The script has not run on Windows or against the real GitHub. The pilot does that.
+- The script's DAS folder option has not run on Windows yet. It waits for the first file that belongs on the DAS.
 
 ## What it produced
 
