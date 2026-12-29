@@ -28,7 +28,7 @@ A button change in the shop made the day-old button wall card wrong, and Claude 
 | One central list of every printed item | Dropped | Every reprint would need a second PR in another repo, and the list would fall behind |
 | A list next to each source, found with a search | Proposed | Whoever changes the source sees the list right then |
 | Put the rule only in each project's instructions | Dropped | Every project would need its own copy. The Home Assistant project gets a short version as well |
-| A version and date stamp at the bottom of larger printed items, not on small labels | Proposed | Chris's idea. The wall card already had one |
+| A version and date stamp at the bottom of every printout 6 inches or larger, not on small labels | Proposed | Chris's idea. The wall card already had one |
 | Block the change until the new copy is up | Dropped | A small label would hold up a working fix. The row stays "Reprint due" instead, and unsafe copies come down first |
 | A line in the org's PR template | Parked | It changes every repo, so it waits for the pilot |
 | Change the AOP core block in every `CLAUDE.md` | Dropped | The core already sends every session to the Working Agreement, whose definition of done now has the check |
@@ -84,3 +84,11 @@ None yet.
 > You called it, Chris: the button wall card v0.3.0 already has the version and date at the bottom of the full map and on each of the six cut-out cards. I checked the PDF.
 >
 > [PR 40](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/40) now makes that stamp a rule for every larger printed item, with small labels exempt. It's still ready for you to merge.
+
+**Chris**, 2026-12-29 15:04 ET, comment on PR 40
+
+> before I merge this, please add (if not already in the standard) to add the date and version to the bottom of the larger prints like 8.5x11 and printouts of any kind 6inch or larger
+
+**Claude**, 2026-12-29 15:05 ET
+
+> Added, and [PR 40](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/40) is ready to merge: every printout 6 inches or larger on its longest side, including every 8.5 x 11 sheet, must have the version and date at the bottom. Smaller cards get them when there's room, and small labels don't need them.

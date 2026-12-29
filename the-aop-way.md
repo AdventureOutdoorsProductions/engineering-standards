@@ -152,7 +152,7 @@ First example: which Claude does which work, and how to move a role to another t
 
 - Wall cards, checklists, labels, plaques, laminated sheets and published files are each listed next to the document they came from, with where they are and which version is there.
 - Every change asks: is this printed or posted anywhere? If it is, Claude updates the printable file and reminds Chris what to print, where it goes and which old copy to take down.
-- Larger printed items carry a version and date stamp at the bottom. Small labels don't need one.
+- Every printout 6 inches or larger, including 8.5 x 11 sheets, carries its version and date at the bottom. Small labels don't need them.
 - The change isn't finished until the new copy is up. A copy that could now hurt someone or ruin work comes down first.
 
 Example: on 2026-12-29 button 4 at two shop doors became All Off. That made the previous day's wall card wrong, so the change came with a new card and a reminder to print it.

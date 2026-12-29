@@ -41,8 +41,8 @@ Claude can only remind Chris about copies that are written down. The list sits w
 
 - When Claude makes something meant to be printed, posted or published, it adds the section in the same PR. Until something is up, the section says `None yet.`
 - When Chris says something is up, Claude adds its row. "I hung the button card by the front door" is enough.
-- **Version and date stamp at the bottom.** Every larger printed item, such as a wall card, checklist, plaque or laminated sheet, has one, for example `Version 0.3.0, 2026-12-29`. If a page is cut into several cards, each card has its own. Add a QR code or short link to the source where there is room. Then anyone standing in front of it can check whether it is current.
-- **Small labels** don't need a stamp. Their row in the list does the job.
+- **Version and date stamp at the bottom.** Every printout of any kind that is **6 inches or larger on its longest side**, including every 8.5 x 11 sheet, has one, for example `Version 0.3.0, 2026-12-29`. If a page is cut into several cards, each card has its own. Add a QR code or short link to the source where there is room. Then anyone standing in front of it can check whether it is current.
+- **Smaller items** get the stamp when there is room for it, such as a cut-out wall card. Small labels don't need one: their row in the list does the job.
 
 ### 3. Every change asks: is this printed or posted anywhere?
 
