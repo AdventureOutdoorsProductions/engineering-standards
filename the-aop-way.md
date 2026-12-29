@@ -4,11 +4,11 @@
 
 | | |
 |---|---|
-| Status | Draft v0.8 |
-| Last reviewed | 2026-12-28 |
+| Status | Draft v0.9 |
+| Last reviewed | 2026-12-29 |
 | Applies to | Every AOP project, repository and AI-agent session |
 
-Fourteen principles. Every other standard in this repository applies one of them.
+Fifteen principles. Every other standard in this repository applies one of them.
 
 ## 1. A light lifecycle, scaled to the project
 
@@ -145,6 +145,18 @@ Tools, requirements and goals change, so nothing should lock us into one way. Bu
 This makes change easier; it isn't a reason to change. Principle 9 still asks for a stated need. Existing docs and tools pick up the habits the next time they change.
 
 First example: which Claude does which work, and how to move a role to another tool, in [AI Sessions and Handover](ai-sessions-and-handover.md) rules 5 and 6.
+
+## 15. What's on the wall matches what we do
+
+> When something changes, every printed or posted copy of it changes too.
+
+- Wall cards, checklists, labels, plaques, laminated sheets and published files are each listed next to the document they came from, with where they are and which version is there.
+- Every change asks: is this printed or posted anywhere? If it is, Claude updates the printable file and reminds Chris what to print, where it goes and which old copy to take down.
+- The change isn't finished until the new copy is up. A copy that could now hurt someone or ruin work comes down first.
+
+Example: on 2026-12-29 button 4 at two shop doors became All Off. That made the previous day's wall card wrong, so the change came with a new card and a reminder to print it.
+
+See [Printed and Posted Copies](printed-and-posted-copies.md).
 
 [idea-brief]: https://github.com/AdventureOutdoorsProductions/.github/blob/main/templates/idea-brief.md
 [test-plan]: https://github.com/AdventureOutdoorsProductions/.github/blob/main/templates/test-plan.md

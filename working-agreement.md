@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Status | Draft v0.4 |
+| Status | Draft v0.5 |
 | Last reviewed | 2026-12-29 |
 | Applies to | Chris and every AI-agent session working on AOP projects |
 
@@ -58,6 +58,7 @@ A piece of work is done when all of these are true:
 - [ ] Documentation updated (README, wiring, Local setup)
 - [ ] Preflight added or updated for any repeatable process this work created or changed ([Preflights](preflights.md))
 - [ ] Cheat sheet added or updated for any capability this work created or changed, and listed in the [index](cheat-sheets/README.md)
+- [ ] Printed and posted copies of anything this work changed: file updated, row marked, and Chris reminded what to replace ([Printed and Posted Copies](printed-and-posted-copies.md))
 - [ ] Design and output files (STL, CAD source, machine files, firmware) in their home and listed in the [output index](outputs/README.md) ([Design and Output Files](output-files.md))
 - [ ] Build sheets (cut lists, fabrication sheets, build lists) have Safety, Preflight and Pro Tips sections ("Not applicable" or "None yet" when empty) ([Build Sheets](build-sheets.md))
 - [ ] Decisions recorded as ADRs
