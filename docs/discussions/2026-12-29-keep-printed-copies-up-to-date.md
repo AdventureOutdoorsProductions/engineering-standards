@@ -46,10 +46,11 @@ Merged by Chris on 2026-12-29 (PR 40), with the check-ins and nudges proposed th
 ## What it produced
 
 - Printed and Posted Copies v0.1, then v0.2 with the check-ins, AOP Way v0.9 principle 15, Working Agreement v0.5, Cheat Sheets v0.3, Preflights v0.2
-- The missing output index row for wall card v0.3.0
+- The missing output index row for wall card v0.3.0, and rows for v0.4.0
 
 ## Related records
 
+- [The wall card's record in ha-config](https://github.com/AdventureOutdoorsProductions/ha-config/blob/main/docs/discussions/2026-12-29-keep-printed-copies-up-to-date.md): the pilot
 - [Home Assistant one-pagers](2026-12-28-home-assistant-one-pagers.md): where the wall card came from
 
 ## Looking back
@@ -142,3 +143,5 @@ The INFO button question went to the dashboard thread.
 > - **Safety warnings:** the same day, then daily until the old copy is down.
 >
 > The timings are my pick, so tell me if you'd like them different.
+
+The discussion goes on in the [ha-config record](https://github.com/AdventureOutdoorsProductions/ha-config/blob/main/docs/discussions/2026-12-29-keep-printed-copies-up-to-date.md), about a half-sheet wall card.
