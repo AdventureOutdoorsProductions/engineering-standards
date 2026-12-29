@@ -28,6 +28,7 @@ A button change in the shop made the day-old button wall card wrong, and Claude 
 | One central list of every printed item | Dropped | Every reprint would need a second PR in another repo, and the list would fall behind |
 | A list next to each source, found with a search | Proposed | Whoever changes the source sees the list right then |
 | Put the rule only in each project's instructions | Dropped | Every project would need its own copy. The Home Assistant project gets a short version as well |
+| A version and date stamp at the bottom of larger printed items, not on small labels | Proposed | Chris's idea. The wall card already had one |
 | Block the change until the new copy is up | Dropped | A small label would hold up a working fix. The row stays "Reprint due" instead, and unsafe copies come down first |
 | A line in the org's PR template | Parked | It changes every repo, so it waits for the pilot |
 | Change the AOP core block in every `CLAUDE.md` | Dropped | The core already sends every session to the Working Agreement, whose definition of done now has the check |
@@ -73,3 +74,13 @@ None yet.
 > - **It stays "Reprint due"** until you tell Claude the new one is up. Anything unsafe comes down first.
 >
 > The catch is that I can only remind you about items on a list, and nothing already on your walls is listed yet. Once you merge, send me photos of what's posted in one area, and I'll build the list from them. I'd start with the button wall card as the trial.
+
+**Chris**, 2026-12-29 15:02 ET
+
+> lol, I was about to say, AND ALSO.... add date and version stamp at the bottom of the larger printed things (obviously cant do that on a label, but for a wall card, you certainly can).    BUT, similar to how you didn't think I would have backups to my backups or safe process for throwing the main switch on the transfer switch, I should have known you would have already had that on the wall card.... ahahahahah
+
+**Claude**, 2026-12-29 15:04 ET
+
+> You called it, Chris: the button wall card v0.3.0 already has the version and date at the bottom of the full map and on each of the six cut-out cards. I checked the PDF.
+>
+> [PR 40](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/40) now makes that stamp a rule for every larger printed item, with small labels exempt. It's still ready for you to merge.
