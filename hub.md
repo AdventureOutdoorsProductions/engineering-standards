@@ -25,6 +25,7 @@ Then, if you are about to make something: the [output index](outputs/README.md) 
 | Capabilities | Which technologies and tools do we use, and their cheat sheets? | Coming soon |
 | Processes and procedures | What are the steps for a repeatable process? | [Processes](cheat-sheets/README.md#processes-and-procedures) and the [procedures folder](processes-and-procedures/) |
 | Preflights | Am I ready to start? | [Preflights](cheat-sheets/README.md#preflights) |
+| Printed and posted copies | Which wall cards, labels and laminated sheets exist, and which need a reprint? | Coming soon |
 | Setting up a new project | Which type of project is it, and how do I set one up? | [Set Up a New Project](processes-and-procedures/new-project-setup.md) |
 | Troubleshooting | Something is broken; what usually causes it? | Coming soon |
 | Decisions (org-wide ADRs) | Why is it done this way? | [decisions/README.md](decisions/README.md); each repo also has its own `decisions/` |

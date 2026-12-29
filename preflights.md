@@ -2,8 +2,8 @@
 
 | | |
 |---|---|
-| Status | Draft v0.1 |
-| Last reviewed | 2026-12-07 |
+| Status | Draft v0.2 |
+| Last reviewed | 2026-12-29 |
 | Applies to | Every repeatable AOP process: firmware, bench tests, Home Assistant, radio, shop machines |
 
 ## Purpose
@@ -62,7 +62,7 @@ A check observes; it does not change anything. If the only way to read a value w
 - **At the top of the process document or project README**, under a heading named exactly `## Preflight`, directly after the status table. It is the first thing read when coming back.
 - One preflight per process. When several processes share checks (for example, every ESP-IDF firmware project), the shared preflight lives in the org-wide procedure in this repository and the project README links to it, adding only its own project-specific checks.
 - **Build sheets** (cut lists, fabrication sheets, build lists) put the Safety section first, then the Preflight, then the list, then Pro Tips, every section always present ([Build Sheets](build-sheets.md)).
-- **Shop machines:** the Markdown in the repository is the source of truth. A printed copy, showing its **Last verified** date, is kept at the machine. When the Markdown changes, reprint it.
+- **Shop machines:** the Markdown in the repository is the source of truth. A printed copy, showing its **Last verified** date, is kept at the machine. When the Markdown changes, replace the printed copy as in [Printed and Posted Copies](printed-and-posted-copies.md).
 
 ### 6. How preflights stay current
 

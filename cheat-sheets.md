@@ -2,8 +2,8 @@
 
 | | |
 |---|---|
-| Status | Draft v0.2 |
-| Last reviewed | 2026-12-13 |
+| Status | Draft v0.3 |
+| Last reviewed | 2026-12-29 |
 | Applies to | Every AOP capability, in every repository |
 
 ## Purpose
@@ -61,4 +61,5 @@ A troubleshooting cheat sheet replaces Common tasks and Gotchas with one table: 
 
 - Whenever you had to look something up that the cheat sheet should have had, add it in the next PR.
 - Version upgrades (principle 7) update the cheat sheet's key facts in the same PR.
+- If the cheat sheet is printed or posted anywhere, a change to it also follows [Printed and Posted Copies](printed-and-posted-copies.md).
 - Update **Last verified** after real use. Older than 6 months means read it with suspicion and correct it on the next use.
