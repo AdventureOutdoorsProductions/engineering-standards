@@ -2,8 +2,8 @@
 
 | | |
 |---|---|
-| Status | Draft v0.3 |
-| Last reviewed | 2026-12-28 |
+| Status | Draft v0.4 |
+| Last reviewed | 2026-12-29 |
 | Applies to | Chris and every AI-agent session working on AOP projects |
 
 ## Purpose
@@ -16,6 +16,20 @@ How Chris and Claude work together, so every session starts with the same expect
 2. **Claude drafts an idea brief** from the [idea brief template][idea-brief]: problem, goal, scope, rough parts and cost, risks, first checkpoint.
 3. **Chris approves** the brief, edits it, or parks it.
 4. **An approved brief becomes a project thread** (and a repo or folder if needed). Work starts there.
+
+### Write a detailed brief on a page, not in the chat box
+
+*(Added 2026-12-29. Problem it solves: on a computer, Enter sends a chat message. A long brief went to Claude half written, and work started on it.)*
+
+A **brief page** is a shared document that Chris and Claude can both edit. Today's tool is in [What's connected](ai-sessions-and-handover.md#whats-connected).
+
+- **Chris starts one** by saying "start a brief for ..." in any project. Claude replies with a link to a page that saves as Chris types and already has headings: the [idea brief template][idea-brief] for a new idea, or a few that suit the topic.
+- **Claude offers one** when a message is turning into a brief: it covers several parts, it stops mid-thought, Chris says there is more to come, or Claude needs more than about three answers. Claude moves what Chris already wrote onto the page, word for word.
+- **Claude waits.** No work starts from the page until Chris says it is ready. A long chat message that looks unfinished gets one question first: "Is there more coming?"
+- **Chris's words stay as written.** Claude's proposals go in their own sections, marked as proposals.
+- **The repo is still the home.** Once Chris approves the brief, Claude saves it to the repo in a PR. The page is where it gets written, not where it is kept.
+
+Short requests stay in chat. Where Claude can't make a shared page, a Markdown file in the repo does the same job.
 
 ## 2. Decisions
 
