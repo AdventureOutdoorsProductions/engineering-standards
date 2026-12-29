@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Status | Draft v0.1 |
+| Status | Draft v0.2 |
 | Last reviewed | 2026-12-29 |
 | Applies to | Anything taken from an AOP document or setting that lives outside its repo: wall cards, checklists, labels, plaques, laminated sheets, build packages, and files shared or published somewhere else |
 | Works with | [Cheat sheets](cheat-sheets.md), [Preflights](preflights.md), [Design and output files](output-files.md), [Working Agreement](working-agreement.md) section 5 |
@@ -71,7 +71,16 @@ Claude sends it once the change is live, or as soon as Chris approves it if the 
 
 - The change can merge while a reprint is due. The row stays `Reprint due` until Chris says the new copy is up. Then Claude sets **Version there** and `Current`.
 - Printing the file doesn't close it. Replacing the old copy does.
-- A reprint still due the next time Claude works on that source gets one more reminder, in one line.
+- **Claude asks whether it was done, and keeps nudging kindly until it is.** When it sends the reminder, it also schedules the first check-in:
+
+| What the old copy gets wrong | First check-in | After that |
+|---|---|---|
+| Anything ordinary | About 3 days later | About once a week |
+| **A safety warning, or anything rule 4 says could hurt someone, ruin material or damage a machine** | The same day | Every day until Chris confirms the old copy is down, then as ordinary until the new one is up |
+
+- A nudge is one friendly line: what is due, where it goes and the link to print. Several due reprints go in one message.
+- Chris can say "later" or name a day, and the next nudge waits until then. The nudges stop when Chris says the new copy is up, or that the copy isn't needed any more (`Removed <date>`).
+- If the thread that sent the reminder ends, the row still says `Reprint due`. The next Claude to work on that source picks up the nudges.
 - Files published outside the repos, such as a shared PDF, a club page or a Drive copy, work the same way. Claude replaces them itself when it has access and Chris has approved it, and otherwise gives Chris the file and the place.
 
 ### 6. Finding every copy
@@ -87,7 +96,8 @@ Both also find this standard. GitHub searches each repo's `main` branch, so a ro
 |---|---|---|---|---|
 | CP1 | Change something that is on a listed copy | The same PR updates the printable file and marks the row `Reprint due`, and Chris gets the reminder | The change merges with no reminder | Send the reminder now. Add the missing row, or fix the step that missed it |
 | CP2 | Tell Claude the new copy is up | The row shows the new version and `Current` | The row still says `Reprint due` | Update it in the next PR |
-| CP3 | Stand in front of any copy and compare it with its source | Same version | It is older, or isn't listed | Replace it, or add its row |
+| CP3 | Leave a reprint undone | A friendly check-in after about 3 days, or the same day for safety | Nothing comes | Ask Claude for everything waiting for a reprint, and have it schedule the check-ins |
+| CP4 | Stand in front of any copy and compare it with its source | Same version | It is older, or isn't listed | Replace it, or add its row |
 
 ## Adoption
 

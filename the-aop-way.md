@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| Status | Draft v0.9 |
+| Status | Draft v0.10 |
 | Last reviewed | 2026-12-29 |
 | Applies to | Every AOP project, repository and AI-agent session |
 
@@ -151,7 +151,7 @@ First example: which Claude does which work, and how to move a role to another t
 > When something changes, every printed or posted copy of it changes too.
 
 - Wall cards, checklists, labels, plaques, laminated sheets and published files are each listed next to the document they came from, with where they are and which version is there.
-- Every change asks: is this printed or posted anywhere? If it is, Claude updates the printable file and reminds Chris what to print, where it goes and which old copy to take down.
+- Every change asks: is this printed or posted anywhere? If it is, Claude updates the printable file and reminds Chris what to print, where it goes and which old copy to take down. Then Claude asks whether it was done and nudges kindly until it is, sooner and daily when safety is involved.
 - Every printout 6 inches or larger, including 8.5 x 11 sheets, carries its version and date at the bottom. Small labels don't need them.
 - The change isn't finished until the new copy is up. A copy that could now hurt someone or ruin work comes down first.
 

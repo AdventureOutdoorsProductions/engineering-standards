@@ -6,7 +6,7 @@
 | Last updated | 2026-12-29 |
 | Repo and part path | engineering-standards/printed-and-posted-copies.md |
 | Status | Open |
-| PRs | [40](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/40) |
+| PRs | [40](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/40), PR_LINK |
 | Thread | Keep printed shop materials up to date |
 
 ## What started it
@@ -29,13 +29,14 @@ A button change in the shop made the day-old button wall card wrong, and Claude 
 | A list next to each source, found with a search | Proposed | Whoever changes the source sees the list right then |
 | Put the rule only in each project's instructions | Dropped | Every project would need its own copy. The Home Assistant project gets a short version as well |
 | A version and date stamp at the bottom of every printout 6 inches or larger, not on small labels | Proposed | Chris's idea. The wall card already had one |
+| Ask whether the reprint was done, and nudge until it is | Proposed | Chris's idea. About weekly, daily only for safety |
 | Block the change until the new copy is up | Dropped | A small label would hold up a working fix. The row stays "Reprint due" instead, and unsafe copies come down first |
 | A line in the org's PR template | Parked | It changes every repo, so it waits for the pilot |
 | Change the AOP core block in every `CLAUDE.md` | Dropped | The core already sends every session to the Working Agreement, whose definition of done now has the check |
 
 ## Where we landed
 
-Proposed, waiting for Chris's review: a new standard, [Printed and Posted Copies](../../printed-and-posted-copies.md), applied through [The AOP Way](../../the-aop-way.md) principle 15 and a line in the [Working Agreement](../../working-agreement.md) definition of done.
+Merged by Chris on 2026-12-29 (PR 40), with the check-ins and nudges proposed the same day in a second PR: a new standard, [Printed and Posted Copies](../../printed-and-posted-copies.md), applied through [The AOP Way](../../the-aop-way.md) principle 15 and a line in the [Working Agreement](../../working-agreement.md) definition of done.
 
 ## Open questions and parked ideas
 
@@ -44,7 +45,7 @@ Proposed, waiting for Chris's review: a new standard, [Printed and Posted Copies
 
 ## What it produced
 
-- Printed and Posted Copies v0.1, AOP Way v0.9 principle 15, Working Agreement v0.5, Cheat Sheets v0.3, Preflights v0.2
+- Printed and Posted Copies v0.1, then v0.2 with the check-ins, AOP Way v0.9 principle 15, Working Agreement v0.5, Cheat Sheets v0.3, Preflights v0.2
 - The missing output index row for wall card v0.3.0
 
 ## Related records
@@ -92,3 +93,43 @@ None yet.
 **Claude**, 2026-12-29 15:05 ET
 
 > Added, and [PR 40](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/40) is ready to merge: every printout 6 inches or larger on its longest side, including every 8.5 x 11 sheet, must have the version and date at the bottom. Smaller cards get them when there's room, and small labels don't need them.
+
+**Chris**, 2026-12-29 15:05 ET, comment on PR 40
+
+> good to go
+
+**Claude**, 2026-12-29 15:05 ET
+
+> Thanks, Chris, I saw your "good to go". The merge itself is yours to press: on the GitHub website, open [PR 40](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/40) and click **Merge pull request** at the bottom. Once it's in, I'll set up the button wall card as the trial.
+
+**Chris**, 2026-12-29 15:05 ET
+
+> dun sun
+
+**Claude**, 2026-12-29 15:06 ET
+
+> **Have you printed or hung any of the button wall cards yet, and if so, which ones and where?** Your answer becomes the first entries on the list of posted copies.
+>
+> PR 40 is merged, so the reminder rule is now live in the AOP Way. The list for the button wall card is in [PR 12](https://github.com/AdventureOutdoorsProductions/ha-config/pull/12), empty for now. Hold off on merging until you've told me what's up, and I'll add it there.
+>
+> If nothing is up yet, print [v0.3.0](https://github.com/AdventureOutdoorsProductions/ha-config/blob/main/cheat-sheets/shop-buttons-wall-card/release/shop-buttons-wall-card-v0.3.0.pdf) at 100% on Letter paper. If v0.1.0 or v0.2.0 is up, take it down, because button 4 at the two doors has changed.
+
+**Chris**, 2026-12-29 15:09 ET
+
+> I will be hanging this at the front door, I believe. but as soon as I do, I will let you know.
+>
+> QQ - will it be possible to add a "INFO" button on the dashboard wall displays?  And if so, could that INFO touch lead to a page that listed documents (like PDF's) that can be displayed (like we could have a link that when selected would launch the wall card for the switches - https://github.com/AdventureOutdoorsProductions/ha-config/blob/main/cheat-sheets/shop-buttons-wall-card/release/shop-buttons-wall-card-v0.3.0.pdf?
+
+**Claude**, 2026-12-29 15:10 ET
+
+> Sounds good, Chris. You can go ahead and merge [PR 12](https://github.com/AdventureOutdoorsProductions/ha-config/pull/12) now, since its "None yet" is correct until the card is up. When you hang it, just tell me "card's up at the front door" and I'll add it to the list.
+
+The INFO button question went to the dashboard thread.
+
+**Chris**, 2026-12-29 15:15 ET
+
+> "When we change something on it, Claude updates the file to print and reminds you what to print, where it goes and which old copy to take down."  Also add that Claude seeks confirmation that it was done and kindly nudges/reminds until done (doesn't need to be uber urgent or anything, unless it has to do with safety warnings)
+
+**Claude**, 2026-12-29 15:15 ET
+
+> Adding the confirm-and-nudge step to the standard now, in a new pull request since PR 40 is merged.
