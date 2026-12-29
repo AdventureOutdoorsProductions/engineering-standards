@@ -6,7 +6,7 @@
 | Last updated | 2026-12-29 |
 | Repo and part path | engineering-standards/working-agreement.md |
 | Status | Open |
-| PRs | PR_LINK |
+| PRs | [39](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/39) |
 | Thread | Design shop touch screen dashboard |
 
 ## What started it
