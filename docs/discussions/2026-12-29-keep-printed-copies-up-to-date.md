@@ -6,7 +6,7 @@
 | Last updated | 2026-12-29 |
 | Repo and part path | engineering-standards/printed-and-posted-copies.md |
 | Status | Open |
-| PRs | PR_LINK |
+| PRs | [40](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/40) |
 | Thread | Keep printed shop materials up to date |
 
 ## What started it
@@ -63,3 +63,13 @@ None yet.
 **Claude**, 2026-12-29 14:59 ET
 
 > I'll start by reading the AOP Way standards to see where this rule fits and what printed items they already track.
+
+**Claude**, 2026-12-29 15:02 ET
+
+> **Yes, and it's ready for your review: [PR 40](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/40) adds it to the AOP Way as principle 15, "What's on the wall matches what we do."** Merge it to approve it, and it applies to every AOP project.
+>
+> - **Every printed item gets listed** next to the document it came from: what it is, where it hangs and which version is there.
+> - **When we change something on it,** Claude updates the file to print and reminds you what to print, where it goes and which old copy to take down.
+> - **It stays "Reprint due"** until you tell Claude the new one is up. Anything unsafe comes down first.
+>
+> The catch is that I can only remind you about items on a list, and nothing already on your walls is listed yet. Once you merge, send me photos of what's posted in one area, and I'll build the list from them. I'd start with the button wall card as the trial.
