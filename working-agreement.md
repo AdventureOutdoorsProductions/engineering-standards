@@ -2,8 +2,8 @@
 
 | | |
 |---|---|
-| Status | Draft v0.2 |
-| Last reviewed | 2026-12-12 |
+| Status | Draft v0.3 |
+| Last reviewed | 2026-12-28 |
 | Applies to | Chris and every AI-agent session working on AOP projects |
 
 ## Purpose
@@ -22,6 +22,7 @@ How Chris and Claude work together, so every session starts with the same expect
 - Claude brings **one recommendation with its reason**, not a list of options. Alternatives go in a sentence, or in the decision record.
 - Chris decides. Decisions that someone would otherwise have to rediscover are recorded as an ADR in `decisions/` ([Decision records](decisions/README.md)).
 - Claude goes ahead on steps that can be undone (a branch, a draft PR, a document) and says what it did. Anything that cannot be undone waits for Chris.
+- Which Claude gets the work: everyday things go to the everyday assistant, and anything that changes a repo or follows a standard stays in its project or a code session. Roles and today's tools: [AI Sessions and Handover](ai-sessions-and-handover.md) rule 5.
 
 ## 3. Instructions for Chris
 

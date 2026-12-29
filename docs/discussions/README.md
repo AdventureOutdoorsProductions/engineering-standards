@@ -6,9 +6,12 @@ Newest first.
 
 | Date | Discussion | Part path | Status | Produced |
 |---|---|---|---|---|
+| 2026-12-28 | [Home Assistant one-pagers](2026-12-28-home-assistant-one-pagers.md) | `/cheat-sheets/` | Open | Cheat sheet index row, output index row |
+| 2026-12-28 | [Flexible rules for using Duet](2026-12-28-flexible-rules-for-duet.md) | `/` | Open | AI Sessions and Handover v0.2 rules 5 and 6, AOP Way principle 14, Working Agreement v0.3 |
 | 2026-12-27 | [A forge-wide hardware inventory](2026-12-27-forge-wide-hardware-inventory.md) | `/` | Open | AOP Hub row |
 | 2026-12-26 | [Hand over the exact files](2026-12-26-hand-over-the-exact-files.md) | `/` | Open | Documentation v0.2 rule 2, Design and Output Files v0.3 rule 6, Build Sheets v0.2 |
 | 2026-12-26 | [Automate setting up new projects](2026-12-26-automate-new-project-setup.md) | `/` | Open | Project Organization rule 8, new project procedure, `New-AopRepo.ps1`, setup sheet and Forge Bench templates, project types |
+| 2026-12-26 | [Give Home Assistant its own project](2026-12-26-home-assistant-gets-its-own-project.md) | `/processes-and-procedures/` | Open | `ha-config` row in GitHub Repository Settings |
 | 2026-12-17 | [Backup plans when a pilot can't match the install](2026-12-17-pilot-backup-plans.md) | `/` | Open | AOP Way principle 12 amended, Pilot and Production Runs v0.2 rules 8 and 9, build sheet preflight row 5, LL-0003 |
 | 2026-12-14 | [Name assemblies by the part you see every day](2026-12-14-name-assemblies-by-visible-part.md) | `/` | Open | Proposed naming-conventions section 7 (physical parts and assemblies); Corrugated pipe build language v0.1 |
 | 2026-12-13 | [Approved languages for each capability](2026-12-13-approved-languages.md) | `/` | Open | AOP Way principle 13, Approved Languages v0.1, language template and index, Site and formwork language v0.1 |

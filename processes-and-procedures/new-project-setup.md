@@ -2,8 +2,8 @@
 
 | | |
 |---|---|
-| Status | Draft v0.3. Part A piloted once (Forge Bench, 2026-12-26). Part B not yet run. |
-| Last reviewed | 2026-12-27 |
+| Status | Draft v0.4. Part A piloted once (Forge Bench, 2026-12-26). Part B: B1 and B2 piloted once (Program, 2026-12-28), the rest not yet run. |
+| Last reviewed | 2026-12-28 |
 | Applies to | Giving a capability or a long-lived system its own Claude project and, once it has files to keep, its own repository |
 | Standards | [Project Organization](../project-organization.md) rules 1 and 8, [Design and Output Files](../output-files.md) rule 1, [AI Sessions and Handover](../ai-sessions-and-handover.md) |
 
@@ -72,7 +72,7 @@ Confirms the names are settled and the script can only touch the right account, 
 | When to run | Checks 1 to 3 before Part A. All of them before Part B, so all of them at the start when the repository comes first. |
 | Time | About 3 minutes |
 | Safety-critical | No |
-| Last verified | 2026-12-26, Part A for the first Forge Bench project. Part B: none yet. |
+| Last verified | 2026-12-26, Part A for the first Forge Bench project. 2026-12-28, Part B steps B1 and B2 on Windows PowerShell 5.1. |
 
 Look, don't touch: a check observes and changes nothing. Do not start until every **STOP** item passes.
 
@@ -83,8 +83,10 @@ Look, don't touch: a check observes and changes nothing. Do not start until ever
 | 3 | **Browser:** the account shown at the bottom left of [claude.ai/code](https://claude.ai/code) | The personal Claude account | **STOP.** Switch accounts. |
 | 4 | **PowerShell:** `gh --version` | A version number | **Fix.** Run `winget install --id GitHub.cli`, then open a new PowerShell window. |
 | 5 | **PowerShell:** `gh auth status --hostname github.com` | The personal GitHub account is marked active | **STOP.** Run `gh auth login --hostname github.com` and sign in with the personal account. |
-| 6 | **File Explorer:** `config.local.psd1` in this repo's folder | Present, with `GitHubLogin` filled in | **Fix.** Copy `config.example.psd1` to that name and fill it in. |
-| 7 | **PowerShell**, in this repo's folder: `git status` | On `main`, up to date, clean | **Fix.** Run `git switch main`, then `git pull`. |
+| 6 | **PowerShell:** `Test-Path "$HOME\AOP\engineering-standards"`, which asks whether this repo's folder is on this PC. If you keep it somewhere else, use that path. | `True` | **Fix.** Run `gh repo clone AdventureOutdoorsProductions/engineering-standards "$HOME\AOP\engineering-standards"`, which downloads a copy into an `AOP` folder in your user folder. |
+| 7 | **PowerShell:** go to that folder with `Set-Location "$HOME\AOP\engineering-standards"`, then `git status` | On `main`, up to date, clean | **Fix.** Run `git switch main`, then `git pull`. |
+| 8 | **File Explorer:** `config.local.psd1` in that folder | Present, with `GitHubLogin` filled in | **Fix.** Copy `config.example.psd1` to that name and fill it in. A fresh copy of the repo never has it. |
+| 9 | **PowerShell**, in the window you will use for Part B: `Get-ExecutionPolicy`, which shows whether this window may run scripts | `RemoteSigned`, `Unrestricted` or `Bypass` | **Fix.** Run `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass -Force`. It allows scripts in this window only and ends when you close it, so a new window needs it again. |
 
 **Recovery:** a Claude project made by mistake can be archived in its **Project settings > Advanced**. A script run that stops partway is safe to run again: it skips what exists. The script never deletes anything. Deleting a repository is Chris's decision, on the GitHub website.
 
@@ -139,7 +141,7 @@ Start when there is a first file to keep. Until then the project works in the re
 .\tools\New-AopRepo.ps1 -Name '<repo-name>' -Description '<one line>' -WhatIf
 ```
 
-- Fail: "running scripts is disabled on this system". Recover: run `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`, which lets scripts made on this PC or cloned with Git run and still blocks unsigned downloads.
+- Fail: "running scripts is disabled on this system". Recover: do the fix in preflight check 9, then run the command again. Windows blocks scripts by default.
 
 **B2. Create.** Run the same command without `-WhatIf`.
 
