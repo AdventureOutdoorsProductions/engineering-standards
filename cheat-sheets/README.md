@@ -19,6 +19,8 @@ Add a row in the same PR as each new cheat sheet or preflight.
 | Capability | Cheat sheet | Repo | Last verified |
 |---|---|---|---|
 | Shop button switches (Home Assistant) | [Shop buttons](https://github.com/AdventureOutdoorsProductions/ha-config/blob/main/cheat-sheets/shop-buttons.md) | `ha-config` | 2026-12-28 (read from the server, buttons not yet pressed) |
+| Shop lights by area (Home Assistant) | [Shop lights by area](https://github.com/AdventureOutdoorsProductions/ha-config/blob/main/cheat-sheets/shop-lights.md) | `ha-config` | 2026-12-28 (read from the server) |
+| Shop devices and batteries (Home Assistant) | [Shop devices](https://github.com/AdventureOutdoorsProductions/ha-config/blob/main/cheat-sheets/shop-devices.md) | `ha-config` | 2026-12-28 (read from the server) |
 
 ## Processes and procedures
 
@@ -30,7 +32,7 @@ Add a row in the same PR as each new cheat sheet or preflight.
 
 | Topic | Cheat sheet | Repo | Last verified |
 |---|---|---|---|
-| *None yet* | | | |
+| Shop lights acting up (Home Assistant) | [Shop lights acting up](https://github.com/AdventureOutdoorsProductions/ha-config/blob/main/cheat-sheets/troubleshoot-shop-lights.md) | `ha-config` | 2026-12-28 (fixes not yet tried) |
 
 ## Preflights
 
