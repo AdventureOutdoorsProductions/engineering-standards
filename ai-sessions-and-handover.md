@@ -2,8 +2,8 @@
 
 | | |
 |---|---|
-| Status | Draft v0.2 |
-| Last reviewed | 2026-12-28 |
+| Status | Draft v0.3 |
+| Last reviewed | 2026-12-29 |
 | Applies to | Every AI-agent session on AOP work, on any Claude surface: project threads on claude.ai, Claude Code (VS Code, terminal, cloud), the Claude apps, and any other Claude Chris works with |
 | Works with | [Working Agreement](working-agreement.md), [The AOP Way](the-aop-way.md), [Knowledge Preservation](knowledge-preservation.md), [Project Organization](project-organization.md) section 5 |
 
@@ -121,6 +121,7 @@ One short entry per tool ([The AOP Way](the-aop-way.md) principle 14, habit 3). 
 | Claude Duet | Everyday assistant | Its own connected apps, standing rules and scheduled tasks (not listed here yet). Each project's **Let Claude access this project from elsewhere** setting ([step A7](processes-and-procedures/new-project-setup.md#part-a-create-the-claude-project)). | Move its reminders and scheduled tasks, then turn it off. Leave the project setting alone: it also covers Chris's other projects. |
 | Claude projects | Project workspace | Each project's instructions, memory and coordinator settings | The setup sheets and standards are Markdown in the repos. Save anything held only in project memory to a repo first. |
 | Claude Code | Code session | Each repo's `CLAUDE.md`, and any gitignored `CLAUDE.local.md` on Chris's computer | The files are plain Markdown. Point the new tool at them. |
+| Claude Docs | Brief pages ([Working Agreement](working-agreement.md#write-a-detailed-brief-on-a-page-not-in-the-chat-box) section 1) | Pages for briefs still being written, in Chris's Claude account | Save open pages to their repos as Markdown, then use another shared editor. |
 
 ## Checkpoints
 
@@ -135,4 +136,5 @@ One short entry per tool ([The AOP Way](the-aop-way.md) principle 14, habit 3). 
 
 - 2026-12-12: v0.1 drafted, with the [CLAUDE.md template](templates/claude-md-template.md) (`AOP core v1`), the [handover template](templates/handover-template.md), and a pilot `CLAUDE.md` in this repo. Rollout to the other repos follows once Chris approves the pilot.
 - 2026-12-28: v0.2 adds rules 5 and 6, the roles table and the What's connected table, as the first example of AOP Way principle 14 ([discussion record](docs/discussions/2026-12-28-flexible-rules-for-duet.md)). The AOP core blocks don't change: they already send every session to the Working Agreement, which links here.
+- 2026-12-29: v0.3 adds Claude Docs to What's connected, for brief pages ([discussion record](docs/discussions/2026-12-29-write-briefs-on-a-page.md)).
 - Open questions for the deeper discussion Chris asked for are in the [discussion record](docs/discussions/2026-12-12-keep-every-claude-on-the-aop-way.md).
