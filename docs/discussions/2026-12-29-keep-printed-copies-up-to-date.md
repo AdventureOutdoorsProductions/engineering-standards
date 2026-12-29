@@ -6,7 +6,7 @@
 | Last updated | 2026-12-29 |
 | Repo and part path | engineering-standards/printed-and-posted-copies.md |
 | Status | Open |
-| PRs | [40](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/40), PR_LINK |
+| PRs | [40](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/40), [41](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/41) |
 | Thread | Keep printed shop materials up to date |
 
 ## What started it
@@ -133,3 +133,12 @@ The INFO button question went to the dashboard thread.
 **Claude**, 2026-12-29 15:15 ET
 
 > Adding the confirm-and-nudge step to the standard now, in a new pull request since PR 40 is merged.
+
+**Claude**, 2026-12-29 15:17 ET
+
+> Added, and [PR 41](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/41) is ready for you to merge. After a reminder, Claude checks in until you say the new copy is up:
+>
+> - **Ordinary changes:** a friendly one-liner after about 3 days, then about once a week. Say "later" or name a day and it waits.
+> - **Safety warnings:** the same day, then daily until the old copy is down.
+>
+> The timings are my pick, so tell me if you'd like them different.
