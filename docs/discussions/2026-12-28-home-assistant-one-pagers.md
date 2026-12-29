@@ -6,7 +6,7 @@
 | Last updated | 2026-12-28 |
 | Repo and part path | engineering-standards/cheat-sheets/ |
 | Status | Open |
-| PRs | [37](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/37) |
+| PRs | [37](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/37), [38](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/38) |
 | Thread | Create Home Assistant one-pagers |
 
 Summary only. The full record, with its transcript, is in a private repo: see Related records.
@@ -28,11 +28,11 @@ The [Cheat Sheets](../../cheat-sheets.md) standard existed, but no capability ch
 
 ## Where we landed
 
-The shop buttons cheat sheet and its printed wall card live in `ha-config`, and are listed in the two indexes here.
+The shop buttons cheat sheet and its printed wall card live in `ha-config`, and are listed in the two indexes here. After Chris approved it, three more followed: lights by area, devices, and lights acting up.
 
 ## Open questions and parked ideas
 
-- More Home Assistant sheets follow once the first has been tried.
+None yet.
 
 ## What it produced
 
