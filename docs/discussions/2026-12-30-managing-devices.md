@@ -6,7 +6,7 @@
 | Last updated | 2026-12-30 |
 | Repo and part path | engineering-standards/ |
 | Status | Open |
-| PRs | PR_LINK, [ha-config 16](https://github.com/AdventureOutdoorsProductions/ha-config/pull/16) (private) |
+| PRs | [44](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/44), [ha-config 16](https://github.com/AdventureOutdoorsProductions/ha-config/pull/16) (private) |
 | Thread | Create device add, change, retire process |
 
 ## What started it
