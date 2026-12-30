@@ -4,11 +4,11 @@
 
 | | |
 |---|---|
-| Status | Draft v0.10 |
-| Last reviewed | 2026-12-29 |
+| Status | Draft v0.11 |
+| Last reviewed | 2026-12-30 |
 | Applies to | Every AOP project, repository and AI-agent session |
 
-Fifteen principles. Every other standard in this repository applies one of them.
+Sixteen principles. Every other standard in this repository applies one of them.
 
 ## 1. A light lifecycle, scaled to the project
 
@@ -158,6 +158,20 @@ First example: which Claude does which work, and how to move a role to another t
 Example: on 2026-12-29 button 4 at two shop doors became All Off. That made the previous day's wall card wrong, so the change came with a new card and a reminder to print it.
 
 See [Printed and Posted Copies](printed-and-posted-copies.md).
+
+## 16. Govern things from cradle to grave
+
+> When a system keeps track of many things, decide how each one is added, changed, replaced, stored and retired, and where its facts live.
+
+- **Notice when a system gets there.** The sign is that the same facts are used in more than one place, and the things come and go or change. Ask in the brief, again at design, and whenever a second list appears.
+- **Keep the data and the process in one agreed place.** Each fact has one master, and one page says who can add or change things and how.
+- **Decide what every thing needs** before adding many: identity, name, type, physical location, status, labels, photos and what it connects to.
+- **Give every stage of its life a process:** add, change, replace, store and retire. Each one ends with the records matching the real thing.
+- **Check now and then that it's still true,** and keep it light. A one-off build or a short list used in one place doesn't need this.
+
+Example: a motion sensor in Home Assistant is on the wall, on the server, on the device list and on the dashboard map. Adding, moving or retiring it has to change all four, so it needs a process and not just a good memory.
+
+See [Lifecycle Governance](lifecycle-governance.md).
 
 [idea-brief]: https://github.com/AdventureOutdoorsProductions/.github/blob/main/templates/idea-brief.md
 [test-plan]: https://github.com/AdventureOutdoorsProductions/.github/blob/main/templates/test-plan.md
