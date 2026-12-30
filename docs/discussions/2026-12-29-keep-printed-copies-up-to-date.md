@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Started | 2026-12-29 |
-| Last updated | 2026-12-29 |
+| Last updated | 2026-12-30 |
 | Repo and part path | engineering-standards/printed-and-posted-copies.md |
 | Status | Open |
 | PRs | [40](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/40), [41](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/41) |
@@ -145,3 +145,5 @@ The INFO button question went to the dashboard thread.
 > The timings are my pick, so tell me if you'd like them different.
 
 The discussion goes on in the [ha-config record](https://github.com/AdventureOutdoorsProductions/ha-config/blob/main/docs/discussions/2026-12-29-keep-printed-copies-up-to-date.md), about a half-sheet wall card.
+
+**2026-12-30:** Chris merged [ha-config PR 14](https://github.com/AdventureOutdoorsProductions/ha-config/pull/14), the first list with entries: two wall cards and the labels on all six switches. The hub now links to the lists. The pilot caught one real case: the KITCHEN label on button 4 at the front door was marked `Reprint due`, and Chris replaced it the same day.

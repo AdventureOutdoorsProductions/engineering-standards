@@ -25,7 +25,7 @@ Then, if you are about to make something: the [output index](outputs/README.md) 
 | Capabilities | Which technologies and tools do we use, and their cheat sheets? | Coming soon |
 | Processes and procedures | What are the steps for a repeatable process? | [Processes](cheat-sheets/README.md#processes-and-procedures) and the [procedures folder](processes-and-procedures/) |
 | Preflights | Am I ready to start? | [Preflights](cheat-sheets/README.md#preflights) |
-| Printed and posted copies | Which wall cards, labels and laminated sheets exist, and which need a reprint? | Coming soon |
+| Printed and posted copies | Which wall cards, labels and laminated sheets exist, and which need a reprint? | [All lists of copies](https://github.com/search?q=org%3AAdventureOutdoorsProductions+%22Printed+and+posted+copies%22&type=code), [waiting for a reprint](https://github.com/search?q=org%3AAdventureOutdoorsProductions+%22Reprint+due+since%22&type=code) |
 | Governed systems | Which systems have a process for adding, changing, storing and retiring their things? | [Governed systems](lifecycle-governance.md#governed-systems) |
 | Setting up a new project | Which type of project is it, and how do I set one up? | [Set Up a New Project](processes-and-procedures/new-project-setup.md) |
 | Troubleshooting | Something is broken; what usually causes it? | Coming soon |
