@@ -6,12 +6,12 @@
 | Last updated | 2026-12-30 |
 | Repo and part path | engineering-standards/lifecycle-governance.md |
 | Status | Open |
-| PRs | PRLINK |
+| PRs | [43](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/43) |
 | Thread | Add lifecycle governance AOP Way principle |
 
 ## What started it
 
-Chris asked for a process to add, change, store and retire Home Assistant devices. Minutes later he recognized a principle he always uses when he builds a system from the ground up, and asked for it in the AOP Way.
+Chris asked for a process to add, change, store and retire Home Assistant devices. Minutes later came a principle Chris always uses when building a system from the ground up, with a request to put it in the AOP Way.
 
 ## Context at the time
 
@@ -65,3 +65,13 @@ The first message is from the project chat. Its other requests (the shop layout,
 **Chris**, 2026-12-30 10:46 ET
 
 > I just uncovered a Principle I always use when I create my systems [redacted: employer] from the ground up that is VERY important and I would like you to share it with AOP project as an AOP Way principle.  Basically, as a system is being stood up with multiple area's of usage of data, meta data, etc, we need proper processes around the centralization of that data and processes with governance.  (please include the previous comments I made to do with adding new, changing, retiring, etc).  It will be important that we identify a system we are making has entered into that category of needs centralized governed data and processes.  How those things are managed from "cradle to grave" are very important.  Who and how are new "things" added, what attributes/meta data/naming conventions/physical location/photos?/etc are needed as part of adding the new thing.  Also changes, replacing, retiring, etc.  Essentially what is the lifecycle of those "things" for that system and for each lifecycle what is the process to govern the thing and its data?
+
+**Claude**, 2026-12-30, once PR 43 was open
+
+> **[PR 43](https://github.com/AdventureOutdoorsProductions/engineering-standards/pull/43) adds your principle to the AOP Way as number 16, "Govern things from cradle to grave."** It's ready for your review, and merging it approves it.
+>
+> - **Spotting it:** a system needs governance when the same facts are used in more than one place, and its things come and go or change. Claude asks in the brief, at design, and whenever a second list appears.
+> - **One page per system** says who can add or change things, which place is the master for each fact, and what every thing needs: name, type, location, labels, photos and so on.
+> - **Every stage gets a process:** add, change, replace, store and retire. Each ends with the records matching the real thing.
+>
+> The details are in a new standard, [Lifecycle Governance](https://github.com/AdventureOutdoorsProductions/engineering-standards/blob/claude/project-thread-tg9vhd/lifecycle-governance.md). Your Home Assistant device process ([PR 16](https://github.com/AdventureOutdoorsProductions/ha-config/pull/16), also waiting for your review) would be its first pilot.
