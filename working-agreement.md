@@ -2,8 +2,8 @@
 
 | | |
 |---|---|
-| Status | Draft v0.5 |
-| Last reviewed | 2026-12-29 |
+| Status | Draft v0.6 |
+| Last reviewed | 2026-12-30 |
 | Applies to | Chris and every AI-agent session working on AOP projects |
 
 ## Purpose
@@ -13,7 +13,7 @@ How Chris and Claude work together, so every session starts with the same expect
 ## 1. Idea intake
 
 1. **Chris describes the idea**, in a sentence or a voice note.
-2. **Claude drafts an idea brief** from the [idea brief template][idea-brief]: problem, goal, scope, rough parts and cost, risks, first checkpoint.
+2. **Claude drafts an idea brief** from the [idea brief template][idea-brief]: problem, goal, scope, rough parts and cost, risks, first checkpoint, and whether it needs [lifecycle governance](lifecycle-governance.md).
 3. **Chris approves** the brief, edits it, or parks it.
 4. **An approved brief becomes a project thread** (and a repo or folder if needed). Work starts there.
 
@@ -59,6 +59,7 @@ A piece of work is done when all of these are true:
 - [ ] Preflight added or updated for any repeatable process this work created or changed ([Preflights](preflights.md))
 - [ ] Cheat sheet added or updated for any capability this work created or changed, and listed in the [index](cheat-sheets/README.md)
 - [ ] Printed and posted copies of anything this work changed: file updated, row marked, and Chris reminded what to replace ([Printed and Posted Copies](printed-and-posted-copies.md))
+- [ ] If this work added, changed or retired things in a [governed system](lifecycle-governance.md#governed-systems): its process was followed and its records match. If it created a system that needs governance, its page exists ([Lifecycle Governance](lifecycle-governance.md))
 - [ ] Design and output files (STL, CAD source, machine files, firmware) in their home and listed in the [output index](outputs/README.md) ([Design and Output Files](output-files.md))
 - [ ] Build sheets (cut lists, fabrication sheets, build lists) have Safety, Preflight and Pro Tips sections ("Not applicable" or "None yet" when empty) ([Build Sheets](build-sheets.md))
 - [ ] Decisions recorded as ADRs
