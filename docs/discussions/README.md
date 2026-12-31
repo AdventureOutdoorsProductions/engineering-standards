@@ -6,6 +6,7 @@ Newest first.
 
 | Date | Discussion | Part path | Status | Produced |
 |---|---|---|---|---|
+| 2026-12-30 | [A process for managing devices](2026-12-30-managing-devices.md) | `/` | Open | Governed systems row, AOP Hub row |
 | 2026-12-30 | [Govern things from cradle to grave](2026-12-30-govern-things-from-cradle-to-grave.md) | `/` | Open | Lifecycle Governance v0.1, AOP Way principle 16, Working Agreement v0.6 |
 | 2026-12-29 | [Keep printed and posted copies up to date](2026-12-29-keep-printed-copies-up-to-date.md) | `/` | Open | Printed and Posted Copies v0.2, AOP Way principle 15, Working Agreement v0.5 |
 | 2026-12-29 | [Write briefs on a page](2026-12-29-write-briefs-on-a-page.md) | `/` | Open | Working Agreement v0.4 section 1, AI Sessions and Handover v0.3 |

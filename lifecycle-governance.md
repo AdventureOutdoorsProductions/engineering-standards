@@ -106,7 +106,7 @@ Each stage below gets short steps that say who does what and where, how it is te
 
 | System | Things | Governance page | State |
 |---|---|---|---|
-| Home Assistant | Devices, entities and areas | [Draft, in review](https://github.com/AdventureOutdoorsProductions/ha-config/pull/16) (private) | Proposed, the pilot for this standard |
+| Home Assistant | Devices, entities and areas | [Managing devices](https://github.com/AdventureOutdoorsProductions/ha-config/blob/main/docs/managing-devices.md) (private) | Approved 2026-12-30, first Add not yet run. The pilot for this standard |
 
 A PR that adds a governance page adds its row here, or opens a one-line PR here when the page is in another repo.
 
